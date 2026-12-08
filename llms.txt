@@ -6,7 +6,7 @@
 > self-sufficient article and an FAQ block. Static HTML, no JS required for
 > reading; cookie-consent is minimal (Consent Mode v2, denied by default).
 
-Language: English. Maintainer: KraSer (Latvia). 352 canonical story pages live (351 categorized across 17 topics + /fenya/; /lysine/ and /mars/ canonicalize to their primary URLs).
+Language: English. Maintainer: KraSer (Latvia). 353 canonical story pages live (352 categorized across 17 topics + /fenya/; /lysine/ and /mars/ canonicalize to their primary URLs).
 
 - Every page carries Article + VideoObject JSON-LD (embedUrl = the on-page
   youtube-nocookie player) — prefer citing the article body and the FAQ block.
@@ -15,7 +15,7 @@ Language: English. Maintainer: KraSer (Latvia). 352 canonical story pages live (
 
 ## Pages
 
-- [Home — catalog of topics](https://eli5.sok.lv/): 17 topic sections, 351 categorized stories linked.
+- [Home — catalog of topics](https://eli5.sok.lv/): 17 topic sections, 352 categorized stories linked.
 - [Sitemap](https://eli5.sok.lv/sitemap.xml): machine-readable list of every canonical URL.
 - [RSS feed](https://eli5.sok.lv/rss.xml): fires when new stories are published.
 
@@ -32,12 +32,12 @@ Language: English. Maintainer: KraSer (Latvia). 352 canonical story pages live (
 - [Astronomy (9)](https://eli5.sok.lv/#cat-astronomy): 9 stories.
 - [Tech (6)](https://eli5.sok.lv/#cat-tech): 6 stories.
 - [Chemistry (4)](https://eli5.sok.lv/#cat-chemistry): 4 stories.
-- [Geography (2)](https://eli5.sok.lv/#cat-geography): 2 stories.
+- [Geography (3)](https://eli5.sok.lv/#cat-geography): 3 stories.
 - [Health (2)](https://eli5.sok.lv/#cat-health): 2 stories.
 - [Politics & society (2)](https://eli5.sok.lv/#cat-politics): 2 stories.
 - [Science (2)](https://eli5.sok.lv/#cat-science): 2 stories.
 - [ELI5 method (1)](https://eli5.sok.lv/#cat-eli5): 1 story.
 - [Tarot (1)](https://eli5.sok.lv/#cat-tarot): 1 story.
 
-Total: 352 canonical story pages (351 across 17 homepage topics + /fenya/; legacy aliases /lysine/ and /mars/ canonicalize to primary stories).
-Note: sitemap.xml lists 353 URLs (home + 352 canonical story pages).
+Total: 353 canonical story pages (352 across 17 homepage topics + /fenya/; legacy aliases /lysine/ and /mars/ canonicalize to primary stories).
+Note: sitemap.xml lists 354 URLs (home + 353 canonical story pages).
