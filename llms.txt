@@ -6,7 +6,7 @@
 > self-sufficient article and an FAQ block. Static HTML, no JS required for
 > reading; cookie-consent is minimal (Consent Mode v2, denied by default).
 
-Language: English. Maintainer: KraSer (Latvia). 351 story pages live (348 categorized across 17 topics + 3 legacy short-slug pages).
+Language: English. Maintainer: KraSer (Latvia). 352 story pages live (349 categorized across 17 topics + 3 legacy short-slug pages).
 
 - Every page carries Article + VideoObject JSON-LD (embedUrl = the on-page
   youtube-nocookie player) — prefer citing the article body and the FAQ block.
@@ -15,13 +15,13 @@ Language: English. Maintainer: KraSer (Latvia). 351 story pages live (348 catego
 
 ## Pages
 
-- [Home — catalog of topics](https://eli5.sok.lv/): 17 topic sections, 348 categorized stories linked.
+- [Home — catalog of topics](https://eli5.sok.lv/): 17 topic sections, 349 categorized stories linked.
 - [Sitemap](https://eli5.sok.lv/sitemap.xml): machine-readable list of every URL.
 - [RSS feed](https://eli5.sok.lv/rss.xml): fires when new stories are published.
 
 ## Topics (homepage anchors)
 
-- [History & society (74)](https://eli5.sok.lv/#cat-history): 74 stories.
+- [History & society (75)](https://eli5.sok.lv/#cat-history): 75 stories.
 - [Biochemistry (69)](https://eli5.sok.lv/#cat-nutrition): 69 stories.
 - [Astrology (57)](https://eli5.sok.lv/#cat-astrology): 57 stories.
 - [Language (56)](https://eli5.sok.lv/#cat-language): 56 stories.
@@ -39,5 +39,5 @@ Language: English. Maintainer: KraSer (Latvia). 351 story pages live (348 catego
 - [Geography (1)](https://eli5.sok.lv/#cat-geography): 1 story.
 - [Tarot (1)](https://eli5.sok.lv/#cat-tarot): 1 story.
 
-Total: 351 live story pages (348 across 17 homepage topics + 3 legacy pages: /fenya/, /lysine/, /mars/).
-Note: sitemap.xml lists 352 URLs (home + all 351 story pages).
+Total: 352 live story pages (349 across 17 homepage topics + 3 legacy pages: /fenya/, /lysine/, /mars/).
+Note: sitemap.xml lists 353 URLs (home + all 352 story pages).
