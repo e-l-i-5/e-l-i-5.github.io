@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,116 +34,128 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Ten Commandments Explained: The Hidden Math, Origins & Modern Wars", "description": "The Ten Commandments as humanity's house rules: hidden math, ancient origins and the modern wars fought over the list.", "image": "https://i.ytimg.com/vi/i7vRyYaOuLs/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/decalogue-pizza-slice-math/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Ten Commandments Explained: The Hidden Math, Origins & Modern Wars", "description": "The Ten Commandments as humanity's house rules: hidden math, ancient origins and the modern wars fought over the list.", "thumbnailUrl": ["https://i.ytimg.com/vi/i7vRyYaOuLs/hqdefault.jpg"], "uploadDate": "2026-09-19T00:00:00+00:00", "duration": "PT7M59S", "contentUrl": "https://www.youtube.com/watch?v=i7vRyYaOuLs", "embedUrl": "https://www.youtube-nocookie.com/embed/i7vRyYaOuLs", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does \"Decalogue\" actually mean?", "acceptedAnswer": {"@type": "Answer", "text": "Decalogue is the formal name for the Ten Commandments, and it literally means \"ten words\" -- a fitting name for a list understood as ten short, weighty statements that form the core of the biblical house rules."}}, {"@type": "Question", "name": "How can Exodus contain 17 verses but only ten commandments?", "acceptedAnswer": {"@type": "Answer", "text": "Because the ten commandments are a way of slicing the text, not the verse count itself. The commandment material in Exodus runs 17 verses, and different religious traditions divide those verses into ten commandments with the cuts in different places -- one tradition's introduction is another's first commandment, and two verses that join in one count split in another."}}, {"@type": "Question", "name": "Do all religions count the ten commandments the same way?", "acceptedAnswer": {"@type": "Answer", "text": "No. Jewish, Christian and Islamic perspectives all honor the tradition, but each counts -- and emphasizes -- along its own lines, the way different people slice the same pizza differently. The central do's and don'ts stay stable; the numbering is where the traditions part ways."}}, {"@type": "Question", "name": "Why are the Ten Commandments debated in courtrooms today?", "acceptedAnswer": {"@type": "Answer", "text": "Because displays of the stone tablets on public grounds, including public classrooms, raise modern legal questions about religion and the state. Ancient verses have become evidence in fiery contemporary arguments -- the same texts Moses carried are now read by lawyers and judges."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/decalogue-pizza-slice-math/#article", "headline": "The Ten Commandments Explained: The Hidden Math, Origins & Modern Wars", "description": "The Ten Commandments as humanity's house rules: hidden math, ancient origins and the modern wars fought over the list.", "image": "https://i.ytimg.com/vi/i7vRyYaOuLs/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/decalogue-pizza-slice-math/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/decalogue-pizza-slice-math/#video-i7vRyYaOuLs"}, {"@id": "https://eli5.sok.lv/decalogue-pizza-slice-math/#video-lQTwpBiMbUA"}], "citation": "https://en.wikipedia.org/wiki/Ten_Commandments"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/decalogue-pizza-slice-math/#video-i7vRyYaOuLs", "name": "The Ten Commandments Explained: The Hidden Math, Origins & Modern Wars", "description": "The Ten Commandments as humanity's house rules: hidden math, ancient origins and the modern wars fought over the list.", "thumbnailUrl": ["https://i.ytimg.com/vi/i7vRyYaOuLs/hqdefault.jpg"], "uploadDate": "2026-09-19T02:44:52-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/i7vRyYaOuLs", "contentUrl": "https://www.youtube.com/watch?v=i7vRyYaOuLs", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M59S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/decalogue-pizza-slice-math/#video-lQTwpBiMbUA", "name": "The Mirror Hidden in the Two Tablets", "description": "Ask anyone why the Ten Commandments came on two stone tablets, and the answer is usually practical: ten long rules", "thumbnailUrl": ["https://i.ytimg.com/vi/lQTwpBiMbUA/hqdefault.jpg"], "uploadDate": "2026-09-18T06:42:04-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/lQTwpBiMbUA", "contentUrl": "https://www.youtube.com/watch?v=lQTwpBiMbUA", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT59S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/decalogue-pizza-slice-math/#faq", "mainEntity": [{"@type": "Question", "name": "What does \"Decalogue\" actually mean?", "acceptedAnswer": {"@type": "Answer", "text": "Decalogue is the formal name for the Ten Commandments, and it literally means \"ten words\" -- a fitting name for a list understood as ten short, weighty statements that form the core of the biblical house rules."}}, {"@type": "Question", "name": "How can Exodus contain 17 verses but only ten commandments?", "acceptedAnswer": {"@type": "Answer", "text": "Because the ten commandments are a way of slicing the text, not the verse count itself. The commandment material in Exodus runs 17 verses, and different religious traditions divide those verses into ten commandments with the cuts in different places -- one tradition's introduction is another's first commandment, and two verses that join in one count split in another."}}, {"@type": "Question", "name": "Do all religions count the ten commandments the same way?", "acceptedAnswer": {"@type": "Answer", "text": "No. Jewish, Christian and Islamic perspectives all honor the tradition, but each counts -- and emphasizes -- along its own lines, the way different people slice the same pizza differently. The central do's and don'ts stay stable; the numbering is where the traditions part ways."}}, {"@type": "Question", "name": "Why are the Ten Commandments debated in courtrooms today?", "acceptedAnswer": {"@type": "Answer", "text": "Because displays of the stone tablets on public grounds, including public classrooms, raise modern legal questions about religion and the state. Ancient verses have become evidence in fiery contemporary arguments -- the same texts Moses carried are now read by lawyers and judges."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Ten Commandments Explained: The Hidden Math, Origins &amp; Modern Wars</h1>
+<div class="tldr"><strong>TL;DR</strong>The Ten Commandments as humanity&#x27;s house rules: hidden math, ancient origins and the modern wars fought over the list.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:59</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/i7vRyYaOuLs" title="The Ten Commandments Explained: The Hidden Math, Origins &amp; Modern Wars" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Ten Commandments Explained: The Hidden Math, Origins &amp; Modern Wars</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Ten Commandments Explained: The Hidden Math, Origins &amp; Modern Wars</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The Mirror Hidden in the Two Tablets (0:58)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="lQTwpBiMbUA" data-title="The Mirror Hidden in the Two Tablets" role="button" tabindex="0" aria-label="Load Short video: The Mirror Hidden in the Two Tablets" style="background-image:url(https://i.ytimg.com/vi/lQTwpBiMbUA/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/lQTwpBiMbUA/hqdefault.jpg" alt="The Mirror Hidden in the Two Tablets" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=lQTwpBiMbUA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
 <p>Imagine humanity is one giant family moving into a massive house together. Before anyone unpacks, someone pins a list of non-negotiable house rules to the refrigerator. For thousands of years, billions of people have treated one such list exactly that way: the Ten Commandments, known in the tradition as the Decalogue. The story says they arrived in the Sinai desert, carved on stone tablets -- and, after an episode with a golden calf that went very wrong, delivered a second time. Ten rules, carved in stone, for the whole household of humanity.</p>
-<p>Here is the twist that surprises almost everyone: if you open the Book of Exodus and count, the commandment text actually runs for 17 verses, not 10. So where did the round number go? Think of the text as a pizza and the ten commandments as slices. The verses are the whole pizza -- and different traditions cut it differently. One tradition's "first slice" is another tradition's introduction; one tradition joins two verses into a single slice where another splits them apart. Everyone ends up with exactly ten slices, but the cutting lines run in different places -- which is why the "same" ten commandments are not numbered the same way everywhere.</p>
-<p>And the traditions themselves are not one voice. Judaism reads the list in its own order and emphasis, Christianity carries its own counting lines, and Islam honors the same Sinai story from within its own perspective -- each keeping the core rules while drawing the pizza slices along its own lines. The do's and don'ts at the center stay remarkably stable: honesty, respect for family, for life, for property, for the sacred. The counting is where the families disagree.</p>
-<p>That ancient math is not just a curiosity for scholars -- it is alive in modern courtrooms. Stone tablets of the Ten Commandments have sparked fiery legal battles over whether they belong in public classrooms and on government grounds, with lawyers arguing over the very same verses that came down from Sinai. A list that is thousands of years old keeps generating fresh debates, plus a whole afterlife in pop culture -- the phrase "written in stone" and a hundred movie scenes owe it a debt.</p>
-<p>So what is the takeaway of the hidden math? That a "simple" list of ten is really a living text: 17 verses of history, sliced into tens by different communities, argued over in courtrooms, and still pinned to the refrigerator of humanity's giant shared house. The rules are old; the arguments about how to read them are brand new every generation.</p>
+<p>Here is the twist that surprises almost everyone: if you open the Book of Exodus and count, the commandment text actually runs for 17 verses, not 10. So where did the round number go? Think of the text as a pizza and the ten commandments as slices. The verses are the whole pizza -- and different traditions cut it differently. One tradition&#x27;s &quot;first slice&quot; is another tradition&#x27;s introduction; one tradition joins two verses into a single slice where another splits them apart. Everyone ends up with exactly ten slices, but the cutting lines run in different places -- which is why the &quot;same&quot; ten commandments are not numbered the same way everywhere.</p>
+<p>And the traditions themselves are not one voice. Judaism reads the list in its own order and emphasis, Christianity carries its own counting lines, and Islam honors the same Sinai story from within its own perspective -- each keeping the core rules while drawing the pizza slices along its own lines. The do&#x27;s and don&#x27;ts at the center stay remarkably stable: honesty, respect for family, for life, for property, for the sacred. The counting is where the families disagree.</p>
+<p>That ancient math is not just a curiosity for scholars -- it is alive in modern courtrooms. Stone tablets of the Ten Commandments have sparked fiery legal battles over whether they belong in public classrooms and on government grounds, with lawyers arguing over the very same verses that came down from Sinai. A list that is thousands of years old keeps generating fresh debates, plus a whole afterlife in pop culture -- the phrase &quot;written in stone&quot; and a hundred movie scenes owe it a debt.</p>
+<p>So what is the takeaway of the hidden math? That a &quot;simple&quot; list of ten is really a living text: 17 verses of history, sliced into tens by different communities, argued over in courtrooms, and still pinned to the refrigerator of humanity&#x27;s giant shared house. The rules are old; the arguments about how to read them are brand new every generation.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>The Ten Commandments (the Decalogue) began as humanity's house rules, delivered in the Sinai desert on stone tablets -- twice, after the golden calf episode.</li>
+<li>The Ten Commandments (the Decalogue) began as humanity&#x27;s house rules, delivered in the Sinai desert on stone tablets -- twice, after the golden calf episode.</li>
 <li>Exodus actually contains 17 verses of commandment text: like slices of one pizza, Jewish, Christian and Islamic traditions each cut the same text into ten commandments with the slicing lines in different places.</li>
-<li>The ancient tablets still spark fiery modern courtroom battles over public classrooms, proving the "hidden math" of the list is a living debate, not a museum piece.</li>
+<li>The ancient tablets still spark fiery modern courtroom battles over public classrooms, proving the &quot;hidden math&quot; of the list is a living debate, not a museum piece.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>What does "Decalogue" actually mean?</h3>
-<p>Decalogue is the formal name for the Ten Commandments, and it literally means "ten words" -- a fitting name for a list understood as ten short, weighty statements that form the core of the biblical house rules.</p>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>What does &quot;Decalogue&quot; actually mean?</h3>
+<p>Decalogue is the formal name for the Ten Commandments, and it literally means &quot;ten words&quot; -- a fitting name for a list understood as ten short, weighty statements that form the core of the biblical house rules.</p>
 <h3>How can Exodus contain 17 verses but only ten commandments?</h3>
-<p>Because the ten commandments are a way of slicing the text, not the verse count itself. The commandment material in Exodus runs 17 verses, and different religious traditions divide those verses into ten commandments with the cuts in different places -- one tradition's introduction is another's first commandment, and two verses that join in one count split in another.</p>
+<p>Because the ten commandments are a way of slicing the text, not the verse count itself. The commandment material in Exodus runs 17 verses, and different religious traditions divide those verses into ten commandments with the cuts in different places -- one tradition&#x27;s introduction is another&#x27;s first commandment, and two verses that join in one count split in another.</p>
 <h3>Do all religions count the ten commandments the same way?</h3>
-<p>No. Jewish, Christian and Islamic perspectives all honor the tradition, but each counts -- and emphasizes -- along its own lines, the way different people slice the same pizza differently. The central do's and don'ts stay stable; the numbering is where the traditions part ways.</p>
+<p>No. Jewish, Christian and Islamic perspectives all honor the tradition, but each counts -- and emphasizes -- along its own lines, the way different people slice the same pizza differently. The central do&#x27;s and don&#x27;ts stay stable; the numbering is where the traditions part ways.</p>
 <h3>Why are the Ten Commandments debated in courtrooms today?</h3>
 <p>Because displays of the stone tablets on public grounds, including public classrooms, raise modern legal questions about religion and the state. Ancient verses have become evidence in fiery contemporary arguments -- the same texts Moses carried are now read by lawyers and judges.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Ten_Commandments" rel="noopener noreferrer">Ten Commandments — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=i7vRyYaOuLs" rel="noopener noreferrer">https://www.youtube.com/watch?v=i7vRyYaOuLs</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=i7vRyYaOuLs&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/but/">Book850</a>:</strong> <a href="https://be850.sok.lv/but/">Ch 63: But (but)</a> &mdash; <span class="rel-desc">Basic English word #63 &#x27;but&#x27;: The but says: two says, and the against between them. The say of me went; the say of you came...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-26/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-26/">Sky Chapter · Chapter 6 / Day 6 — “Mars Crosses the Line”</a> &mdash; <span class="rel-desc">Mars crossed the line. At 0° Virgo he has stepped out of the fire and into the workshop, while Jupiter sits almost pinned in Leo...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-11/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-11/">The Architecture of Endurance: Pausing Before the Spark Sparks</a> &mdash; <span class="rel-desc">From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today&#x27;s Tarot reading explores endurance.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -159,7 +171,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

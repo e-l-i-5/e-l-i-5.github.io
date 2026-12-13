@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,112 +34,131 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "How Medieval Russia Built a Giant Empire in 174 Years!", "description": "Picture a chaotic playground sandbox where one determined kid grabs a crown, conquers all the sand", "image": "https://i.ytimg.com/vi/CZC0Y7WGBgI/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-07", "mainEntityOfPage": "https://eli5.sok.lv/russia-sandbox-empire/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "How Medieval Russia Built a Giant Empire in 174 Years!", "description": "Picture a chaotic playground sandbox where one determined kid grabs a crown, conquers all the sand", "thumbnailUrl": ["https://i.ytimg.com/vi/CZC0Y7WGBgI/hqdefault.jpg"], "uploadDate": "2026-11-07T00:00:00+00:00", "duration": "PT8M7S", "contentUrl": "https://www.youtube.com/watch?v=CZC0Y7WGBgI", "embedUrl": "https://www.youtube-nocookie.com/embed/CZC0Y7WGBgI", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What was the Oprichnina?", "acceptedAnswer": {"@type": "Answer", "text": "It was Ivan the Terrible's dreaded secret police. Instead of protecting the kingdom from outside enemies, it smashed up his own sandbox — terrorizing his own people so that absolute rule would go unchallenged."}}, {"@type": "Question", "name": "How fast did the empire actually grow?", "acceptedAnswer": {"@type": "Answer", "text": "Pioneers expanded the country by about 35,000 square kilometers every single year, pushing all the way across Siberia to the Pacific Ocean. In the same 174 years the population climbed from 6 million to 15.7 million people."}}, {"@type": "Question", "name": "Why does the story end with a question?", "acceptedAnswer": {"@type": "Answer", "text": "Because the video asks what the heavy cost of autocracy really was. Serfdom glued peasants to the land, the church split, and the secret police ruled by fear — so the giant empire of 1721 raises an honest question: was it truly great?"}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/russia-sandbox-empire/#article", "headline": "How Medieval Russia Built a Giant Empire in 174 Years!", "description": "Picture a chaotic playground sandbox where one determined kid grabs a crown, conquers all the sand", "image": "https://i.ytimg.com/vi/CZC0Y7WGBgI/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-07", "mainEntityOfPage": "https://eli5.sok.lv/russia-sandbox-empire/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/russia-sandbox-empire/#video-CZC0Y7WGBgI"}, {"@id": "https://eli5.sok.lv/russia-sandbox-empire/#video-AN4smQtFRLM"}, {"@id": "https://eli5.sok.lv/russia-sandbox-empire/#video-aL-aSq3CEcM"}], "citation": "https://en.wikipedia.org/wiki/Tsardom_of_Russia"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russia-sandbox-empire/#video-CZC0Y7WGBgI", "name": "How Medieval Russia Built a Giant Empire in 174 Years!", "description": "Picture a chaotic playground sandbox where one determined kid grabs a crown, conquers all the sand", "thumbnailUrl": ["https://i.ytimg.com/vi/CZC0Y7WGBgI/hqdefault.jpg"], "uploadDate": "2026-11-07T06:14:44-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/CZC0Y7WGBgI", "contentUrl": "https://www.youtube.com/watch?v=CZC0Y7WGBgI", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT8M7S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russia-sandbox-empire/#video-AN4smQtFRLM", "name": "How Medieval Russia Survived Its Awkward Teenage Growth Spurt!", "description": "Have you ever seen a teenager grow six inches in a single summer and trip over their own feet", "thumbnailUrl": ["https://i.ytimg.com/vi/AN4smQtFRLM/hqdefault.jpg"], "uploadDate": "2026-11-07T06:44:33-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/AN4smQtFRLM", "contentUrl": "https://www.youtube.com/watch?v=AN4smQtFRLM", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT5M20S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russia-sandbox-empire/#video-aL-aSq3CEcM", "name": "Why Did Russian Kings Secretly Call Themselves \"Caesar\"?", "description": "Tsar is simply Caesar in Russian: Ivan the Terrible crowned himself in 1547 and Rome's shadow moved to the Third Rome.", "thumbnailUrl": ["https://i.ytimg.com/vi/aL-aSq3CEcM/hqdefault.jpg"], "uploadDate": "2026-11-07T06:10:26-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/aL-aSq3CEcM", "contentUrl": "https://www.youtube.com/watch?v=aL-aSq3CEcM", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M15S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/russia-sandbox-empire/#faq", "mainEntity": [{"@type": "Question", "name": "What was the Oprichnina?", "acceptedAnswer": {"@type": "Answer", "text": "It was Ivan the Terrible's dreaded secret police. Instead of protecting the kingdom from outside enemies, it smashed up his own sandbox — terrorizing his own people so that absolute rule would go unchallenged."}}, {"@type": "Question", "name": "How fast did the empire actually grow?", "acceptedAnswer": {"@type": "Answer", "text": "Pioneers expanded the country by about 35,000 square kilometers every single year, pushing all the way across Siberia to the Pacific Ocean. In the same 174 years the population climbed from 6 million to 15.7 million people."}}, {"@type": "Question", "name": "Why does the story end with a question?", "acceptedAnswer": {"@type": "Answer", "text": "Because the video asks what the heavy cost of autocracy really was. Serfdom glued peasants to the land, the church split, and the secret police ruled by fear — so the giant empire of 1721 raises an honest question: was it truly great?"}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>How Medieval Russia Built a Giant Empire in 174 Years!</h1>
+<div class="tldr"><strong>TL;DR</strong>Picture a chaotic playground sandbox where one determined kid grabs a crown, conquers all the sand</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 8:07</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/CZC0Y7WGBgI" title="How Medieval Russia Built a Giant Empire in 174 Years!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">How Medieval Russia Built a Giant Empire in 174 Years!</p>
+<p class="vid-cap"><strong>Explainer:</strong> How Medieval Russia Built a Giant Empire in 174 Years!</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> How Medieval Russia Survived Its Awkward Teenage Growth Spurt! (5:20)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="AN4smQtFRLM" data-title="How Medieval Russia Survived Its Awkward Teenage Growth Spurt!" role="button" tabindex="0" aria-label="Load Explainer video: How Medieval Russia Survived Its Awkward Teenage Growth Spurt!" style="background-image:url(https://i.ytimg.com/vi/AN4smQtFRLM/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/AN4smQtFRLM/hqdefault.jpg" alt="How Medieval Russia Survived Its Awkward Teenage Growth Spurt!" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=AN4smQtFRLM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Why Did Russian Kings Secretly Call Themselves &quot;Caesar&quot;? (1:15)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="aL-aSq3CEcM" data-title="Why Did Russian Kings Secretly Call Themselves &quot;Caesar&quot;?" role="button" tabindex="0" aria-label="Load Short video: Why Did Russian Kings Secretly Call Themselves &quot;Caesar&quot;?" style="background-image:url(https://i.ytimg.com/vi/aL-aSq3CEcM/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/aL-aSq3CEcM/hqdefault.jpg" alt="Why Did Russian Kings Secretly Call Themselves &quot;Caesar&quot;?" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=aL-aSq3CEcM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
 <p>Picture a chaotic playground sandbox where one determined kid grabs a crown, conquers all the sand, and builds the biggest sandcastle in history. Between 1547 and 1721, Russia did exactly that with real territory: a frozen, isolated realm turned into the colossal Tsardom of Russia, one of the biggest nations on Earth. But holding a giant sandbox together is pure chaos — and this story is about the strange tools the builders used to keep the sand from crumbling.</p>
-<p>The first builder, Ivan the Terrible, crowned himself the first "Caesar" — Tsar — in 1547 and quickly showed what absolute power looks like. He conquered Kazan and Astrakhan along the Volga, then unleashed the Oprichnina, a dreaded secret police that smashed up his own sandbox to keep everyone afraid of everyone else. When he died, the throne turned into an epic game of musical chairs: the Time of Troubles (1598–1613) brought famine, a false Dmitri claiming to be the lost heir, and foreign invaders walking straight into the kingdom.</p>
+<p>The first builder, Ivan the Terrible, crowned himself the first &quot;Caesar&quot; — Tsar — in 1547 and quickly showed what absolute power looks like. He conquered Kazan and Astrakhan along the Volga, then unleashed the Oprichnina, a dreaded secret police that smashed up his own sandbox to keep everyone afraid of everyone else. When he died, the throne turned into an epic game of musical chairs: the Time of Troubles (1598–1613) brought famine, a false Dmitri claiming to be the lost heir, and foreign invaders walking straight into the kingdom.</p>
 <p>The Romanovs stepped in as the strict parents of the realm. Their rules were harsh but effective: the 1649 law code glued peasants to the dirt with strict serfdom laws, and the 1667 church reform split believers so deeply that the Old Believers broke away rather than obey. Meanwhile the pioneers kept expanding the sandbox at a jaw-dropping 35,000 square kilometers every single year, all the way to the Pacific Ocean, while the population climbed from 6 million to 15.7 million people.</p>
 <p>The final rebuild came from Peter the Great and his extreme makeover: he taxed beards, rebuilt society from scratch on European models, and raised St. Petersburg out of a swamp. In 1721 the Tsardom officially became the mighty Russian Empire. But the video ends with an honest question — what was the heavy cost of autocracy, and was it truly great? A sandcastle built on fear stands tall; it just never feels safe.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Between 1547 and 1721 Russia grew from a frozen realm into the Tsardom — expanding about 35,000 km² every year to the Pacific, with its population rising from 6 to 15.7 million.</li>
-<li>The builders used harsh tools: Ivan's Oprichnina secret police, the 1649 code gluing peasants to the land, and the 1667 church schism that split off the Old Believers.</li>
-<li>Peter the Great's extreme makeover — beard tax, westernization, St. Petersburg in a swamp — turned the Tsardom into the Russian Empire in 1721.</li>
+<li>The builders used harsh tools: Ivan&#x27;s Oprichnina secret police, the 1649 code gluing peasants to the land, and the 1667 church schism that split off the Old Believers.</li>
+<li>Peter the Great&#x27;s extreme makeover — beard tax, westernization, St. Petersburg in a swamp — turned the Tsardom into the Russian Empire in 1721.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What was the Oprichnina?</h3>
-<p>It was Ivan the Terrible's dreaded secret police. Instead of protecting the kingdom from outside enemies, it smashed up his own sandbox — terrorizing his own people so that absolute rule would go unchallenged.</p>
+<p>It was Ivan the Terrible&#x27;s dreaded secret police. Instead of protecting the kingdom from outside enemies, it smashed up his own sandbox — terrorizing his own people so that absolute rule would go unchallenged.</p>
 <h3>How fast did the empire actually grow?</h3>
 <p>Pioneers expanded the country by about 35,000 square kilometers every single year, pushing all the way across Siberia to the Pacific Ocean. In the same 174 years the population climbed from 6 million to 15.7 million people.</p>
 <h3>Why does the story end with a question?</h3>
 <p>Because the video asks what the heavy cost of autocracy really was. Serfdom glued peasants to the land, the church split, and the secret police ruled by fear — so the giant empire of 1721 raises an honest question: was it truly great?</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Tsardom_of_Russia" rel="noopener noreferrer">Tsardom of Russia — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=CZC0Y7WGBgI" rel="noopener noreferrer">https://www.youtube.com/watch?v=CZC0Y7WGBgI</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-27/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-27/">Sky Chapter · Chapter 7 / Day 7 — “The Wheel Holds”</a> &mdash; <span class="rel-desc">The Moon came home to Cancer and did exactly what yesterday&#x27;s cliffhanger promised: at 8°14′ she squares retrograde Saturn at...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-01/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-01/">First Step by the Daugava</a> &mdash; <span class="rel-desc">Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -155,7 +174,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

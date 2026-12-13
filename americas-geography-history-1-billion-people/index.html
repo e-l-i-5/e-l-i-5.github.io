@@ -41,6 +41,7 @@ main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
 h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
 .sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
 .badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
 .tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
 .tldr strong{color:var(--accent-2);margin-right:.35rem}
 .card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
@@ -54,10 +55,23 @@ details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95re
 ul.short{margin:.4rem 0;padding-left:1.2rem}
 ul.short li{margin:.4rem 0}
 .watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
-.vid{margin:0 0 1.25rem}
+.vid{margin:0 0 1.15rem}
 .vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
+.vid-short{text-align:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
+.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
 a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
 a:hover{color:var(--accent-2)}
 .btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
@@ -69,27 +83,37 @@ a:hover{color:var(--accent-2)}
 footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Understanding the Americas: How Geography and History Shaped One Billion People", "description": "Explore how the Americas stretch 14,000 kilometers across 35 nations, housing over one billion people from the Arctic to the tropics.", "image": "https://i.ytimg.com/vi/bzm7GimMucI/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-18", "mainEntityOfPage": "https://eli5.sok.lv/americas-geography-history-1-billion-people/", "about": {"@type": "Thing", "name": "geography"}, "citation": "https://en.wikipedia.org/wiki/Americas"}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Understanding the Americas: How Geography and History Shaped One Billion People", "description": "Explore how the Americas stretch 14,000 kilometers across 35 nations, housing over one billion people from the Arctic to the tropics.", "thumbnailUrl": ["https://i.ytimg.com/vi/bzm7GimMucI/hqdefault.jpg"], "uploadDate": "2026-11-18 04:57:22-08:00", "duration": "PT7M17S", "contentUrl": "https://www.youtube.com/watch?v=bzm7GimMucI", "embedUrl": "https://www.youtube-nocookie.com/embed/bzm7GimMucI", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are the Americas?", "acceptedAnswer": {"@type": "Answer", "text": "The Americas consist of the combined landmass of North America and South America in the Western Hemisphere. Together, they form Earth's second-largest continent by land area and cover about 8% of the planet's total surface."}}, {"@type": "Question", "name": "How many countries and people live in the Americas?", "acceptedAnswer": {"@type": "Answer", "text": "The Americas are home to over one billion people spread across 35 independent countries. Remarkably, around two-thirds of the entire population resides within just three of these nations."}}, {"@type": "Question", "name": "Where does the name \"America\" come from?", "acceptedAnswer": {"@type": "Answer", "text": "Historical records and early 1507 world maps link the name to Italian navigator Amerigo Vespucci, alongside alternative theories referencing merchant Richard Amerike. European cartographers adopted the label as they mapped the Western Hemisphere."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/americas-geography-history-1-billion-people/#article", "headline": "Understanding the Americas: How Geography and History Shaped One Billion People", "description": "Explore how the Americas stretch 14,000 kilometers across 35 nations, housing over one billion people from the Arctic to the tropics.", "image": "https://i.ytimg.com/vi/bzm7GimMucI/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-18", "mainEntityOfPage": "https://eli5.sok.lv/americas-geography-history-1-billion-people/", "about": {"@type": "Thing", "name": "geography"}, "video": [{"@id": "https://eli5.sok.lv/americas-geography-history-1-billion-people/#video-bzm7GimMucI"}, {"@id": "https://eli5.sok.lv/americas-geography-history-1-billion-people/#video-3touWt-k4Co"}, {"@id": "https://eli5.sok.lv/americas-geography-history-1-billion-people/#video-LIqnbfElIyk"}], "citation": "https://en.wikipedia.org/wiki/Americas"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/americas-geography-history-1-billion-people/#video-bzm7GimMucI", "name": "Understanding the Americas: How Geography and History Shaped One Billion People", "description": "Explore how the Americas stretch 14,000 kilometers across 35 nations, housing over one billion people from the Arctic to the tropics.", "thumbnailUrl": ["https://i.ytimg.com/vi/bzm7GimMucI/hqdefault.jpg"], "uploadDate": "2026-11-18T04:57:22-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/bzm7GimMucI", "contentUrl": "https://www.youtube.com/watch?v=bzm7GimMucI", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M17S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/americas-geography-history-1-billion-people/#video-3touWt-k4Co", "name": "Country or Continent? How America Got Its Name", "description": "A 1507 map named the New World after Amerigo Vespucci; the word then split: one country in English, a continent in Spanish.", "thumbnailUrl": ["https://i.ytimg.com/vi/3touWt-k4Co/hqdefault.jpg"], "uploadDate": "2026-11-19T00:00:00+00:00", "embedUrl": "https://www.youtube-nocookie.com/embed/3touWt-k4Co", "contentUrl": "https://www.youtube.com/watch?v=3touWt-k4Co", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT3M54S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/americas-geography-history-1-billion-people/#video-LIqnbfElIyk", "name": "Why \"American\" Starts So Many Arguments Online (ELI5)", "description": "Why do people online always argue over who gets to be called an \"American\"? 🌍✂️ Explain Like I'm Five (ELI5): It actually has nothing to do with geography—and everything to do with language! Depending on whether you gro", "thumbnailUrl": ["https://i.ytimg.com/vi/LIqnbfElIyk/hqdefault.jpg"], "uploadDate": "2026-11-18T04:52:05-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/LIqnbfElIyk", "contentUrl": "https://www.youtube.com/watch?v=LIqnbfElIyk", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M21S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/americas-geography-history-1-billion-people/#faq", "mainEntity": [{"@type": "Question", "name": "What are the Americas?", "acceptedAnswer": {"@type": "Answer", "text": "The Americas consist of the combined landmass of North America and South America in the Western Hemisphere. Together, they form Earth's second-largest continent by land area and cover about 8% of the planet's total surface."}}, {"@type": "Question", "name": "How many countries and people live in the Americas?", "acceptedAnswer": {"@type": "Answer", "text": "The Americas are home to over one billion people spread across 35 independent countries. Remarkably, around two-thirds of the entire population resides within just three of these nations."}}, {"@type": "Question", "name": "Where does the name \"America\" come from?", "acceptedAnswer": {"@type": "Answer", "text": "Historical records and early 1507 world maps link the name to Italian navigator Amerigo Vespucci, alongside alternative theories referencing merchant Richard Amerike. European cartographers adopted the label as they mapped the Western Hemisphere."}}]}]}
 </script>
 </head>
 <body>
 <main>
 <nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-geography">Geography</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
-<span class="badge">ELI5 &middot; Geography</span>
+<span class="badge">ELI5 &middot; Geography</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Understanding the Americas: How Geography and History Shaped One Billion People</h1>
 <div class="tldr"><strong>TL;DR</strong>Explore how the Americas stretch 14,000 kilometers across 35 nations, housing over one billion people from the Arctic to the tropics.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:18</span></h2>
 <div class="vid vid-full">
 <iframe src="https://www.youtube-nocookie.com/embed/bzm7GimMucI" title="Understanding the Americas: How Geography and History Shaped One Billion People" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Understanding the Americas: How Geography and History Shaped One Billion People</p>
+<p class="vid-cap"><strong>Explainer:</strong> Understanding the Americas: How Geography and History Shaped One Billion People</p>
+</div>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> Country or Continent? How America Got Its Name (3:54)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="3touWt-k4Co" data-title="Country or Continent? How America Got Its Name" role="button" tabindex="0" aria-label="Load Explainer video: Country or Continent? How America Got Its Name" style="background-image:url(https://i.ytimg.com/vi/3touWt-k4Co/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/3touWt-k4Co/hqdefault.jpg" alt="Country or Continent? How America Got Its Name" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=3touWt-k4Co" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Why &quot;American&quot; Starts So Many Arguments Online (ELI5) (1:21)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="LIqnbfElIyk" data-title="Why &quot;American&quot; Starts So Many Arguments Online (ELI5)" role="button" tabindex="0" aria-label="Load Short video: Why &quot;American&quot; Starts So Many Arguments Online (ELI5)" style="background-image:url(https://i.ytimg.com/vi/LIqnbfElIyk/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/LIqnbfElIyk/hqdefault.jpg" alt="Why &quot;American&quot; Starts So Many Arguments Online (ELI5)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=LIqnbfElIyk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
 </div>
 </section>
 
@@ -126,18 +150,16 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
 
 <p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=bzm7GimMucI&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-10/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-10/">A Simple World Action Model Strips Out Denoising for Fast Control</a> &mdash; <span class="rel-desc">A simple feature-to-action regression method predicts action chunks directly from frozen visual features using L1 loss.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-10/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-10/">Sky Chapter · The Friction of First Intent</a> &mdash; <span class="rel-desc">The New Moon’s initial spark meets the hard edge of reality, turning yesterday&#x27;s optimism into a rigorous test of endurance.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-03/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-03/">Words Traveling Between Towns</a> &mdash; <span class="rel-desc">Learn Latvian possession with &#x27;Man ir...&#x27;, modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -153,6 +175,7 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
   }
 })();
 </script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

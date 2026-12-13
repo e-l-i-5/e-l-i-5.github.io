@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -28,100 +28,116 @@
 <meta property="og:description" content="For 500 years the world&#x27;s largest country has inflated, popped and refilled like a balloon — the cycle behind today&#x27;s map.">
 <meta property="og:url" content="https://eli5.sok.lv/500-year-map-cycle/">
 <meta property="og:site_name" content="ELI5">
-<meta property="og:image" content="https://i.ytimg.com/vi/CUA7NjGiGT4/hqdefault.jpg">
+<meta property="og:image" content="https://i.ytimg.com/vi/0L8Ct_LevzA/hqdefault.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The 500-Year Cycle Behind the World's Biggest Map!", "description": "For 500 years the world's largest country has inflated, popped and refilled like a balloon — the cycle behind today's map.", "image": "https://i.ytimg.com/vi/CUA7NjGiGT4/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-10", "mainEntityOfPage": "https://eli5.sok.lv/500-year-map-cycle/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The 500-Year Cycle Behind the World's Biggest Map!", "description": "For 500 years the world's largest country has inflated, popped and refilled like a balloon — the cycle behind today's map.", "thumbnailUrl": ["https://i.ytimg.com/vi/CUA7NjGiGT4/hqdefault.jpg"], "uploadDate": "2026-11-10T00:00:00+00:00", "duration": "", "contentUrl": "https://www.youtube.com/watch?v=CUA7NjGiGT4", "embedUrl": "https://www.youtube-nocookie.com/embed/CUA7NjGiGT4", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do people compare the country to a balloon?", "acceptedAnswer": {"@type": "Answer", "text": "Because its territory has never stayed still for long. For five centuries it has inflated across Siberia to Alaska, held its biggest size as the Soviet Union, burst into 15 pieces in 1991, and has been struggling over its edges ever since. The shape keeps breathing, and each stage of the cycle explains the next one."}}, {"@type": "Question", "name": "Why did a country with no mountains keep expanding?", "acceptedAnswer": {"@type": "Answer", "text": "Because an open plain has no natural walls. For a small kingdom around Moscow, the only defense was distance — push the border so far away that no enemy could easily reach the center. Add the fur trade, which was the valuable oil of that era, and the march east across Siberia became almost unstoppable."}}, {"@type": "Question", "name": "What exactly popped in 1991?", "acceptedAnswer": {"@type": "Answer", "text": "The Soviet Union. It had locked many nations — Ukraine, Georgia, Central Asia and others — into one superpower after World War II. In 1991 that union dissolved into 15 separate countries within months, and the map jumped back to borders centuries older."}}, {"@type": "Question", "name": "Is the cycle really predictable?", "acceptedAnswer": {"@type": "Answer", "text": "Not in dates — in pattern. Nobody can say when the next breath comes. What the 500-year record shows is the shape of the cycle: growth driven by security and resources, collapse driven by the overstretched size, and a new struggle over the line afterwards. Today's headlines are part of that pattern, not an exception to it."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/500-year-map-cycle/#article", "headline": "The 500-Year Cycle Behind the World's Biggest Map!", "description": "For 500 years the world's largest country has inflated, popped and refilled like a balloon — the cycle behind today's map.", "image": "https://i.ytimg.com/vi/0L8Ct_LevzA/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-10", "mainEntityOfPage": "https://eli5.sok.lv/500-year-map-cycle/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/500-year-map-cycle/#video-0L8Ct_LevzA"}, {"@id": "https://eli5.sok.lv/500-year-map-cycle/#video-BSwxKUBqM8c"}, {"@id": "https://eli5.sok.lv/500-year-map-cycle/#video-CUA7NjGiGT4"}], "citation": "https://en.wikipedia.org/wiki/Territorial_evolution_of_Russia"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/500-year-map-cycle/#video-0L8Ct_LevzA", "name": "How the World's Biggest Country Built Its Giant Map Puzzle!", "description": "Discover how Russia spent over 500 years playing geopolitical Tetris to become the largest country on Earth, covering one-eighth of the planet.", "thumbnailUrl": ["https://i.ytimg.com/vi/0L8Ct_LevzA/hqdefault.jpg"], "uploadDate": "2026-11-10T01:45:52-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/0L8Ct_LevzA", "contentUrl": "https://www.youtube.com/watch?v=0L8Ct_LevzA", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT8M25S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/500-year-map-cycle/#video-BSwxKUBqM8c", "name": "Why Russia's Borders Work Like a Giant Exploding Balloon", "description": "Discover how Russia's borders have expanded, stretched, and popped like a giant balloon over the last 400 years.", "thumbnailUrl": ["https://i.ytimg.com/vi/BSwxKUBqM8c/hqdefault.jpg"], "uploadDate": "2026-11-10T01:48:52-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/BSwxKUBqM8c", "contentUrl": "https://www.youtube.com/watch?v=BSwxKUBqM8c", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT4M58S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/500-year-map-cycle/#video-CUA7NjGiGT4", "name": "The 500-Year Cycle Behind the World's Biggest Map!", "description": "For 500 years the world's largest country has inflated, popped and refilled like a balloon — the cycle behind today's map.", "thumbnailUrl": ["https://i.ytimg.com/vi/CUA7NjGiGT4/hqdefault.jpg"], "uploadDate": "2026-11-10T01:42:54-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/CUA7NjGiGT4", "contentUrl": "https://www.youtube.com/watch?v=CUA7NjGiGT4", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M26S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/500-year-map-cycle/#faq", "mainEntity": [{"@type": "Question", "name": "Why do people compare the country to a balloon?", "acceptedAnswer": {"@type": "Answer", "text": "Because its territory has never stayed still for long. For five centuries it has inflated across Siberia to Alaska, held its biggest size as the Soviet Union, burst into 15 pieces in 1991, and has been struggling over its edges ever since. The shape keeps breathing, and each stage of the cycle explains the next one."}}, {"@type": "Question", "name": "Why did a country with no mountains keep expanding?", "acceptedAnswer": {"@type": "Answer", "text": "Because an open plain has no natural walls. For a small kingdom around Moscow, the only defense was distance — push the border so far away that no enemy could easily reach the center. Add the fur trade, which was the valuable oil of that era, and the march east across Siberia became almost unstoppable."}}, {"@type": "Question", "name": "What exactly popped in 1991?", "acceptedAnswer": {"@type": "Answer", "text": "The Soviet Union. It had locked many nations — Ukraine, Georgia, Central Asia and others — into one superpower after World War II. In 1991 that union dissolved into 15 separate countries within months, and the map jumped back to borders centuries older."}}, {"@type": "Question", "name": "Is the cycle really predictable?", "acceptedAnswer": {"@type": "Answer", "text": "Not in dates — in pattern. Nobody can say when the next breath comes. What the 500-year record shows is the shape of the cycle: growth driven by security and resources, collapse driven by the overstretched size, and a new struggle over the line afterwards. Today's headlines are part of that pattern, not an exception to it."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The 500-Year Cycle Behind the World&#x27;s Biggest Map!</h1>
+<div class="tldr"><strong>TL;DR</strong>For 500 years the world&#x27;s largest country has inflated, popped and refilled like a balloon — the cycle behind today&#x27;s map.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 8:25</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
-<iframe src="https://www.youtube-nocookie.com/embed/CUA7NjGiGT4" title="The 500-Year Cycle Behind the World&#x27;s Biggest Map!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The 500-Year Cycle Behind the World&#x27;s Biggest Map!</p>
+<iframe src="https://www.youtube-nocookie.com/embed/0L8Ct_LevzA" title="How the World&#x27;s Biggest Country Built Its Giant Map Puzzle!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<p class="vid-cap"><strong>Explainer:</strong> How the World&#x27;s Biggest Country Built Its Giant Map Puzzle!</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> Why Russia&#x27;s Borders Work Like a Giant Exploding Balloon (4:58)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="BSwxKUBqM8c" data-title="Why Russia&#x27;s Borders Work Like a Giant Exploding Balloon" role="button" tabindex="0" aria-label="Load Explainer video: Why Russia&#x27;s Borders Work Like a Giant Exploding Balloon" style="background-image:url(https://i.ytimg.com/vi/BSwxKUBqM8c/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/BSwxKUBqM8c/hqdefault.jpg" alt="Why Russia&#x27;s Borders Work Like a Giant Exploding Balloon" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=BSwxKUBqM8c" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The 500-Year Cycle Behind the World&#x27;s Biggest Map! (1:26)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="CUA7NjGiGT4" data-title="The 500-Year Cycle Behind the World&#x27;s Biggest Map!" role="button" tabindex="0" aria-label="Load Short video: The 500-Year Cycle Behind the World&#x27;s Biggest Map!" style="background-image:url(https://i.ytimg.com/vi/CUA7NjGiGT4/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/CUA7NjGiGT4/hqdefault.jpg" alt="The 500-Year Cycle Behind the World&#x27;s Biggest Map!" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=CUA7NjGiGT4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
-<p>Here is a strange way to see the news: the world's largest country has been breathing in and out like a giant balloon for over five hundred years. It inflates for centuries, pops almost overnight, and then slowly starts filling again. Today's headlines about borders in Eastern Europe are not a random event — they are the latest breath of a very old cycle. Watch the map of Russia long enough and you can almost see its lungs move.</p>
+<p>Here is a strange way to see the news: the world&#x27;s largest country has been breathing in and out like a giant balloon for over five hundred years. It inflates for centuries, pops almost overnight, and then slowly starts filling again. Today&#x27;s headlines about borders in Eastern Europe are not a random event — they are the latest breath of a very old cycle. Watch the map of Russia long enough and you can almost see its lungs move.</p>
 <p>Breath one: the sprawl. Five hundred years ago there was no giant country at all — just a small kingdom around Moscow sitting on a giant, terrifying plain. No mountains anywhere to hide behind. If you live on an open plain, safety means space: push the border as far from your home as possible. And there was a second engine, greed of the best kind — fur. Precious, warm, expensive fur was the oil of that age, and the forests east of Moscow were full of it. So hunters, soldiers and settlers kept marching east across the endless cold of Siberia — and did not stop until they reached the Pacific, and even Alaska.</p>
 <p>Breath two: the peak. Fast forward to the 20th century. After World War II the balloon was at its biggest. The borders had locked many nations under one roof — Ukraine, Georgia, Central Asia and more — into a single superpower with a red flag. On the map it looked permanent. It looked like the balloon could never go down.</p>
 <p>Breath three: the pop. In 1991 it went down. The Soviet balloon burst almost overnight and fell apart into 15 separate countries. In a matter of months Moscow shrank back to borders it had not seen for centuries, and people who had lived in one country woke up as foreigners to each other. No balloon in history has ever deflated that fast and that peacefully at the same time.</p>
 <p>Breath four: today. The stage we are watching now is the newest part of the pattern — the fight over where the line should sit, the pull between the old map and the new one. That is the uncomfortable truth of the cycle: expansion, collapse, and the struggle to grow again have repeated for five centuries. Not because of one villain and not because of one hero, but because of geography: a country on an open plain remembers what it feels like to have no walls, and the memory never goes away.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>For 500 years the territory of the world's largest country has grown and shrunk in a repeating cycle — like a balloon breathing.</li>
+<li>For 500 years the territory of the world&#x27;s largest country has grown and shrunk in a repeating cycle — like a balloon breathing.</li>
 <li>Stage 1: a small kingdom on a defenseless plain pushed east across Siberia to the Pacific and even Alaska, hunting for safety and fur.</li>
 <li>Stage 2: after World War II the borders locked into the Soviet superpower, with Ukraine, Georgia and more under one roof.</li>
 <li>Stage 3: in 1991 the balloon burst into 15 countries almost overnight, and Moscow shrank back to its old borders.</li>
-<li>Stage 4: today's border conflicts are the newest chapter of the 500-year cycle — expand, collapse, and grow again.</li>
+<li>Stage 4: today&#x27;s border conflicts are the newest chapter of the 500-year cycle — expand, collapse, and grow again.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>Why do people compare the country to a balloon?</h3>
 <p>Because its territory has never stayed still for long. For five centuries it has inflated across Siberia to Alaska, held its biggest size as the Soviet Union, burst into 15 pieces in 1991, and has been struggling over its edges ever since. The shape keeps breathing, and each stage of the cycle explains the next one.</p>
 <h3>Why did a country with no mountains keep expanding?</h3>
@@ -129,22 +145,25 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
 <h3>What exactly popped in 1991?</h3>
 <p>The Soviet Union. It had locked many nations — Ukraine, Georgia, Central Asia and others — into one superpower after World War II. In 1991 that union dissolved into 15 separate countries within months, and the map jumped back to borders centuries older.</p>
 <h3>Is the cycle really predictable?</h3>
-<p>Not in dates — in pattern. Nobody can say when the next breath comes. What the 500-year record shows is the shape of the cycle: growth driven by security and resources, collapse driven by the overstretched size, and a new struggle over the line afterwards. Today's headlines are part of that pattern, not an exception to it.</p>
+<p>Not in dates — in pattern. Nobody can say when the next breath comes. What the 500-year record shows is the shape of the cycle: growth driven by security and resources, collapse driven by the overstretched size, and a new struggle over the line afterwards. Today&#x27;s headlines are part of that pattern, not an exception to it.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Territorial_evolution_of_Russia" rel="noopener noreferrer">Territorial evolution of Russia — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=0L8Ct_LevzA" rel="noopener noreferrer">https://www.youtube.com/watch?v=0L8Ct_LevzA</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-26/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-26/">Sky Chapter · Chapter 6 / Day 6 — “Mars Crosses the Line”</a> &mdash; <span class="rel-desc">Mars crossed the line. At 0° Virgo he has stepped out of the fire and into the workshop, while Jupiter sits almost pinned in Leo...</span></li><li><strong><a href="https://be850.sok.lv/such/">Book850</a>:</strong> <a href="https://be850.sok.lv/such/">Ch 54: Such (such)</a> &mdash; <span class="rel-desc">Basic English word #54 &#x27;such&#x27;: The keep of all saw takes before the take of them. No one of the takes before them is with me; I...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-10/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-10/">A Simple World Action Model Strips Out Denoising for Fast Control</a> &mdash; <span class="rel-desc">A simple feature-to-action regression method predicts action chunks directly from frozen visual features using L1 loss.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://neural.sok.lv/episodes/2026-12-11/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-11/">Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks</a> &mdash; <span class="rel-desc">A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-08/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-08/">Sky Chapter · The New Moon Circuit</a> &mdash; <span class="rel-desc">As the lens narrows back onto raw, unvarnished impulses, today&#x27;s fresh lunar cycle sparks a volatile short-circuit across our...</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -160,7 +179,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

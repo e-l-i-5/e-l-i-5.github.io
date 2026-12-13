@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,92 +34,92 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Secret Clans of Latvian: One Language, Three Factions", "description": "The video teaches the dialect map of Latvian the way a game teaches a world map: not one monolithic kingdom", "image": "https://i.ytimg.com/vi/OW0LEDxA5EM/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-04-16", "mainEntityOfPage": "https://eli5.sok.lv/latvian-three-dialect-clans/", "about": {"@type": "Thing", "name": "language"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Secret Clans of Latvian: One Language, Three Factions", "description": "The video teaches the dialect map of Latvian the way a game teaches a world map: not one monolithic kingdom", "thumbnailUrl": ["https://i.ytimg.com/vi/OW0LEDxA5EM/hqdefault.jpg"], "uploadDate": "2026-04-16T00:00:00+00:00", "duration": "PT4M54S", "contentUrl": "https://www.youtube.com/watch?v=OW0LEDxA5EM", "embedUrl": "https://www.youtube-nocookie.com/embed/OW0LEDxA5EM", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many people speak Latvian today?", "acceptedAnswer": {"@type": "Answer", "text": "Per the video, about 2 million speakers carry the language, distributed across the dialect regions it presents as three clans: the central standard keepers, the northern Livonian-influenced coast, and the eastern Upper Latvian lands."}}, {"@type": "Question", "name": "Why does central Latvia set the language rules?", "acceptedAnswer": {"@type": "Answer", "text": "The central dialect underlies Standard Latvian, and the video casts its speakers as Keepers of the Standard because schools, media and official life run through the center. What the capital publishes becomes the version of record for the whole kingdom."}}, {"@type": "Question", "name": "What is the Livonian connection?", "acceptedAnswer": {"@type": "Answer", "text": "The Livonians were a Finno-Ugric people related to Estonians and Finns, not Baltic. Though their language faded, centuries of contact left a deep fingerprint on northern Latvian speech, which is why the video gives the coastal clan the aura of ancient Finno-Ugric magic."}}, {"@type": "Question", "name": "How different is Upper Latvian?", "acceptedAnswer": {"@type": "Answer", "text": "The video describes the eastern path as so independent that Upper Latvian becomes almost a separate language. It developed its own course away from the center, far enough that a standard speaker hears the distance immediately."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/latvian-three-dialect-clans/#article", "headline": "The Secret Clans of Latvian: One Language, Three Factions", "description": "The video teaches the dialect map of Latvian the way a game teaches a world map: not one monolithic kingdom", "image": "https://i.ytimg.com/vi/OW0LEDxA5EM/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-04-16", "mainEntityOfPage": "https://eli5.sok.lv/latvian-three-dialect-clans/", "about": {"@type": "Thing", "name": "language"}, "video": [{"@id": "https://eli5.sok.lv/latvian-three-dialect-clans/#video-OW0LEDxA5EM"}], "citation": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%82%D1%8B%D1%88%D1%81%D0%BA%D0%B8%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/latvian-three-dialect-clans/#video-OW0LEDxA5EM", "name": "The Secret Clans of Latvian: One Language, Three Factions", "description": "The video teaches the dialect map of Latvian the way a game teaches a world map: not one monolithic kingdom", "thumbnailUrl": ["https://i.ytimg.com/vi/OW0LEDxA5EM/hqdefault.jpg"], "uploadDate": "2026-04-16T05:45:56-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/OW0LEDxA5EM", "contentUrl": "https://www.youtube.com/watch?v=OW0LEDxA5EM", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT4M54S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/latvian-three-dialect-clans/#faq", "mainEntity": [{"@type": "Question", "name": "How many people speak Latvian today?", "acceptedAnswer": {"@type": "Answer", "text": "Per the video, about 2 million speakers carry the language, distributed across the dialect regions it presents as three clans: the central standard keepers, the northern Livonian-influenced coast, and the eastern Upper Latvian lands."}}, {"@type": "Question", "name": "Why does central Latvia set the language rules?", "acceptedAnswer": {"@type": "Answer", "text": "The central dialect underlies Standard Latvian, and the video casts its speakers as Keepers of the Standard because schools, media and official life run through the center. What the capital publishes becomes the version of record for the whole kingdom."}}, {"@type": "Question", "name": "What is the Livonian connection?", "acceptedAnswer": {"@type": "Answer", "text": "The Livonians were a Finno-Ugric people related to Estonians and Finns, not Baltic. Though their language faded, centuries of contact left a deep fingerprint on northern Latvian speech, which is why the video gives the coastal clan the aura of ancient Finno-Ugric magic."}}, {"@type": "Question", "name": "How different is Upper Latvian?", "acceptedAnswer": {"@type": "Answer", "text": "The video describes the eastern path as so independent that Upper Latvian becomes almost a separate language. It developed its own course away from the center, far enough that a standard speaker hears the distance immediately."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-language">Language</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-language">Language</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Language</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Secret Clans of Latvian: One Language, Three Factions</h1>
-<p class="sub">Linguistics, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>The video teaches the dialect map of Latvian the way a game teaches a world map: not one monolithic kingdom</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 4:53</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/OW0LEDxA5EM" title="The Secret Clans of Latvian: One Language, Three Factions" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Secret Clans of Latvian: One Language, Three Factions</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Secret Clans of Latvian: One Language, Three Factions</p>
 </div>
-
 </section>
 
 <article class="card story">
 <p>The video teaches the dialect map of Latvian the way a game teaches a world map: not one monolithic kingdom, but a union of 3 unique factions, each with its own history and its own kind of magic. Around 2 million players, meaning speakers, inhabit this world today, and the factions they belong to depend on where they stand on the map. Pack the picture into a memory palace, the video suggests, place each clan in its home region, and the map of Latvian sticks for good.</p>
 <p>The first faction holds the center. The video calls them the Keepers of the Standard, the central clan headquartered in what it playfully names the Amber Castle. Standard Latvian grows out of this central dialect, and the reason the center dictates the rules is practical, not mystical: schools, media and official life run through it, so its version of the language becomes the version of record. Every kingdom needs a capital, and for Latvian the capital speaks central.</p>
-<p>The second faction lives north, toward the sea: the Livonian clan. Here the history is genuinely layered, because the Livonians were not Latvian at all but a Finno-Ugric people, relatives of Estonian and Finnish rather than Lithuanian. Their language faded, but its fingerprint stayed: centuries of contact left Finno-Ugric magic running through Baltic speech in this region, and the local dialect carries that ancient influence to this day. A clan that lost its own tongue and rewired its neighbor's instead.</p>
-<p>The third faction chose the independent path on the East: Upper Latvian. The video's framing is the sharpest here: this dialect drifted so far along its own road that it becomes almost a separate language, different enough that the standard speaker hears the distance immediately. No sea magic, no capital authority, just distance and time doing what they do to any speech isolated in its own hills.</p>
-<p>The quest summary the video offers lands as a table of identities: one center that writes the rules, one north that carries a vanished people's echo, one east that answers to nobody. Which is the quiet point underneath the anime costumes: dialects are not failed attempts at the standard language. They are the standard's siblings, each shaped by a different history, and the map of a language is really the map of the people who kept it.</p>
+<p>The second faction lives north, toward the sea: the Livonian clan. Here the history is genuinely layered, because the Livonians were not Latvian at all but a Finno-Ugric people, relatives of Estonian and Finnish rather than Lithuanian. Their language faded, but its fingerprint stayed: centuries of contact left Finno-Ugric magic running through Baltic speech in this region, and the local dialect carries that ancient influence to this day. A clan that lost its own tongue and rewired its neighbor&#x27;s instead.</p>
+<p>The third faction chose the independent path on the East: Upper Latvian. The video&#x27;s framing is the sharpest here: this dialect drifted so far along its own road that it becomes almost a separate language, different enough that the standard speaker hears the distance immediately. No sea magic, no capital authority, just distance and time doing what they do to any speech isolated in its own hills.</p>
+<p>The quest summary the video offers lands as a table of identities: one center that writes the rules, one north that carries a vanished people&#x27;s echo, one east that answers to nobody. Which is the quiet point underneath the anime costumes: dialects are not failed attempts at the standard language. They are the standard&#x27;s siblings, each shaped by a different history, and the map of a language is really the map of the people who kept it.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Latvian is not a monolith but a union of 3 factions, spoken today by about 2 million people, and the video pins each clan to its region so a memory palace can hold the whole map.</li>
 <li>The center keeps the standard: the central dialect, headquartered in the Amber Castle of official life, dictates the rules for schools, media and the language of record.</li>
-<li>The north carries the Livonian clan's Finno-Ugric fingerprint, and the eastern Upper Latvian path drifted so far it becomes almost a separate language.</li>
+<li>The north carries the Livonian clan&#x27;s Finno-Ugric fingerprint, and the eastern Upper Latvian path drifted so far it becomes almost a separate language.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>How many people speak Latvian today?</h3>
 <p>Per the video, about 2 million speakers carry the language, distributed across the dialect regions it presents as three clans: the central standard keepers, the northern Livonian-influenced coast, and the eastern Upper Latvian lands.</p>
 <h3>Why does central Latvia set the language rules?</h3>
@@ -128,21 +128,24 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
 <p>The Livonians were a Finno-Ugric people related to Estonians and Finns, not Baltic. Though their language faded, centuries of contact left a deep fingerprint on northern Latvian speech, which is why the video gives the coastal clan the aura of ancient Finno-Ugric magic.</p>
 <h3>How different is Upper Latvian?</h3>
 <p>The video describes the eastern path as so independent that Upper Latvian becomes almost a separate language. It developed its own course away from the center, far enough that a standard speaker hears the distance immediately.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%82%D1%8B%D1%88%D1%81%D0%BA%D0%B8%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA" rel="noopener noreferrer">Латышский язык — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=OW0LEDxA5EM" rel="noopener noreferrer">https://www.youtube.com/watch?v=OW0LEDxA5EM</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-01/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-01/">First Step by the Daugava</a> &mdash; <span class="rel-desc">Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by...</span></li><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://lv.sok.lv/chapters/chapter-03/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-03/">Words Traveling Between Towns</a> &mdash; <span class="rel-desc">Learn Latvian possession with &#x27;Man ir...&#x27;, modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station.</span></li><li><strong><a href="https://be850.sok.lv/to/">Book850</a>:</strong> <a href="https://be850.sok.lv/to/">Ch 35: To (to)</a> &mdash; <span class="rel-desc">Basic English word #35 &#x27;to&#x27;: The send goes to the four. I put the say in the send; I send it to them; they get it from me. One...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -158,7 +161,6 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

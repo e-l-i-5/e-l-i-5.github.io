@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,114 +34,117 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "How Your Liver Stops Copper From Poisoning You", "description": "Your liver stops chocolate's copper from poisoning you: ceruloplasmin, the shield protein that escorts copper safely away.", "image": "https://i.ytimg.com/vi/fznPv_JRHzQ/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-08-22", "mainEntityOfPage": "https://eli5.sok.lv/liver-copper-ceruloplasmin-shield/", "about": {"@type": "Thing", "name": "nutrition"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "How Your Liver Stops Copper From Poisoning You", "description": "Your liver stops chocolate's copper from poisoning you: ceruloplasmin, the shield protein that escorts copper safely away.", "thumbnailUrl": ["https://i.ytimg.com/vi/fznPv_JRHzQ/hqdefault.jpg"], "uploadDate": "2026-08-22T00:00:00+00:00", "duration": "PT1M8S", "contentUrl": "https://www.youtube.com/watch?v=fznPv_JRHzQ", "embedUrl": "https://www.youtube-nocookie.com/embed/fznPv_JRHzQ", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is copper dangerous if it is also essential?", "acceptedAnswer": {"@type": "Answer", "text": "Because its two roles run in opposite directions. Copper enables cellular energy production in the heart and brain, but free-floating copper ions cause catastrophic oxidative damage to cells. The metal is safe only when it is packaged and escorted, never loose."}}, {"@type": "Question", "name": "What does ceruloplasmin actually do?", "acceptedAnswer": {"@type": "Answer", "text": "It is the liver's secure transport ship. The liver catches dietary copper arriving from the intestines and locks the ions deep inside ceruloplasmin, which then carries the sealed cargo through the bloodstream to the organs that need it."}}, {"@type": "Question", "name": "How does the body get rid of excess copper?", "acceptedAnswer": {"@type": "Answer", "text": "Through the biliary waste chute. When the liver senses a toxic excess, it dumps the surplus into bile for biliary excretion, so it is flushed out of the body before it can enter the general circulation."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/liver-copper-ceruloplasmin-shield/#article", "headline": "How Your Liver Stops Copper From Poisoning You", "description": "Your liver stops chocolate's copper from poisoning you: ceruloplasmin, the shield protein that escorts copper safely away.", "image": "https://i.ytimg.com/vi/fznPv_JRHzQ/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-08-22", "mainEntityOfPage": "https://eli5.sok.lv/liver-copper-ceruloplasmin-shield/", "about": {"@type": "Thing", "name": "nutrition"}, "video": [{"@id": "https://eli5.sok.lv/liver-copper-ceruloplasmin-shield/#video-fznPv_JRHzQ"}], "citation": "https://en.wikipedia.org/wiki/Copper_in_biology"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/liver-copper-ceruloplasmin-shield/#video-fznPv_JRHzQ", "name": "How Your Liver Stops Copper From Poisoning You", "description": "Your liver stops chocolate's copper from poisoning you: ceruloplasmin, the shield protein that escorts copper safely away.", "thumbnailUrl": ["https://i.ytimg.com/vi/fznPv_JRHzQ/hqdefault.jpg"], "uploadDate": "2026-08-22T06:29:18-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/fznPv_JRHzQ", "contentUrl": "https://www.youtube.com/watch?v=fznPv_JRHzQ", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M8S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/liver-copper-ceruloplasmin-shield/#faq", "mainEntity": [{"@type": "Question", "name": "Why is copper dangerous if it is also essential?", "acceptedAnswer": {"@type": "Answer", "text": "Because its two roles run in opposite directions. Copper enables cellular energy production in the heart and brain, but free-floating copper ions cause catastrophic oxidative damage to cells. The metal is safe only when it is packaged and escorted, never loose."}}, {"@type": "Question", "name": "What does ceruloplasmin actually do?", "acceptedAnswer": {"@type": "Answer", "text": "It is the liver's secure transport ship. The liver catches dietary copper arriving from the intestines and locks the ions deep inside ceruloplasmin, which then carries the sealed cargo through the bloodstream to the organs that need it."}}, {"@type": "Question", "name": "How does the body get rid of excess copper?", "acceptedAnswer": {"@type": "Answer", "text": "Through the biliary waste chute. When the liver senses a toxic excess, it dumps the surplus into bile for biliary excretion, so it is flushed out of the body before it can enter the general circulation."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-nutrition">Biochemistry</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-nutrition">Biochemistry</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Biochemistry</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>How Your Liver Stops Copper From Poisoning You</h1>
-<p class="sub">Nutrition &amp; biochemistry, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Your liver stops chocolate&#x27;s copper from poisoning you: ceruloplasmin, the shield protein that escorts copper safely away.</div>
 
-<section class="watch">
-<h2>Watch</h2>
-<div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Short &middot; 1:08</span></h2>
+<div class="vid vid-short">
 <iframe src="https://www.youtube-nocookie.com/embed/fznPv_JRHzQ" title="How Your Liver Stops Copper From Poisoning You" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">How Your Liver Stops Copper From Poisoning You</p>
+<p class="vid-cap"><strong>Short:</strong> How Your Liver Stops Copper From Poisoning You</p>
 </div>
-
 </section>
 
 <article class="card story">
 <p>Here is a fact that sounds like a warning label: a single handful of dark chocolate delivers raw copper that, left unchecked, could act like an organ-destroying poison. Yet people eat dark chocolate every day and their hearts and brains keep humming along. The difference between the nutrient and the poison is not the amount on the plate -- it is the sorting system that meets it in the middle. Your body runs a masterclass of biological control called copper homeostasis, and the liver is its sorting center.</p>
 <p>Copper has a dual nature, and both halves are true at once. You genuinely need it: copper is required for cellular energy production in your heart and brain, two of the most power-hungry organs you own. But free-floating copper ions are a menace, causing catastrophic oxidative damage to cells wherever they drift. The same atom that powers your heartbeat can shred your cells if it roams unescorted. Everything about copper handling flows from that contradiction: the metal must always be moved, never loose.</p>
-<p>The liver's first move is the ceruloplasmin shield. When dietary copper arrives from your intestines, the liver catches the dangerous ions and locks them deep inside a secure molecular transport ship called ceruloplasmin. Packaged this way, copper cannot touch anything it should not. Ceruloplasmin then escorts its sealed cargo through the bloodstream and delivers it directly to the organs that need it, turning a would-be poison into safe energy delivery for the brain and the heart. Capture, containment, escort -- the whole trip happens without the copper ever seeing open water.</p>
+<p>The liver&#x27;s first move is the ceruloplasmin shield. When dietary copper arrives from your intestines, the liver catches the dangerous ions and locks them deep inside a secure molecular transport ship called ceruloplasmin. Packaged this way, copper cannot touch anything it should not. Ceruloplasmin then escorts its sealed cargo through the bloodstream and delivers it directly to the organs that need it, turning a would-be poison into safe energy delivery for the brain and the heart. Capture, containment, escort -- the whole trip happens without the copper ever seeing open water.</p>
 <p>But what happens when you consume too much? This is where the system earns its name. The liver senses the toxic excess and instantly dumps it into the bile -- the waste chute known as biliary excretion -- to be flushed out of the body before it ever enters your general circulation. No lockdown, no storage, no negotiation: surplus copper is routed straight from intake to exit, like a security team walking an oversized guest straight to the door before he reaches the party.</p>
 <p>So the handful of chocolate ends in one of two ways: its copper is locked inside a transport ship and delivered to hungry cells, or it is dumped down the biliary chute and flushed away. Either outcome keeps the free-floating ions at zero, and that is the entire trick. Copper poisoning is not really about eating copper; it is about what happens when this sorting system fails. As long as the liver catches, locks, escorts, and flushes on schedule, the same metal that could destroy organs quietly powers them instead.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Copper is a dual-purpose nutrient: your heart and brain need it for cellular energy, but free copper ions cause catastrophic oxidative damage to cells.</li>
 <li>Your liver catches incoming copper and locks it inside ceruloplasmin, a secure molecular transport ship that escorts the packaged cargo safely to the organs that need it.</li>
 <li>When copper intake exceeds demand, the liver senses the excess and dumps it into bile for biliary excretion, flushing it out before it ever reaches general circulation.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>Why is copper dangerous if it is also essential?</h3>
 <p>Because its two roles run in opposite directions. Copper enables cellular energy production in the heart and brain, but free-floating copper ions cause catastrophic oxidative damage to cells. The metal is safe only when it is packaged and escorted, never loose.</p>
 <h3>What does ceruloplasmin actually do?</h3>
-<p>It is the liver's secure transport ship. The liver catches dietary copper arriving from the intestines and locks the ions deep inside ceruloplasmin, which then carries the sealed cargo through the bloodstream to the organs that need it.</p>
+<p>It is the liver&#x27;s secure transport ship. The liver catches dietary copper arriving from the intestines and locks the ions deep inside ceruloplasmin, which then carries the sealed cargo through the bloodstream to the organs that need it.</p>
 <h3>How does the body get rid of excess copper?</h3>
 <p>Through the biliary waste chute. When the liver senses a toxic excess, it dumps the surplus into bile for biliary excretion, so it is flushed out of the body before it can enter the general circulation.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Copper_in_biology" rel="noopener noreferrer">Copper in biology — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=fznPv_JRHzQ" rel="noopener noreferrer">https://www.youtube.com/watch?v=fznPv_JRHzQ</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=fznPv_JRHzQ&amp;list=PLOH8_UQYhZbW1_gJlmsmSrz53Y260ximc" rel="noopener noreferrer">Minerals</a> &middot; <a href="https://www.youtube.com/playlist?list=PLOH8_UQYhZbW1_gJlmsmSrz53Y260ximc" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-09/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-09/">Sparse Edit Maps Deliver Fast, Drift-Free Multi-Turn Image Editing</a> &mdash; <span class="rel-desc">A sparse editing approach updates only latent tokens for local changes, cutting diffusion costs and preventing drift.</span></li><li><strong><a href="https://vita.sok.lv/weekly/2026-12-09-iron/">Vita</a>:</strong> <a href="https://vita.sok.lv/weekly/2026-12-09-iron/">Iron — The Inorganic Element That Forges Oxygen Transport and Cellular Energy</a> &mdash; <span class="rel-desc">Vita note 9: Iron&#x27;s role in hemoglobin, hepcidin regulation, and cellular metabolism — no dose advice.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -157,7 +160,6 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,123 +34,129 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Year of the Ox: The Stolen 1st Place in the Great Race", "description": "Picture the Jade Emperor's Great Race. The river is raging, the current is merciless — and the Ox crosses it first", "image": "https://i.ytimg.com/vi/7LAcJQ3GPb0/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-10", "mainEntityOfPage": "https://eli5.sok.lv/year-of-the-ox/", "about": {"@type": "Thing", "name": "astrology"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Year of the Ox: The Stolen 1st Place in the Great Race", "description": "Picture the Jade Emperor's Great Race. The river is raging, the current is merciless — and the Ox crosses it first", "thumbnailUrl": ["https://i.ytimg.com/vi/7LAcJQ3GPb0/hqdefault.jpg"], "uploadDate": "2026-09-10T00:00:00+00:00", "duration": "PT8M19S", "contentUrl": "https://www.youtube.com/watch?v=7LAcJQ3GPb0", "embedUrl": "https://www.youtube-nocookie.com/embed/7LAcJQ3GPb0", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did the Ox lose the Great Race to the Rat?", "acceptedAnswer": {"@type": "Answer", "text": "The Ox crossed the raging river first and would have won. It showed kindness to the Rat along the way, and that kindness allowed the Rat to claim 1st place. The Ox accepted second without jealousy &mdash; the legend's proof that character outranks trophies."}}, {"@type": "Question", "name": "What are the Ox's hours and season?", "acceptedAnswer": {"@type": "Answer", "text": "In the Earthly Branches, the Ox rules Chou: the deep night hours from 1:00 AM to 3:00 AM and late winter. The deepest dark belongs to the sign sturdy enough to carry it."}}, {"@type": "Question", "name": "What element rules the Ox, and what does it mean?", "acceptedAnswer": {"@type": "Answer", "text": "Yin Earth. It gives the Ox its grounding power: steadfast loyalty, steady ambition, and the patience of a bedrock. The fertile, silent strength of earth is the core of the Ox's character."}}, {"@type": "Question", "name": "Why does the \"Year of the Ox\" repeat differently every 12 years?", "acceptedAnswer": {"@type": "Answer", "text": "Because your animal is only half your sign. The 12-animal wheel meshes with a 5-element dial, so each cycle brings a new Elemental Ox &mdash; Wood, Fire, Earth, Metal, or Water &mdash; and the full combination locks back together only every 60 years."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/year-of-the-ox/#article", "headline": "Year of the Ox: The Stolen 1st Place in the Great Race", "description": "Picture the Jade Emperor's Great Race. The river is raging, the current is merciless — and the Ox crosses it first", "image": "https://i.ytimg.com/vi/7LAcJQ3GPb0/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-10", "mainEntityOfPage": "https://eli5.sok.lv/year-of-the-ox/", "about": {"@type": "Thing", "name": "astrology"}, "video": [{"@id": "https://eli5.sok.lv/year-of-the-ox/#video-7LAcJQ3GPb0"}, {"@id": "https://eli5.sok.lv/year-of-the-ox/#video-tNvrFfRzIFM"}], "citation": "https://en.wikipedia.org/wiki/Ox_(zodiac)"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/year-of-the-ox/#video-7LAcJQ3GPb0", "name": "Year of the Ox: The Stolen 1st Place in the Great Race", "description": "Picture the Jade Emperor's Great Race. The river is raging, the current is merciless — and the Ox crosses it first", "thumbnailUrl": ["https://i.ytimg.com/vi/7LAcJQ3GPb0/hqdefault.jpg"], "uploadDate": "2026-09-10T06:05:44-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/7LAcJQ3GPb0", "contentUrl": "https://www.youtube.com/watch?v=7LAcJQ3GPb0", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT8M19S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/year-of-the-ox/#video-tNvrFfRzIFM", "name": "The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts", "description": "You probably know your Chinese zodiac animal, but that is actually only HALF of your real sign! The full ancient calendar is a massive 60-year mechanical loop called the Sexagenary Cycle. In this quick animated breakdow", "thumbnailUrl": ["https://i.ytimg.com/vi/tNvrFfRzIFM/hqdefault.jpg"], "uploadDate": "2026-09-10T06:01:07-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/tNvrFfRzIFM", "contentUrl": "https://www.youtube.com/watch?v=tNvrFfRzIFM", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M1S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/year-of-the-ox/#faq", "mainEntity": [{"@type": "Question", "name": "Why did the Ox lose the Great Race to the Rat?", "acceptedAnswer": {"@type": "Answer", "text": "The Ox crossed the raging river first and would have won. It showed kindness to the Rat along the way, and that kindness allowed the Rat to claim 1st place. The Ox accepted second without jealousy &mdash; the legend's proof that character outranks trophies."}}, {"@type": "Question", "name": "What are the Ox's hours and season?", "acceptedAnswer": {"@type": "Answer", "text": "In the Earthly Branches, the Ox rules Chou: the deep night hours from 1:00 AM to 3:00 AM and late winter. The deepest dark belongs to the sign sturdy enough to carry it."}}, {"@type": "Question", "name": "What element rules the Ox, and what does it mean?", "acceptedAnswer": {"@type": "Answer", "text": "Yin Earth. It gives the Ox its grounding power: steadfast loyalty, steady ambition, and the patience of a bedrock. The fertile, silent strength of earth is the core of the Ox's character."}}, {"@type": "Question", "name": "Why does the \"Year of the Ox\" repeat differently every 12 years?", "acceptedAnswer": {"@type": "Answer", "text": "Because your animal is only half your sign. The 12-animal wheel meshes with a 5-element dial, so each cycle brings a new Elemental Ox &mdash; Wood, Fire, Earth, Metal, or Water &mdash; and the full combination locks back together only every 60 years."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Astrology</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Year of the Ox: The Stolen 1st Place in the Great Race</h1>
-<p class="sub">Astrology, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Picture the Jade Emperor&#x27;s Great Race. The river is raging, the current is merciless — and the Ox crosses it first</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 8:18</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/7LAcJQ3GPb0" title="Year of the Ox: The Stolen 1st Place in the Great Race" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Year of the Ox: The Stolen 1st Place in the Great Race</p>
+<p class="vid-cap"><strong>Explainer:</strong> Year of the Ox: The Stolen 1st Place in the Great Race</p>
 </div>
-<details class="short-toggle">
-<summary>In a hurry? Watch the quick version — The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts</summary>
-<div class="vid vid-short">
-<div class="yt-facade" data-vid="tNvrFfRzIFM" data-title="The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts" role="button" tabindex="0" aria-label="Play video: The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts" style="background-image:url(https://i.ytimg.com/vi/tNvrFfRzIFM/hqdefault.jpg)"><span class="yt-play" aria-hidden="true"></span></div>
-<p class="vid-cap">The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts</p>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts (1:01)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="tNvrFfRzIFM" data-title="The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts" role="button" tabindex="0" aria-label="Load Short video: The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts" style="background-image:url(https://i.ytimg.com/vi/tNvrFfRzIFM/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/tNvrFfRzIFM/hqdefault.jpg" alt="The 60-Year Clock: Why Your Zodiac Sign Is Only Half True! 🐂⚙️ #Shorts" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=tNvrFfRzIFM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
 </div>
 </details>
+</div>
 </section>
 
 <article class="card story">
-<p>Picture the Jade Emperor's Great Race. The river is raging, the current is merciless — and the Ox crosses it first, stronger and faster than everyone else. So how did it finish second? The Year of the Ox is the story of a stolen gold medal, a quiet dignity that never asked for a rematch, and an element called Yin Earth that explains why this animal became the bedrock of Eastern astrology.</p>
-<p>Start with the calendar mechanics, because they are stranger than most people guess. In the Earthly Branches system, the Ox governs the branch called Chou — the deep night hours from 1:00 AM to 3:00 AM and the tail end of winter, the coldest, darkest stretch of the year. That is not an insult; it is a job description. The hours and seasons nobody else wants belong to the sign strong enough to carry them.</p>
-<p>Then there is the element recipe. Yin Earth gives the Ox its grounding power: steadfast loyalty, steady ambition, endurance without noise. Where other signs blaze, the Ox persists. Where other signs demand applause, the Ox accepts silent dignity as a full salary. That is why in Eastern philosophy the Ox is the pillar of the zodiac — unshakable, fertile, reliable.</p>
+<p>Picture the Jade Emperor&#x27;s Great Race. The river is raging, the current is merciless &amp;mdash; and the Ox crosses it first, stronger and faster than everyone else. So how did it finish second? The Year of the Ox is the story of a stolen gold medal, a quiet dignity that never asked for a rematch, and an element called Yin Earth that explains why this animal became the bedrock of Eastern astrology.</p>
+<p>Start with the calendar mechanics, because they are stranger than most people guess. In the Earthly Branches system, the Ox governs the branch called Chou &amp;mdash; the deep night hours from 1:00 AM to 3:00 AM and the tail end of winter, the coldest, darkest stretch of the year. That is not an insult; it is a job description. The hours and seasons nobody else wants belong to the sign strong enough to carry them.</p>
+<p>Then there is the element recipe. Yin Earth gives the Ox its grounding power: steadfast loyalty, steady ambition, endurance without noise. Where other signs blaze, the Ox persists. Where other signs demand applause, the Ox accepts silent dignity as a full salary. That is why in Eastern philosophy the Ox is the pillar of the zodiac &amp;mdash; unshakable, fertile, reliable.</p>
 <p>Now the race itself. According to the legend, the Ox carried an act of kindness across the finish line: it took pity on the Rat, and that small mercy is exactly how the Rat stole 1st place. The heartbreaking part? The Ox accepted second place without jealousy. No protest, no grudge. In a story where every animal is a lesson, this one is the hardest and the best: character matters more than trophies.</p>
-<p>But which Ox are you? That depends on the 60-year sexagenary cycle, where the 12-animal wheel is paired with five elements — Wood, Fire, Earth, Metal, and Water — producing five distinct Elemental Oxen. Your animal is only half your sign; the element is the other half, and the full pattern repeats once every 60 years.</p>
-<p>Look up at night and the Ox is there too: the lunar mansion Niuxiu sits inside Xuan Wu, the northern constellation realm. And for the practical romantics — lucky numbers, harmonious colors, symbolic flowers, and cultural ties that reach far beyond Asia. The final lesson of the Ox is quiet endurance: slow, steady, and somehow always winning in the end.</p>
+<p>But which Ox are you? That depends on the 60-year sexagenary cycle, where the 12-animal wheel is paired with five elements &amp;mdash; Wood, Fire, Earth, Metal, and Water &amp;mdash; producing five distinct Elemental Oxen. Your animal is only half your sign; the element is the other half, and the full pattern repeats once every 60 years.</p>
+<p>Look up at night and the Ox is there too: the lunar mansion Niuxiu sits inside Xuan Wu, the northern constellation realm. And for the practical romantics &amp;mdash; lucky numbers, harmonious colors, symbolic flowers, and cultural ties that reach far beyond Asia. The final lesson of the Ox is quiet endurance: slow, steady, and somehow always winning in the end.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>The Ox won the Great Race across the river but finished 2nd — its act of kindness toward the Rat let the Rat steal 1st place, and the Ox accepted it without jealousy.</li>
-<li>Governed by Earthly Branch Chou (1 AM–3 AM, late winter) and Yin Earth, the Ox is the zodiac's pillar of endurance, loyalty, and steady ambition.</li>
+<li>The Ox won the Great Race across the river but finished 2nd &amp;mdash; its act of kindness toward the Rat let the Rat steal 1st place, and the Ox accepted it without jealousy.</li>
+<li>Governed by Earthly Branch Chou (1 AM&amp;ndash;3 AM, late winter) and Yin Earth, the Ox is the zodiac&#x27;s pillar of endurance, loyalty, and steady ambition.</li>
 <li>The 60-year sexagenary cycle pairs the Ox with 5 elements (Wood, Fire, Earth, Metal, Water), and the star Niuxiu places the Ox in the northern sky realm of Xuan Wu.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>Why did the Ox lose the Great Race to the Rat?</h3>
-<p>The Ox crossed the raging river first and would have won. It showed kindness to the Rat along the way, and that kindness allowed the Rat to claim 1st place. The Ox accepted second without jealousy — the legend's proof that character outranks trophies.</p>
-<h3>What are the Ox's hours and season?</h3>
+<p>The Ox crossed the raging river first and would have won. It showed kindness to the Rat along the way, and that kindness allowed the Rat to claim 1st place. The Ox accepted second without jealousy &amp;mdash; the legend&#x27;s proof that character outranks trophies.</p>
+<h3>What are the Ox&#x27;s hours and season?</h3>
 <p>In the Earthly Branches, the Ox rules Chou: the deep night hours from 1:00 AM to 3:00 AM and late winter. The deepest dark belongs to the sign sturdy enough to carry it.</p>
 <h3>What element rules the Ox, and what does it mean?</h3>
-<p>Yin Earth. It gives the Ox its grounding power: steadfast loyalty, steady ambition, and the patience of a bedrock. The fertile, silent strength of earth is the core of the Ox's character.</p>
-<h3>Why does the "Year of the Ox" repeat differently every 12 years?</h3>
-<p>Because your animal is only half your sign. The 12-animal wheel meshes with a 5-element dial, so each cycle brings a new Elemental Ox — Wood, Fire, Earth, Metal, or Water — and the full combination locks back together only every 60 years.</p>
+<p>Yin Earth. It gives the Ox its grounding power: steadfast loyalty, steady ambition, and the patience of a bedrock. The fertile, silent strength of earth is the core of the Ox&#x27;s character.</p>
+<h3>Why does the &quot;Year of the Ox&quot; repeat differently every 12 years?</h3>
+<p>Because your animal is only half your sign. The 12-animal wheel meshes with a 5-element dial, so each cycle brings a new Elemental Ox &amp;mdash; Wood, Fire, Earth, Metal, or Water &amp;mdash; and the full combination locks back together only every 60 years.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Ox_(zodiac)" rel="noopener noreferrer">Ox (zodiac) — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=7LAcJQ3GPb0" rel="noopener noreferrer">https://www.youtube.com/watch?v=7LAcJQ3GPb0</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=7LAcJQ3GPb0&amp;list=PLJP9GYIJmreY" rel="noopener noreferrer">Astrology</a> &middot; <a href="https://www.youtube.com/playlist?list=PLJP9GYIJmreY" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/why/">Book850</a>:</strong> <a href="https://be850.sok.lv/why/">Ch 71: Why (why)</a> &mdash; <span class="rel-desc">Basic English word #71 &#x27;why&#x27;: The why says: every say is on a from, and the why says the from under the from of it. The who came...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-12/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-12/">Sky Chapter · Fortifying the Foundation</a> &mdash; <span class="rel-desc">Yesterday’s structural tests revealed where the frame moves; today, quiet precision locks the groundwork into place.</span></li><li><strong><a href="https://vita.sok.lv/weekly/2026-12-11-selenium/">Vita</a>:</strong> <a href="https://vita.sok.lv/weekly/2026-12-11-selenium/">Selenium — The Earth-Bound Catalyst of Antioxidant Shields and Thyroid Harmony</a> &mdash; <span class="rel-desc">Vita note 11: Selenium&#x27;s trace mineral mechanics, selenocysteine insertion, and dietary sources — no dose advice.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-12/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-12/">Sky Chapter · Fortifying the Foundation</a> &mdash; <span class="rel-desc">Yesterday’s structural tests revealed where the frame moves; today, quiet precision locks the groundwork into place.</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -166,7 +172,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

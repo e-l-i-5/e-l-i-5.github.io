@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,123 +34,129 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Why Your Body Can't Live Without These 13 Tiny Helpers!", "description": "Why do parents keep telling you to eat your greens? Because of 13 tiny, invisible helpers called vitamins", "image": "https://i.ytimg.com/vi/HY8_M76ic5k/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-04-09", "mainEntityOfPage": "https://eli5.sok.lv/vitamins-13-tiny-helpers/", "about": {"@type": "Thing", "name": "nutrition"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Why Your Body Can't Live Without These 13 Tiny Helpers!", "description": "Why do parents keep telling you to eat your greens? Because of 13 tiny, invisible helpers called vitamins", "thumbnailUrl": ["https://i.ytimg.com/vi/HY8_M76ic5k/hqdefault.jpg"], "uploadDate": "2026-04-09T00:00:00+00:00", "duration": "PT6M29S", "contentUrl": "https://www.youtube.com/watch?v=HY8_M76ic5k", "embedUrl": "https://www.youtube-nocookie.com/embed/HY8_M76ic5k", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What makes a vitamin \"essential\"?", "acceptedAnswer": {"@type": "Answer", "text": "A vitamin is a molecule the body must have but cannot manufacture in sufficient amounts on its own. There are 13 of them, and every one has to arrive through food."}}, {"@type": "Question", "name": "Why were British sailors called \"Limeies\"?", "acceptedAnswer": {"@type": "Answer", "text": "Sailors on long voyages suffered scurvy — a deficiency disease with bleeding gums and reopened wounds. The British navy added limes to the sailors' diet, the scurvy disappeared, and the citrus-borne nickname stuck."}}, {"@type": "Question", "name": "What is the difference between water-soluble and fat-soluble vitamins?", "acceptedAnswer": {"@type": "Answer", "text": "Water-soluble vitamins dissolve in the blood and need frequent resupply, while fat-soluble ones store in body fat and the liver as reserves. Both families must be fed, but on different schedules."}}, {"@type": "Question", "name": "What is the Goldilocks Problem?", "acceptedAnswer": {"@type": "Answer", "text": "Dosage: too little of a vitamin causes deficiency disease, but too much of some causes toxicity. Each helper has its own \"just right\" window — which is why a varied, colorful diet beats mega-dosing."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/vitamins-13-tiny-helpers/#article", "headline": "Why Your Body Can't Live Without These 13 Tiny Helpers!", "description": "Why do parents keep telling you to eat your greens? Because of 13 tiny, invisible helpers called vitamins", "image": "https://i.ytimg.com/vi/HY8_M76ic5k/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-04-09", "mainEntityOfPage": "https://eli5.sok.lv/vitamins-13-tiny-helpers/", "about": {"@type": "Thing", "name": "nutrition"}, "video": [{"@id": "https://eli5.sok.lv/vitamins-13-tiny-helpers/#video-HY8_M76ic5k"}, {"@id": "https://eli5.sok.lv/vitamins-13-tiny-helpers/#video-gPaHsGwTz2k"}], "citation": "https://en.wikipedia.org/wiki/Vitamin"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/vitamins-13-tiny-helpers/#video-HY8_M76ic5k", "name": "Why Your Body Can't Live Without These 13 Tiny Helpers!", "description": "Why do parents keep telling you to eat your greens? Because of 13 tiny, invisible helpers called vitamins", "thumbnailUrl": ["https://i.ytimg.com/vi/HY8_M76ic5k/hqdefault.jpg"], "uploadDate": "2026-04-09T05:25:21-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/HY8_M76ic5k", "contentUrl": "https://www.youtube.com/watch?v=HY8_M76ic5k", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT6M29S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/vitamins-13-tiny-helpers/#video-gPaHsGwTz2k", "name": "Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️", "description": "Think twice before taking high-dose vitamin supplements! A vitamin’s solubility determines exactly how your body processes it. Taking the wrong dose can either flush your money away or lead to a dangerous toxic overloa", "thumbnailUrl": ["https://i.ytimg.com/vi/gPaHsGwTz2k/hqdefault.jpg"], "uploadDate": "2026-08-21T06:02:49-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/gPaHsGwTz2k", "contentUrl": "https://www.youtube.com/watch?v=gPaHsGwTz2k", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M23S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/vitamins-13-tiny-helpers/#faq", "mainEntity": [{"@type": "Question", "name": "What makes a vitamin \"essential\"?", "acceptedAnswer": {"@type": "Answer", "text": "A vitamin is a molecule the body must have but cannot manufacture in sufficient amounts on its own. There are 13 of them, and every one has to arrive through food."}}, {"@type": "Question", "name": "Why were British sailors called \"Limeies\"?", "acceptedAnswer": {"@type": "Answer", "text": "Sailors on long voyages suffered scurvy — a deficiency disease with bleeding gums and reopened wounds. The British navy added limes to the sailors' diet, the scurvy disappeared, and the citrus-borne nickname stuck."}}, {"@type": "Question", "name": "What is the difference between water-soluble and fat-soluble vitamins?", "acceptedAnswer": {"@type": "Answer", "text": "Water-soluble vitamins dissolve in the blood and need frequent resupply, while fat-soluble ones store in body fat and the liver as reserves. Both families must be fed, but on different schedules."}}, {"@type": "Question", "name": "What is the Goldilocks Problem?", "acceptedAnswer": {"@type": "Answer", "text": "Dosage: too little of a vitamin causes deficiency disease, but too much of some causes toxicity. Each helper has its own \"just right\" window — which is why a varied, colorful diet beats mega-dosing."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-nutrition">Biochemistry</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-nutrition">Biochemistry</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Biochemistry</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Why Your Body Can&#x27;t Live Without These 13 Tiny Helpers!</h1>
-<p class="sub">Nutrition &amp; biochemistry, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Why do parents keep telling you to eat your greens? Because of 13 tiny, invisible helpers called vitamins</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 6:29</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/HY8_M76ic5k" title="Why Your Body Can&#x27;t Live Without These 13 Tiny Helpers!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Why Your Body Can&#x27;t Live Without These 13 Tiny Helpers!</p>
+<p class="vid-cap"><strong>Explainer:</strong> Why Your Body Can&#x27;t Live Without These 13 Tiny Helpers!</p>
 </div>
-<details class="short-toggle">
-<summary>In a hurry? Watch the quick version — Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️</summary>
-<div class="vid vid-short">
-<div class="yt-facade" data-vid="gPaHsGwTz2k" data-title="Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️" role="button" tabindex="0" aria-label="Play video: Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️" style="background-image:url(https://i.ytimg.com/vi/gPaHsGwTz2k/hqdefault.jpg)"><span class="yt-play" aria-hidden="true"></span></div>
-<p class="vid-cap">Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️</p>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️ (1:23)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="gPaHsGwTz2k" data-title="Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️" role="button" tabindex="0" aria-label="Load Short video: Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️" style="background-image:url(https://i.ytimg.com/vi/gPaHsGwTz2k/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/gPaHsGwTz2k/hqdefault.jpg" alt="Are Your Vitamins Healing You or Poisoning Your Body? 💊⚠️" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=gPaHsGwTz2k" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
 </div>
 </details>
+</div>
 </section>
 
 <article class="card story">
 <p>Why do parents keep telling you to eat your greens? Because of 13 tiny, invisible helpers called vitamins — the specialized crew working inside you. Some build strong bones, some heal your cuts, others turn your snacks into energy. You need every one of them, and your body cannot make most of them itself.</p>
-<p>That is the "essential" rule, and it defines what a vitamin is: a molecule your body MUST have, but cannot manufacture in sufficient amounts, so it has to arrive by fork and spoon. Thirteen molecules do the entire job — a crew smaller than a football team keeping a whole body running.</p>
-<p>The wild history proves the point the hard way. British sailors on long voyages fell ill with scurvy — gums bleeding, wounds reopening — until the cure was found in citrus fruit. The sailors were given limes, and the nickname "Limeies" stuck forever. It was a medical detective story: millions were suffering, and the answer was hiding in the fruit barrel. The scientific gold rush that followed — naming and capturing all 13 vitamins — became one of medicine's great treasure hunts.</p>
-<p>Vitamins come in two families. The water-soluble ones dissolve in your blood and need constant resupply; the fat-soluble ones store in your body's fat and liver, waiting in reserve. Two families, two storage strategies — and both must be fed.</p>
-<p>Then there is the Goldilocks Problem: how much is just right? Too little of any vitamin causes a deficiency disease — too much of certain ones causes toxicity. The window between is the "just right" zone, and it is different for each helper. More is not better; enough is the goal.</p>
-<p>Where does the crew live? In the rainbow. Different colors of food carry different vitamins, which is exactly why "eat a rainbow of food" is real-life superpower advice rather than a slogan. Nature's perfect multivitamin is not a bottle — it is a colorful plate. Thirteen tiny molecules, tiny but mighty, and the whole story of why greens are non-negotiable.</p>
+<p>That is the &quot;essential&quot; rule, and it defines what a vitamin is: a molecule your body MUST have, but cannot manufacture in sufficient amounts, so it has to arrive by fork and spoon. Thirteen molecules do the entire job — a crew smaller than a football team keeping a whole body running.</p>
+<p>The wild history proves the point the hard way. British sailors on long voyages fell ill with scurvy — gums bleeding, wounds reopening — until the cure was found in citrus fruit. The sailors were given limes, and the nickname &quot;Limeies&quot; stuck forever. It was a medical detective story: millions were suffering, and the answer was hiding in the fruit barrel. The scientific gold rush that followed — naming and capturing all 13 vitamins — became one of medicine&#x27;s great treasure hunts.</p>
+<p>Vitamins come in two families. The water-soluble ones dissolve in your blood and need constant resupply; the fat-soluble ones store in your body&#x27;s fat and liver, waiting in reserve. Two families, two storage strategies — and both must be fed.</p>
+<p>Then there is the Goldilocks Problem: how much is just right? Too little of any vitamin causes a deficiency disease — too much of certain ones causes toxicity. The window between is the &quot;just right&quot; zone, and it is different for each helper. More is not better; enough is the goal.</p>
+<p>Where does the crew live? In the rainbow. Different colors of food carry different vitamins, which is exactly why &quot;eat a rainbow of food&quot; is real-life superpower advice rather than a slogan. Nature&#x27;s perfect multivitamin is not a bottle — it is a colorful plate. Thirteen tiny molecules, tiny but mighty, and the whole story of why greens are non-negotiable.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Vitamins are 13 essential molecules — the body MUST have them but cannot make enough itself, so they must come from food; some build bones, some heal cuts, some turn snacks into energy.</li>
-<li>History proved it the hard way: British sailors got scurvy until limes fixed it (hence "Limeies"), sparking the scientific gold rush that identified all 13 vitamins.</li>
-<li>They split into water-soluble (need constant resupply) and fat-soluble (stored in fat and liver) families, and the Goldilocks Problem means too little causes deficiency while too much can poison — the answer is a rainbow of food, nature's perfect multivitamin.</li>
+<li>History proved it the hard way: British sailors got scurvy until limes fixed it (hence &quot;Limeies&quot;), sparking the scientific gold rush that identified all 13 vitamins.</li>
+<li>They split into water-soluble (need constant resupply) and fat-soluble (stored in fat and liver) families, and the Goldilocks Problem means too little causes deficiency while too much can poison — the answer is a rainbow of food, nature&#x27;s perfect multivitamin.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>What makes a vitamin "essential"?</h3>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>What makes a vitamin &quot;essential&quot;?</h3>
 <p>A vitamin is a molecule the body must have but cannot manufacture in sufficient amounts on its own. There are 13 of them, and every one has to arrive through food.</p>
-<h3>Why were British sailors called "Limeies"?</h3>
-<p>Sailors on long voyages suffered scurvy — a deficiency disease with bleeding gums and reopened wounds. The British navy added limes to the sailors' diet, the scurvy disappeared, and the citrus-borne nickname stuck.</p>
+<h3>Why were British sailors called &quot;Limeies&quot;?</h3>
+<p>Sailors on long voyages suffered scurvy — a deficiency disease with bleeding gums and reopened wounds. The British navy added limes to the sailors&#x27; diet, the scurvy disappeared, and the citrus-borne nickname stuck.</p>
 <h3>What is the difference between water-soluble and fat-soluble vitamins?</h3>
 <p>Water-soluble vitamins dissolve in the blood and need frequent resupply, while fat-soluble ones store in body fat and the liver as reserves. Both families must be fed, but on different schedules.</p>
 <h3>What is the Goldilocks Problem?</h3>
-<p>Dosage: too little of a vitamin causes deficiency disease, but too much of some causes toxicity. Each helper has its own "just right" window — which is why a varied, colorful diet beats mega-dosing.</p>
+<p>Dosage: too little of a vitamin causes deficiency disease, but too much of some causes toxicity. Each helper has its own &quot;just right&quot; window — which is why a varied, colorful diet beats mega-dosing.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Vitamin" rel="noopener noreferrer">Vitamin — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=HY8_M76ic5k" rel="noopener noreferrer">https://www.youtube.com/watch?v=HY8_M76ic5k</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=HY8_M76ic5k&amp;list=PLOH8_UQYhZbVZ7Z-Xxlo817LCrmOOyUmM" rel="noopener noreferrer">Vitamins</a> &middot; <a href="https://www.youtube.com/playlist?list=PLOH8_UQYhZbVZ7Z-Xxlo817LCrmOOyUmM" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/do/">Book850</a>:</strong> <a href="https://be850.sok.lv/do/">Ch 12: Do (do)</a> &mdash; <span class="rel-desc">Basic English word #12 &#x27;do&#x27;: It is me. It was me. I am me. Being is. Is being it? Is it the being, the seeming, the keeping? It...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://vita.sok.lv/weekly/2026-12-12-vitamin-k/">Vita</a>:</strong> <a href="https://vita.sok.lv/weekly/2026-12-12-vitamin-k/">Vitamin K — The Molecular Master Welder of Blood and Bone</a> &mdash; <span class="rel-desc">Vita note 12: Vitamin K acts as an essential organic fat-soluble cofactor for gamma-glutamyl carboxylase, orchestrating blood...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-06/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-06/">Sky Chapter · The Voltage of the Blueprint</a> &mdash; <span class="rel-desc">The grand blueprints of the network are no longer theoretical; they are live wires humming with sudden, high-stakes friction.</span></li><li><strong><a href="https://be850.sok.lv/ever/">Book850</a>:</strong> <a href="https://be850.sok.lv/ever/">Ch 73: Ever (ever)</a> &mdash; <span class="rel-desc">Basic English word #73 &#x27;ever&#x27;: The ever says: all the goes of it come under one say. The who came with the say and gave the ones...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -166,7 +172,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

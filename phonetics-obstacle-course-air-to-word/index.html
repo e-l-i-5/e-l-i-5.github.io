@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -21,11 +21,11 @@
   gtag('config', 'G-TJ0Y7GCCC3');
 </script>
 <title>How Your Body Turns Invisible Air Into Spoken Words</title>
-<meta name="description" content="Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head.">
+<meta name="description" content="Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head. Between those two points">
 <link rel="canonical" href="https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="How Your Body Turns Invisible Air Into Spoken Words">
-<meta property="og:description" content="Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head.">
+<meta property="og:description" content="Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head. Between those two points">
 <meta property="og:url" content="https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/">
 <meta property="og:site_name" content="ELI5">
 <meta property="og:image" content="https://i.ytimg.com/vi/ymm4XSbfC1g/hqdefault.jpg">
@@ -34,114 +34,126 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "How Your Body Turns Invisible Air Into Spoken Words", "description": "Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head.", "image": "https://i.ytimg.com/vi/ymm4XSbfC1g/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-10-25", "mainEntityOfPage": "https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/", "about": {"@type": "Thing", "name": "language"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "How Your Body Turns Invisible Air Into Spoken Words", "description": "Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head.", "thumbnailUrl": ["https://i.ytimg.com/vi/ymm4XSbfC1g/hqdefault.jpg"], "uploadDate": "2026-10-25T00:00:00+00:00", "duration": "PT7M14S", "contentUrl": "https://www.youtube.com/watch?v=ymm4XSbfC1g", "embedUrl": "https://www.youtube-nocookie.com/embed/ymm4XSbfC1g", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between a plosive and a fricative?", "acceptedAnswer": {"@type": "Answer", "text": "A plosive fully blocks the airflow and releases it as a mini-explosion, while a fricative only squeezes the air through a narrow gap so it whistles. Both are consonants built by the lips, teeth or tongue chopping the air stream."}}, {"@type": "Question", "name": "How do vowels differ from consonants?", "acceptedAnswer": {"@type": "Answer", "text": "Vowels have zero obstacles: the mouth stays open and simply changes shape -- an acoustic cave whose three dials (tongue height, backness and lip rounding) select the vowel. Consonants are built from collisions and squeezes along that same airway."}}, {"@type": "Question", "name": "How does the ear turn sound into something the brain can read?", "acceptedAnswer": {"@type": "Answer", "text": "The eardrum catches the pressure waves, three tiny ear bones relay them inward, and the fluid inside the snail-shaped cochlea begins to move. Hair cells riding that fluid convert the motion into electrical signals the brain understands."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/#article", "headline": "How Your Body Turns Invisible Air Into Spoken Words", "description": "Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head. Between those two points", "image": "https://i.ytimg.com/vi/ymm4XSbfC1g/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-10-25", "mainEntityOfPage": "https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/", "about": {"@type": "Thing", "name": "language"}, "video": [{"@id": "https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/#video-ymm4XSbfC1g"}, {"@id": "https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/#video-5NfPz9kG7Rs"}], "citation": "https://en.wikipedia.org/wiki/Phonetics"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/#video-ymm4XSbfC1g", "name": "How Your Body Turns Invisible Air Into Spoken Words", "description": "Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head.", "thumbnailUrl": ["https://i.ytimg.com/vi/ymm4XSbfC1g/hqdefault.jpg"], "uploadDate": "2026-10-25T00:00:00+00:00", "embedUrl": "https://www.youtube-nocookie.com/embed/ymm4XSbfC1g", "contentUrl": "https://www.youtube.com/watch?v=ymm4XSbfC1g", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M14S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/#video-5NfPz9kG7Rs", "name": "The Secret Switch in Your Throat That Doubles Your Alphabet", "description": "A hidden switch in your throat doubles every sound you can make: voicing, the phonetics superpower you flip all day.", "thumbnailUrl": ["https://i.ytimg.com/vi/5NfPz9kG7Rs/hqdefault.jpg"], "uploadDate": "2026-10-25T03:51:48-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/5NfPz9kG7Rs", "contentUrl": "https://www.youtube.com/watch?v=5NfPz9kG7Rs", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M9S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/phonetics-obstacle-course-air-to-word/#faq", "mainEntity": [{"@type": "Question", "name": "What is the difference between a plosive and a fricative?", "acceptedAnswer": {"@type": "Answer", "text": "A plosive fully blocks the airflow and releases it as a mini-explosion, while a fricative only squeezes the air through a narrow gap so it whistles. Both are consonants built by the lips, teeth or tongue chopping the air stream."}}, {"@type": "Question", "name": "How do vowels differ from consonants?", "acceptedAnswer": {"@type": "Answer", "text": "Vowels have zero obstacles: the mouth stays open and simply changes shape -- an acoustic cave whose three dials (tongue height, backness and lip rounding) select the vowel. Consonants are built from collisions and squeezes along that same airway."}}, {"@type": "Question", "name": "How does the ear turn sound into something the brain can read?", "acceptedAnswer": {"@type": "Answer", "text": "The eardrum catches the pressure waves, three tiny ear bones relay them inward, and the fluid inside the snail-shaped cochlea begins to move. Hair cells riding that fluid convert the motion into electrical signals the brain understands."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-language">Language</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-language">Language</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Language</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>How Your Body Turns Invisible Air Into Spoken Words</h1>
-<p class="sub">Linguistics, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head. Between those two points</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:14</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/ymm4XSbfC1g" title="How Your Body Turns Invisible Air Into Spoken Words" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">How Your Body Turns Invisible Air Into Spoken Words</p>
+<p class="vid-cap"><strong>Explainer:</strong> How Your Body Turns Invisible Air Into Spoken Words</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The Secret Switch in Your Throat That Doubles Your Alphabet (1:08)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="5NfPz9kG7Rs" data-title="The Secret Switch in Your Throat That Doubles Your Alphabet" role="button" tabindex="0" aria-label="Load Short video: The Secret Switch in Your Throat That Doubles Your Alphabet" style="background-image:url(https://i.ytimg.com/vi/5NfPz9kG7Rs/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/5NfPz9kG7Rs/hqdefault.jpg" alt="The Secret Switch in Your Throat That Doubles Your Alphabet" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=5NfPz9kG7Rs" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
 <p>Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head. Between those two points stretches a high-speed obstacle course that science calls phonetics, and people have been mapping it since around 350 BCE, when the ancient scholar Panini worked out how speech sounds are organized long before microphones existed. Follow one breath through the machine and the whole field opens up.</p>
-<p>The engine room is your lungs: a giant balloon pushing air up a tube. At the top of the tube sit the vocal folds, and their setting decides the first fork in the road. Fold them open and the air slips through untouched -- that is a voiceless whisper, the hissing "Sssss" of a snake. Fold them shut and let them buzz, and the same air leaves as a voiced tone, the "Zzzzz" of a bee. One small flap of tissue, and it is the difference between two letters.</p>
+<p>The engine room is your lungs: a giant balloon pushing air up a tube. At the top of the tube sit the vocal folds, and their setting decides the first fork in the road. Fold them open and the air slips through untouched -- that is a voiceless whisper, the hissing &quot;Sssss&quot; of a snake. Fold them shut and let them buzz, and the same air leaves as a voiced tone, the &quot;Zzzzz&quot; of a bee. One small flap of tissue, and it is the difference between two letters.</p>
 <p>Then the air hits the obstacle course that builds consonants. Your lips, teeth and tongue chop, block and squeeze the stream: both lips slamming together for a bilabial, lip meeting teeth for a labiodental, tongue tapping the ridge behind the teeth for an alveolar. A full block-and-release makes a plosive -- a mini-explosion -- while a squeezed-narrow gap makes a fricative, air whistling through the crack. Consonants are collisions; that is what gives them their edges.</p>
-<p>Vowels are the opposite design: the open highway. Nothing blocks the air at all -- your mouth simply becomes a shape-shifting acoustic cave, and the cave's exact shape is the vowel you hear. The shape knob has three dials: tongue height, tongue backness, and lip rounding, and every vowel you can say is one position on that three-dial map, the vowel space. You never think about the dials -- your tongue just finds the address.</p>
-<p>Last stop is the listener's head, where the sound becomes signal again. The eardrum catches the pressure waves, three tiny ear bones pass them inward, and fluid in the snail-shaped cochlea starts dancing -- hair cells riding the waves convert the motion into electricity the brain can read. Air in, electricity out. The next time you say hello, a breath will run that entire gauntlet in under a second -- engine, fork, obstacle course, open highway, snail -- and land in someone else's head as a word.</p>
+<p>Vowels are the opposite design: the open highway. Nothing blocks the air at all -- your mouth simply becomes a shape-shifting acoustic cave, and the cave&#x27;s exact shape is the vowel you hear. The shape knob has three dials: tongue height, tongue backness, and lip rounding, and every vowel you can say is one position on that three-dial map, the vowel space. You never think about the dials -- your tongue just finds the address.</p>
+<p>Last stop is the listener&#x27;s head, where the sound becomes signal again. The eardrum catches the pressure waves, three tiny ear bones pass them inward, and fluid in the snail-shaped cochlea starts dancing -- hair cells riding the waves convert the motion into electricity the brain can read. Air in, electricity out. The next time you say hello, a breath will run that entire gauntlet in under a second -- engine, fork, obstacle course, open highway, snail -- and land in someone else&#x27;s head as a word.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>Speech is a breath of air run through a machine phonetics has mapped since Panini around 350 BCE: lungs push, and the vocal folds' open-versus-buzzing setting splits every sound into voiceless "Sssss" or voiced "Zzzzz".</li>
+<li>Speech is a breath of air run through a machine phonetics has mapped since Panini around 350 BCE: lungs push, and the vocal folds&#x27; open-versus-buzzing setting splits every sound into voiceless &quot;Sssss&quot; or voiced &quot;Zzzzz&quot;.</li>
 <li>Consonants are obstacles -- bilabial, labiodental and alveolar blocks chopped into plosive mini-explosions or fricative squeezes -- while vowels are the open highway: a shape-shifting mouth cave set by three dials (height, backness, rounding).</li>
-<li>At the listener's ear, the eardrum and three tiny bones hand the wave to cochlear fluid, where hair cells turn the dance into brain electricity.</li>
+<li>At the listener&#x27;s ear, the eardrum and three tiny bones hand the wave to cochlear fluid, where hair cells turn the dance into brain electricity.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What is the difference between a plosive and a fricative?</h3>
 <p>A plosive fully blocks the airflow and releases it as a mini-explosion, while a fricative only squeezes the air through a narrow gap so it whistles. Both are consonants built by the lips, teeth or tongue chopping the air stream.</p>
 <h3>How do vowels differ from consonants?</h3>
 <p>Vowels have zero obstacles: the mouth stays open and simply changes shape -- an acoustic cave whose three dials (tongue height, backness and lip rounding) select the vowel. Consonants are built from collisions and squeezes along that same airway.</p>
 <h3>How does the ear turn sound into something the brain can read?</h3>
 <p>The eardrum catches the pressure waves, three tiny ear bones relay them inward, and the fluid inside the snail-shaped cochlea begins to move. Hair cells riding that fluid convert the motion into electrical signals the brain understands.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Phonetics" rel="noopener noreferrer">Phonetics — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=ymm4XSbfC1g" rel="noopener noreferrer">https://www.youtube.com/watch?v=ymm4XSbfC1g</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=ymm4XSbfC1g&amp;list=PLLJavad060kI" rel="noopener noreferrer">Linguistics</a> &middot; <a href="https://www.youtube.com/playlist?list=PLLJavad060kI" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-01/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-01/">First Step by the Daugava</a> &mdash; <span class="rel-desc">Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-03/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-03/">Words Traveling Between Towns</a> &mdash; <span class="rel-desc">Learn Latvian possession with &#x27;Man ir...&#x27;, modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -157,7 +169,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

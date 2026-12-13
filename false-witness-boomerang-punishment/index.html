@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,117 +34,129 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Why Lying in Court Was Once Punishable by Death (The Boomerang Rule)", "description": "In a courtroom of words the witness was the evidence — why a false testimony was a loaded weapon, punished like murder.", "image": "https://i.ytimg.com/vi/X5VzaqpJmQY/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/false-witness-boomerang-punishment/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Why Lying in Court Was Once Punishable by Death (The Boomerang Rule)", "description": "In a courtroom of words the witness was the evidence — why a false testimony was a loaded weapon, punished like murder.", "thumbnailUrl": ["https://i.ytimg.com/vi/X5VzaqpJmQY/hqdefault.jpg"], "uploadDate": "2026-09-19T00:00:00+00:00", "duration": "PT7M57S", "contentUrl": "https://www.youtube.com/watch?v=X5VzaqpJmQY", "embedUrl": "https://www.youtube-nocookie.com/embed/X5VzaqpJmQY", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why was perjury a death-penalty matter in ancient law?", "acceptedAnswer": {"@type": "Answer", "text": "Because a trial had no other evidence. No forensics, no recordings, no documents -- the verdict rested entirely on witnesses. A deliberate lie under oath was therefore not a small dishonesty; it was an attempt to redirect the court's power, often toward an execution. The Boomerang Punishment answered it with exact symmetry: the fate you tried to bring on your neighbour became your own."}}, {"@type": "Question", "name": "What actually happened to Naboth?", "acceptedAnswer": {"@type": "Answer", "text": "King Ahab offered to buy or trade his vineyard; Naboth refused to give up family land. Jezebel then staged a legal frame-up: two witnesses accused Naboth of cursing God and the king, he was convicted on their testimony and executed, and Ahab took the field. The account ends with a verdict on the dynasty itself -- the boomerang came back, and the house that lived by the frame-up paid for it."}}, {"@type": "Question", "name": "What is the difference between calumny and detraction?", "acceptedAnswer": {"@type": "Answer", "text": "Calumny fabricates: the claim is simply false. Detraction is subtler -- it uses true facts as a weapon, revealing them not to inform but to destroy a person's standing. Detraction is considered the more dangerous of the two precisely because every statement in it can survive a fact-check while the purpose stays poisonous."}}, {"@type": "Question", "name": "Do you always have to tell the whole truth?", "acceptedAnswer": {"@type": "Answer", "text": "The tradition says no. Truth exists to serve justice and protect people, not to be fired like a projectile. When full disclosure would hand an innocent person over to harm -- or merely feed a rumor mill -- restraint, discretion, or plain silence is the virtuous choice. Luther framed the positive duty as defending a neighbour's reputation; sometimes that duty is discharged best by what you decline to repeat."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/false-witness-boomerang-punishment/#article", "headline": "Why Lying in Court Was Once Punishable by Death (The Boomerang Rule)", "description": "In a courtroom of words the witness was the evidence — why a false testimony was a loaded weapon, punished like murder.", "image": "https://i.ytimg.com/vi/X5VzaqpJmQY/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/false-witness-boomerang-punishment/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/false-witness-boomerang-punishment/#video-X5VzaqpJmQY"}, {"@id": "https://eli5.sok.lv/false-witness-boomerang-punishment/#video-L9Fvc3fKk0A"}], "citation": "https://en.wikipedia.org/wiki/Thou_shalt_not_bear_false_witness_against_thy_neighbour"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/false-witness-boomerang-punishment/#video-X5VzaqpJmQY", "name": "Why Lying in Court Was Once Punishable by Death (The Boomerang Rule)", "description": "In a courtroom of words the witness was the evidence — why a false testimony was a loaded weapon, punished like murder.", "thumbnailUrl": ["https://i.ytimg.com/vi/X5VzaqpJmQY/hqdefault.jpg"], "uploadDate": "2026-09-19T08:09:59-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/X5VzaqpJmQY", "contentUrl": "https://www.youtube.com/watch?v=X5VzaqpJmQY", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M57S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/false-witness-boomerang-punishment/#video-L9Fvc3fKk0A", "name": "Why Gossip Breaks the 9th Commandment (It's Literal Theft!)", "description": "Ask anyone what the 9th Commandment bans and you will hear: lying. But the original rule is shockingly narrow", "thumbnailUrl": ["https://i.ytimg.com/vi/L9Fvc3fKk0A/hqdefault.jpg"], "uploadDate": "2026-09-18T07:24:21-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/L9Fvc3fKk0A", "contentUrl": "https://www.youtube.com/watch?v=L9Fvc3fKk0A", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M11S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/false-witness-boomerang-punishment/#faq", "mainEntity": [{"@type": "Question", "name": "Why was perjury a death-penalty matter in ancient law?", "acceptedAnswer": {"@type": "Answer", "text": "Because a trial had no other evidence. No forensics, no recordings, no documents -- the verdict rested entirely on witnesses. A deliberate lie under oath was therefore not a small dishonesty; it was an attempt to redirect the court's power, often toward an execution. The Boomerang Punishment answered it with exact symmetry: the fate you tried to bring on your neighbour became your own."}}, {"@type": "Question", "name": "What actually happened to Naboth?", "acceptedAnswer": {"@type": "Answer", "text": "King Ahab offered to buy or trade his vineyard; Naboth refused to give up family land. Jezebel then staged a legal frame-up: two witnesses accused Naboth of cursing God and the king, he was convicted on their testimony and executed, and Ahab took the field. The account ends with a verdict on the dynasty itself -- the boomerang came back, and the house that lived by the frame-up paid for it."}}, {"@type": "Question", "name": "What is the difference between calumny and detraction?", "acceptedAnswer": {"@type": "Answer", "text": "Calumny fabricates: the claim is simply false. Detraction is subtler -- it uses true facts as a weapon, revealing them not to inform but to destroy a person's standing. Detraction is considered the more dangerous of the two precisely because every statement in it can survive a fact-check while the purpose stays poisonous."}}, {"@type": "Question", "name": "Do you always have to tell the whole truth?", "acceptedAnswer": {"@type": "Answer", "text": "The tradition says no. Truth exists to serve justice and protect people, not to be fired like a projectile. When full disclosure would hand an innocent person over to harm -- or merely feed a rumor mill -- restraint, discretion, or plain silence is the virtuous choice. Luther framed the positive duty as defending a neighbour's reputation; sometimes that duty is discharged best by what you decline to repeat."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Why Lying in Court Was Once Punishable by Death (The Boomerang Rule)</h1>
+<div class="tldr"><strong>TL;DR</strong>In a courtroom of words the witness was the evidence — why a false testimony was a loaded weapon, punished like murder.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:56</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/X5VzaqpJmQY" title="Why Lying in Court Was Once Punishable by Death (The Boomerang Rule)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Why Lying in Court Was Once Punishable by Death (The Boomerang Rule)</p>
+<p class="vid-cap"><strong>Explainer:</strong> Why Lying in Court Was Once Punishable by Death (The Boomerang Rule)</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Why Gossip Breaks the 9th Commandment (It&#x27;s Literal Theft!) (1:10)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="L9Fvc3fKk0A" data-title="Why Gossip Breaks the 9th Commandment (It&#x27;s Literal Theft!)" role="button" tabindex="0" aria-label="Load Short video: Why Gossip Breaks the 9th Commandment (It&#x27;s Literal Theft!)" style="background-image:url(https://i.ytimg.com/vi/L9Fvc3fKk0A/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/L9Fvc3fKk0A/hqdefault.jpg" alt="Why Gossip Breaks the 9th Commandment (It&#x27;s Literal Theft!)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=L9Fvc3fKk0A" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
-<p>Imagine a courtroom with no forensics, no cameras, no fingerprints -- just words. In that world, a witness was not a person who described events; a witness was the evidence. Which means a lie was not a mistake. It was a loaded weapon, aimed at someone's life. That is the world the ninth commandment was written for: "Thou shalt not bear false witness against thy neighbour." Today it sounds like a polite rule about honesty. Then, it was a life-or-death law for courtrooms, because in a trial built entirely on testimony, perjury was murder by other means.</p>
+<p>Imagine a courtroom with no forensics, no cameras, no fingerprints -- just words. In that world, a witness was not a person who described events; a witness was the evidence. Which means a lie was not a mistake. It was a loaded weapon, aimed at someone&#x27;s life. That is the world the ninth commandment was written for: &quot;Thou shalt not bear false witness against thy neighbour.&quot; Today it sounds like a polite rule about honesty. Then, it was a life-or-death law for courtrooms, because in a trial built entirely on testimony, perjury was murder by other means.</p>
 <p>The enforcement mechanism was as blunt as it was clever. Ancient law introduced what you can call the Boomerang Punishment: the liar would suffer the exact fate he tried to inflict on his neighbour. Plot against a life, and the law stood ready to hand you that same sentence. It turned the lie into a mirror -- whatever came out of your mouth would land back on you. The math was simple: with death as both reward and price of a lie, only the truthful survived the courtroom.</p>
 <p>The Bible keeps a record of what happens when that rule is missing. King Ahab wanted the vineyard of a man named Naboth. When Naboth refused to sell his family land, Queen Jezebel arranged the fix: two witnesses stood up and accused Naboth of a crime he never committed. The false testimony worked exactly as designed -- Naboth was executed, the vineyard changed hands. But the story does not end there. The same verdict the witnesses manufactured came back around, and the dynasty that profited from the lie paid for it. The boomerang returned; the narrative made sure everyone saw it fly.</p>
 <p>Ancient commentators went one step further. The Mekhilta, an early rabbinic commentary, treats false witness as more than an injury between two people: it is an insult aimed at God, the silent witness every courtroom forgets. You can fool a judge; you cannot fool the one who saw the event itself.</p>
-<p>Then the rule walked out of the courthouse and into daily conversation. Martin Luther argued that protecting a neighbour's good name is part of the command itself: hear something bad about an absent person, and you should defend him, putting the best construction on his words. John Calvin sharpened the other end: the person who listens to gossip is not a spectator; by receiving it, he becomes a participant in the damage.</p>
+<p>Then the rule walked out of the courthouse and into daily conversation. Martin Luther argued that protecting a neighbour&#x27;s good name is part of the command itself: hear something bad about an absent person, and you should defend him, putting the best construction on his words. John Calvin sharpened the other end: the person who listens to gossip is not a spectator; by receiving it, he becomes a participant in the damage.</p>
 <p>Writers later split the sin in two. Calumny is inventing falsehoods. Detraction is darker: it weaponizes real truths, facts that are technically accurate, for the sole purpose of destroying someone. Every word checks out; the intent poisons them. And here silence enters the list of virtues. There are moments -- protecting an innocent person, defusing a rumor -- when the truthful move is not a counter-speech but a closed mouth. In the final accounting, words are tools: the same mouth can build a reputation or demolish it.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>The ninth commandment was originally a courtroom capital rule: with no forensics or video, testimony WAS the evidence, so perjury was treated as murder by other means -- and the "Boomerang Punishment" made the liar face the exact fate he plotted for his neighbour.</li>
-<li>The dark proof is the story of Naboth's vineyard: Jezebel hired two false witnesses, an innocent man died, the vineyard was seized -- and the manufactured verdict came back on the dynasty, while the Mekhilta adds that false witness insults God, the silent witness in every trial.</li>
-<li>The rule then moved into daily speech: Luther said defend the absent person's name, Calvin said listening to gossip makes you guilty, and moral theology separates calumny (invented lies) from detraction (real truths weaponized to destroy) -- which is why sometimes the most virtuous act is silence.</li>
+<li>The ninth commandment was originally a courtroom capital rule: with no forensics or video, testimony WAS the evidence, so perjury was treated as murder by other means -- and the &quot;Boomerang Punishment&quot; made the liar face the exact fate he plotted for his neighbour.</li>
+<li>The dark proof is the story of Naboth&#x27;s vineyard: Jezebel hired two false witnesses, an innocent man died, the vineyard was seized -- and the manufactured verdict came back on the dynasty, while the Mekhilta adds that false witness insults God, the silent witness in every trial.</li>
+<li>The rule then moved into daily speech: Luther said defend the absent person&#x27;s name, Calvin said listening to gossip makes you guilty, and moral theology separates calumny (invented lies) from detraction (real truths weaponized to destroy) -- which is why sometimes the most virtuous act is silence.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>Why was perjury a death-penalty matter in ancient law?</h3>
-<p>Because a trial had no other evidence. No forensics, no recordings, no documents -- the verdict rested entirely on witnesses. A deliberate lie under oath was therefore not a small dishonesty; it was an attempt to redirect the court's power, often toward an execution. The Boomerang Punishment answered it with exact symmetry: the fate you tried to bring on your neighbour became your own.</p>
+<p>Because a trial had no other evidence. No forensics, no recordings, no documents -- the verdict rested entirely on witnesses. A deliberate lie under oath was therefore not a small dishonesty; it was an attempt to redirect the court&#x27;s power, often toward an execution. The Boomerang Punishment answered it with exact symmetry: the fate you tried to bring on your neighbour became your own.</p>
 <h3>What actually happened to Naboth?</h3>
 <p>King Ahab offered to buy or trade his vineyard; Naboth refused to give up family land. Jezebel then staged a legal frame-up: two witnesses accused Naboth of cursing God and the king, he was convicted on their testimony and executed, and Ahab took the field. The account ends with a verdict on the dynasty itself -- the boomerang came back, and the house that lived by the frame-up paid for it.</p>
 <h3>What is the difference between calumny and detraction?</h3>
-<p>Calumny fabricates: the claim is simply false. Detraction is subtler -- it uses true facts as a weapon, revealing them not to inform but to destroy a person's standing. Detraction is considered the more dangerous of the two precisely because every statement in it can survive a fact-check while the purpose stays poisonous.</p>
+<p>Calumny fabricates: the claim is simply false. Detraction is subtler -- it uses true facts as a weapon, revealing them not to inform but to destroy a person&#x27;s standing. Detraction is considered the more dangerous of the two precisely because every statement in it can survive a fact-check while the purpose stays poisonous.</p>
 <h3>Do you always have to tell the whole truth?</h3>
-<p>The tradition says no. Truth exists to serve justice and protect people, not to be fired like a projectile. When full disclosure would hand an innocent person over to harm -- or merely feed a rumor mill -- restraint, discretion, or plain silence is the virtuous choice. Luther framed the positive duty as defending a neighbour's reputation; sometimes that duty is discharged best by what you decline to repeat.</p>
+<p>The tradition says no. Truth exists to serve justice and protect people, not to be fired like a projectile. When full disclosure would hand an innocent person over to harm -- or merely feed a rumor mill -- restraint, discretion, or plain silence is the virtuous choice. Luther framed the positive duty as defending a neighbour&#x27;s reputation; sometimes that duty is discharged best by what you decline to repeat.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Thou_shalt_not_bear_false_witness_against_thy_neighbour" rel="noopener noreferrer">Thou shalt not bear false witness against thy neighbour — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=X5VzaqpJmQY" rel="noopener noreferrer">https://www.youtube.com/watch?v=X5VzaqpJmQY</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=X5VzaqpJmQY&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/but/">Book850</a>:</strong> <a href="https://be850.sok.lv/but/">Ch 63: But (but)</a> &mdash; <span class="rel-desc">Basic English word #63 &#x27;but&#x27;: The but says: two says, and the against between them. The say of me went; the say of you came...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/ever/">Book850</a>:</strong> <a href="https://be850.sok.lv/ever/">Ch 73: Ever (ever)</a> &mdash; <span class="rel-desc">Basic English word #73 &#x27;ever&#x27;: The ever says: all the goes of it come under one say. The who came with the say and gave the ones...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -160,7 +172,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

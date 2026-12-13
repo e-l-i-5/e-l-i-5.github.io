@@ -41,6 +41,7 @@ main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
 h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
 .sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
 .badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
 .tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
 .tldr strong{color:var(--accent-2);margin-right:.35rem}
 .card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
@@ -54,10 +55,23 @@ details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95re
 ul.short{margin:.4rem 0;padding-left:1.2rem}
 ul.short li{margin:.4rem 0}
 .watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
-.vid{margin:0 0 1.25rem}
+.vid{margin:0 0 1.15rem}
 .vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
+.vid-short{text-align:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
+.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
 a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
 a:hover{color:var(--accent-2)}
 .btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
@@ -69,30 +83,37 @@ a:hover{color:var(--accent-2)}
 footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "What Actually Happens When an Army Takes Over a Territory?", "description": "Discover what international law says when an army crosses a border and takes temporary control of foreign sovereign territory.", "image": "https://i.ytimg.com/vi/CPj1jfT1f9E/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-11", "mainEntityOfPage": "https://eli5.sok.lv/actually-happens-army-takes-over/", "about": {"@type": "Thing", "name": "history"}, "citation": "https://en.wikipedia.org/wiki/Military_occupation"}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "What Actually Happens When an Army Takes Over a Territory?", "description": "Discover what international law says when an army crosses a border and takes temporary control of foreign sovereign territory.", "thumbnailUrl": ["https://i.ytimg.com/vi/CPj1jfT1f9E/hqdefault.jpg"], "uploadDate": "2026-11-11 07:43:05-08:00", "duration": "PT7M5S", "contentUrl": "https://www.youtube.com/watch?v=CPj1jfT1f9E", "embedUrl": "https://www.youtube-nocookie.com/embed/CPj1jfT1f9E", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does marching into a city mean an army legally owns it?", "acceptedAnswer": {"@type": "Answer", "text": "No, physical presence and military control do not equal legal ownership or sovereignty. International law strictly defines occupation as a temporary status, separating it entirely from permanent annexation."}}, {"@type": "Question", "name": "What is the difference between a blockade and an occupation?", "acceptedAnswer": {"@type": "Answer", "text": "A blockade or airstrikes involve remote force, whereas an occupation strictly requires physical boots on the ground. An army must be present enough to exercise effective authority where the local government can no longer reach."}}, {"@type": "Question", "name": "How does a military occupation finally come to an end?", "acceptedAnswer": {"@type": "Answer", "text": "An occupation typically ends in one of three ways: the occupying forces completely withdraw, a formal peace treaty is signed, or a new sovereign government re-establishes control over the territory."}}]}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "What Really Happens When an Army Takes Over a Country?", "description": "Explore the international laws of military occupation, how physical control differs from legal ownership, and what happens when an army takes over.", "thumbnailUrl": ["https://i.ytimg.com/vi/YyparJHKgc0/hqdefault.jpg"], "uploadDate": "2026-11-11 07:52:01-08:00", "duration": "PT5M23S", "contentUrl": "https://www.youtube.com/watch?v=YyparJHKgc0", "embedUrl": "https://www.youtube-nocookie.com/embed/YyparJHKgc0", "publisher": {"@type": "Organization", "name": "KraSer"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/actually-happens-army-takes-over/#article", "headline": "What Actually Happens When an Army Takes Over a Territory?", "description": "Discover what international law says when an army crosses a border and takes temporary control of foreign sovereign territory.", "image": "https://i.ytimg.com/vi/CPj1jfT1f9E/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-11", "mainEntityOfPage": "https://eli5.sok.lv/actually-happens-army-takes-over/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/actually-happens-army-takes-over/#video-CPj1jfT1f9E"}, {"@id": "https://eli5.sok.lv/actually-happens-army-takes-over/#video-YyparJHKgc0"}, {"@id": "https://eli5.sok.lv/actually-happens-army-takes-over/#video-QpE-Ny-qPiE"}], "citation": "https://en.wikipedia.org/wiki/Military_occupation"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/actually-happens-army-takes-over/#video-CPj1jfT1f9E", "name": "What Actually Happens When an Army Takes Over a Territory?", "description": "Discover what international law says when an army crosses a border and takes temporary control of foreign sovereign territory.", "thumbnailUrl": ["https://i.ytimg.com/vi/CPj1jfT1f9E/hqdefault.jpg"], "uploadDate": "2026-11-11T07:43:05-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/CPj1jfT1f9E", "contentUrl": "https://www.youtube.com/watch?v=CPj1jfT1f9E", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M5S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/actually-happens-army-takes-over/#video-YyparJHKgc0", "name": "What Really Happens When an Army Takes Over a Country?", "description": "Explore the international laws of military occupation, how physical control differs from legal ownership, and what happens when an army takes over.", "thumbnailUrl": ["https://i.ytimg.com/vi/YyparJHKgc0/hqdefault.jpg"], "uploadDate": "2026-11-11T07:52:01-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/YyparJHKgc0", "contentUrl": "https://www.youtube.com/watch?v=YyparJHKgc0", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT5M23S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/actually-happens-army-takes-over/#video-QpE-Ny-qPiE", "name": "When Does a Blockade Legally Become an Occupation? (Explained Like I'm 5)", "description": "What actually counts as a military occupation under international law? If an army surrounds an island or cuts off its borders, does that make it occupied? Here is the concept of \"effective control\" explained like you're five! Using a simple scenario of a block", "thumbnailUrl": ["https://i.ytimg.com/vi/QpE-Ny-qPiE/hqdefault.jpg"], "uploadDate": "2026-11-11T07:39:30-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/QpE-Ny-qPiE", "contentUrl": "https://www.youtube.com/watch?v=QpE-Ny-qPiE", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M17S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/actually-happens-army-takes-over/#faq", "mainEntity": [{"@type": "Question", "name": "Does marching into a city mean an army legally owns it?", "acceptedAnswer": {"@type": "Answer", "text": "No, physical presence and military control do not equal legal ownership or sovereignty. International law strictly defines occupation as a temporary status, separating it entirely from permanent annexation."}}, {"@type": "Question", "name": "What is the difference between a blockade and an occupation?", "acceptedAnswer": {"@type": "Answer", "text": "A blockade or airstrikes involve remote force, whereas an occupation strictly requires physical boots on the ground. An army must be present enough to exercise effective authority where the local government can no longer reach."}}, {"@type": "Question", "name": "How does a military occupation finally come to an end?", "acceptedAnswer": {"@type": "Answer", "text": "An occupation typically ends in one of three ways: the occupying forces completely withdraw, a formal peace treaty is signed, or a new sovereign government re-establishes control over the territory."}}]}]}
 </script>
 </head>
 <body>
 <main>
 <nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
-<span class="badge">ELI5 &middot; History &amp; society</span>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>What Actually Happens When an Army Takes Over a Territory?</h1>
 <div class="tldr"><strong>TL;DR</strong>Discover what international law says when an army crosses a border and takes temporary control of foreign sovereign territory.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:05</span></h2>
 <div class="vid vid-full">
 <iframe src="https://www.youtube-nocookie.com/embed/CPj1jfT1f9E" title="What Actually Happens When an Army Takes Over a Territory?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">What Actually Happens When an Army Takes Over a Territory?</p>
+<p class="vid-cap"><strong>Explainer:</strong> What Actually Happens When an Army Takes Over a Territory?</p>
+</div>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> What Really Happens When an Army Takes Over a Country? (5:23)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="YyparJHKgc0" data-title="What Really Happens When an Army Takes Over a Country?" role="button" tabindex="0" aria-label="Load Explainer video: What Really Happens When an Army Takes Over a Country?" style="background-image:url(https://i.ytimg.com/vi/YyparJHKgc0/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/YyparJHKgc0/hqdefault.jpg" alt="What Really Happens When an Army Takes Over a Country?" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=YyparJHKgc0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> When Does a Blockade Legally Become an Occupation? (Explained Like I&#x27;m 5) (1:17)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="QpE-Ny-qPiE" data-title="When Does a Blockade Legally Become an Occupation? (Explained Like I&#x27;m 5)" role="button" tabindex="0" aria-label="Load Short video: When Does a Blockade Legally Become an Occupation? (Explained Like I&#x27;m 5)" style="background-image:url(https://i.ytimg.com/vi/QpE-Ny-qPiE/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/QpE-Ny-qPiE/hqdefault.jpg" alt="When Does a Blockade Legally Become an Occupation? (Explained Like I&#x27;m 5)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=QpE-Ny-qPiE" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
 </div>
 </section>
 
@@ -129,23 +150,16 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
 
 <p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=CPj1jfT1f9E&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
-<section class="card video-cluster" id="video-cluster">
-<h2>Companion Videos &amp; Cluster</h2>
-<p><strong>Companion ELI5 Story:</strong> <a href="https://eli5.sok.lv/really-happens-army-takes-over/">What Really Happens When an Army Takes Over a Country?</a></p>
-<details class="vid"><summary>Watch companion video: What Really Happens When an Army Takes Over a Country?</summary><div class="vid vid-full" style="margin-top:.75rem"><iframe src="https://www.youtube-nocookie.com/embed/YyparJHKgc0" title="What Really Happens When an Army Takes Over a Country?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></details>
-</section>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://be850.sok.lv/take/">Book850</a>:</strong> <a href="https://be850.sok.lv/take/">Ch 10: Take (take)</a> &mdash; <span class="rel-desc">Basic English word #10 &#x27;take&#x27;: Take. I take it. I take them. I take you? I take you! I take. It takes. They take. We take. The...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/then/">Book850</a>:</strong> <a href="https://be850.sok.lv/then/">Ch 81: Then (then)</a> &mdash; <span class="rel-desc">Basic English word #81 &#x27;then&#x27;: The then says: one go goes, and one go comes after it — the then is the say of the goes one after...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-03/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-03/">Words Traveling Between Towns</a> &mdash; <span class="rel-desc">Learn Latvian possession with &#x27;Man ir...&#x27;, modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -161,6 +175,7 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
   }
 })();
 </script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,71 +34,87 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Why Russia and the USSR Were NOT the Same Thing!", "description": "Calling Russia the USSR is calling one player the whole team. The roster, the scale and the 1991 handover — in numbers.", "image": "https://i.ytimg.com/vi/OsYSjci8zKw/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-09", "mainEntityOfPage": "https://eli5.sok.lv/russia-vs-ussr-not-same/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Why Russia and the USSR Were NOT the Same Thing!", "description": "Calling Russia the USSR is calling one player the whole team. The roster, the scale and the 1991 handover — in numbers.", "thumbnailUrl": ["https://i.ytimg.com/vi/OsYSjci8zKw/hqdefault.jpg"], "uploadDate": "2026-11-09T00:00:00+00:00", "duration": "PT9M45S", "contentUrl": "https://www.youtube.com/watch?v=OsYSjci8zKw", "embedUrl": "https://www.youtube-nocookie.com/embed/OsYSjci8zKw", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What was the difference between Russia and the USSR?", "acceptedAnswer": {"@type": "Answer", "text": "The USSR was a union of fifteen Soviet republics (1922-1991). Russia — the RSFSR — was one of them: the largest, the founder and the economic core. Two different legal and political things."}}, {"@type": "Question", "name": "How big was Soviet Russia inside the union?", "acceptedAnswer": {"@type": "Answer", "text": "Over 17 million square kilometers — larger than all the other republics combined — with more than 147 million people and about two thirds of the union's electricity generation."}}, {"@type": "Question", "name": "Why did Russia keep the Soviet Union's UN seat?", "acceptedAnswer": {"@type": "Answer", "text": "When the union dissolved in 1991, Russia as the continuing core state took over the USSR's seat on the UN Security Council and the treaty roles that came with it."}}, {"@type": "Question", "name": "When exactly was the USSR founded?", "acceptedAnswer": {"@type": "Answer", "text": "December 30, 1922 — the date the union treaty assembled the republics into one club, after Soviet Russia emerged from the 1917-1922 period."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/russia-vs-ussr-not-same/#article", "headline": "Why Russia and the USSR Were NOT the Same Thing!", "description": "Calling Russia the USSR is calling one player the whole team. The roster, the scale and the 1991 handover — in numbers.", "image": "https://i.ytimg.com/vi/OsYSjci8zKw/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-09", "mainEntityOfPage": "https://eli5.sok.lv/russia-vs-ussr-not-same/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/russia-vs-ussr-not-same/#video-OsYSjci8zKw"}, {"@id": "https://eli5.sok.lv/russia-vs-ussr-not-same/#video-aWxUmBEkihs"}, {"@id": "https://eli5.sok.lv/russia-vs-ussr-not-same/#video-CQgCnXCgTv0"}], "citation": "https://en.wikipedia.org/wiki/Russian_Soviet_Federative_Socialist_Republic"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russia-vs-ussr-not-same/#video-OsYSjci8zKw", "name": "Why Russia and the USSR Were NOT the Same Thing!", "description": "Calling Russia the USSR is calling one player the whole team. The roster, the scale and the 1991 handover — in numbers.", "thumbnailUrl": ["https://i.ytimg.com/vi/OsYSjci8zKw/hqdefault.jpg"], "uploadDate": "2026-11-08T11:24:39-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/OsYSjci8zKw", "contentUrl": "https://www.youtube.com/watch?v=OsYSjci8zKw", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT9M45S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russia-vs-ussr-not-same/#video-aWxUmBEkihs", "name": "Why Did Russia \"Disappear\" from Maps in 1985?", "description": "Open a 1985 map and the word Russia is missing. Case cracked by a Matryoshka: one giant core hid inside a 15-shell union.", "thumbnailUrl": ["https://i.ytimg.com/vi/aWxUmBEkihs/hqdefault.jpg"], "uploadDate": "2026-11-08T11:29:22-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/aWxUmBEkihs", "contentUrl": "https://www.youtube.com/watch?v=aWxUmBEkihs", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT4M54S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russia-vs-ussr-not-same/#video-CQgCnXCgTv0", "name": "Why Russia Was Secretly Built Like a Russian Doll!", "description": "Did you know that Russia and the Soviet Union were NOT the same thing? 🪆🧩 Most people use the two names like they mean the exact same country. But if you look closely at the peak of the USSR, the real map looked like a giant set of wooden Matryoshka nesting do", "thumbnailUrl": ["https://i.ytimg.com/vi/CQgCnXCgTv0/hqdefault.jpg"], "uploadDate": "2026-11-08T11:18:58-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/CQgCnXCgTv0", "contentUrl": "https://www.youtube.com/watch?v=CQgCnXCgTv0", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M29S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/russia-vs-ussr-not-same/#faq", "mainEntity": [{"@type": "Question", "name": "What was the difference between Russia and the USSR?", "acceptedAnswer": {"@type": "Answer", "text": "The USSR was a union of fifteen Soviet republics (1922-1991). Russia — the RSFSR — was one of them: the largest, the founder and the economic core. Two different legal and political things."}}, {"@type": "Question", "name": "How big was Soviet Russia inside the union?", "acceptedAnswer": {"@type": "Answer", "text": "Over 17 million square kilometers — larger than all the other republics combined — with more than 147 million people and about two thirds of the union's electricity generation."}}, {"@type": "Question", "name": "Why did Russia keep the Soviet Union's UN seat?", "acceptedAnswer": {"@type": "Answer", "text": "When the union dissolved in 1991, Russia as the continuing core state took over the USSR's seat on the UN Security Council and the treaty roles that came with it."}}, {"@type": "Question", "name": "When exactly was the USSR founded?", "acceptedAnswer": {"@type": "Answer", "text": "December 30, 1922 — the date the union treaty assembled the republics into one club, after Soviet Russia emerged from the 1917-1922 period."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Why Russia and the USSR Were NOT the Same Thing!</h1>
+<div class="tldr"><strong>TL;DR</strong>Calling Russia the USSR is calling one player the whole team. The roster, the scale and the 1991 handover — in numbers.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 9:44</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/OsYSjci8zKw" title="Why Russia and the USSR Were NOT the Same Thing!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Why Russia and the USSR Were NOT the Same Thing!</p>
+<p class="vid-cap"><strong>Explainer:</strong> Why Russia and the USSR Were NOT the Same Thing!</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> Why Did Russia &quot;Disappear&quot; from Maps in 1985? (4:54)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="aWxUmBEkihs" data-title="Why Did Russia &quot;Disappear&quot; from Maps in 1985?" role="button" tabindex="0" aria-label="Load Explainer video: Why Did Russia &quot;Disappear&quot; from Maps in 1985?" style="background-image:url(https://i.ytimg.com/vi/aWxUmBEkihs/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/aWxUmBEkihs/hqdefault.jpg" alt="Why Did Russia &quot;Disappear&quot; from Maps in 1985?" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=aWxUmBEkihs" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Why Russia Was Secretly Built Like a Russian Doll! (1:29)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="CQgCnXCgTv0" data-title="Why Russia Was Secretly Built Like a Russian Doll!" role="button" tabindex="0" aria-label="Load Short video: Why Russia Was Secretly Built Like a Russian Doll!" style="background-image:url(https://i.ytimg.com/vi/CQgCnXCgTv0/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/CQgCnXCgTv0/hqdefault.jpg" alt="Why Russia Was Secretly Built Like a Russian Doll!" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=CQgCnXCgTv0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
@@ -106,46 +122,49 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
 <p>Start with the roster. The club — the USSR — was founded on December 30, 1922, and it existed from 1922 to 1991 as a union of fifteen member republics. It did not appear overnight: Soviet Russia was born out of the turmoil of 1917-1922, and the union was then assembled around it as a group project of republics joined under one flag.</p>
 <p>Now meet the giant inner doll of that team: the RSFSR, Soviet Russia itself. It was the founder of the club, its loudest voice and its undisputed powerhouse. The numbers are hard to picture. Russia covered over 17 million square kilometers — dwarfing every other member combined — and was home to more than 147 million people.</p>
 <p>And the birth story matters too. Soviet Russia emerged first, in the fire of 1917-1922, when the Bolsheviks under Lenin rebuilt a shattered state — introducing free healthcare, mocking the old order and naming their country with a mouthful of initials. Only after the core existed did the club form around it: one by one, the republics signed the union treaty on December 30, 1922, creating a state that was, from its first day, both one country and a group of countries.</p>
-<p>The powerhouse also paid the bills. Russia bankrolled the union, generated about two thirds of its electricity, and sat on the resources — oil, land, industry — that kept the whole 15-member project running. When you hear that the Soviet Union was a superpower, remember that most of that superpower's weight was carried on one player's back.</p>
-<p>The roster also explains the politics. Fifteen members meant fifteen votes around the union's table, but one member wrote the agenda. The RSFSR's party, its ministries and its media effectively set the course for everyone else — a club where the strongest player also kept the rulebook. That asymmetry explains most of what later looked mysterious about the union: its decisions radiated from Moscow not because the rules said so, but because the biggest doll simply held the pen.</p>
-<p>In 1991 the club stopped working. Russia cancelled its membership first — and that legal step mattered more than any speech. The biggest member walked out of the union, took the nuclear keys, kept the Soviet Union's seat on the UN Security Council, and stepped onto the world stage as the modern Russian Federation.</p>
+<p>The powerhouse also paid the bills. Russia bankrolled the union, generated about two thirds of its electricity, and sat on the resources — oil, land, industry — that kept the whole 15-member project running. When you hear that the Soviet Union was a superpower, remember that most of that superpower&#x27;s weight was carried on one player&#x27;s back.</p>
+<p>The roster also explains the politics. Fifteen members meant fifteen votes around the union&#x27;s table, but one member wrote the agenda. The RSFSR&#x27;s party, its ministries and its media effectively set the course for everyone else — a club where the strongest player also kept the rulebook. That asymmetry explains most of what later looked mysterious about the union: its decisions radiated from Moscow not because the rules said so, but because the biggest doll simply held the pen.</p>
+<p>In 1991 the club stopped working. Russia cancelled its membership first — and that legal step mattered more than any speech. The biggest member walked out of the union, took the nuclear keys, kept the Soviet Union&#x27;s seat on the UN Security Council, and stepped onto the world stage as the modern Russian Federation.</p>
 <p>That is why the two names are not interchangeable. Say USSR and you mean the whole fifteen-member team with its borders, its republics and its shared flag. Say Russia and you mean the founder and heavy lifter that outlived the club — and getting this right is the difference between reading 20th-century history and misreading it.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>The USSR was a 15-member club founded on December 30, 1922; Russia was its founder and powerhouse — one player, never the whole team.</li>
 <li>Soviet Russia covered over 17 million square kilometers, held 147 million people, bankrolled the union and generated about two thirds of its electricity.</li>
 <li>In 1991 Russia left the club, took the nuclear keys and the UN Security Council seat, and became the Russian Federation.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What was the difference between Russia and the USSR?</h3>
 <p>The USSR was a union of fifteen Soviet republics (1922-1991). Russia — the RSFSR — was one of them: the largest, the founder and the economic core. Two different legal and political things.</p>
 <h3>How big was Soviet Russia inside the union?</h3>
-<p>Over 17 million square kilometers — larger than all the other republics combined — with more than 147 million people and about two thirds of the union's electricity generation.</p>
-<h3>Why did Russia keep the Soviet Union's UN seat?</h3>
-<p>When the union dissolved in 1991, Russia as the continuing core state took over the USSR's seat on the UN Security Council and the treaty roles that came with it.</p>
+<p>Over 17 million square kilometers — larger than all the other republics combined — with more than 147 million people and about two thirds of the union&#x27;s electricity generation.</p>
+<h3>Why did Russia keep the Soviet Union&#x27;s UN seat?</h3>
+<p>When the union dissolved in 1991, Russia as the continuing core state took over the USSR&#x27;s seat on the UN Security Council and the treaty roles that came with it.</p>
 <h3>When exactly was the USSR founded?</h3>
 <p>December 30, 1922 — the date the union treaty assembled the republics into one club, after Soviet Russia emerged from the 1917-1922 period.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Russian_Soviet_Federative_Socialist_Republic" rel="noopener noreferrer">Russian Soviet Federative Socialist Republic — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=OsYSjci8zKw" rel="noopener noreferrer">https://www.youtube.com/watch?v=OsYSjci8zKw</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-29/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-29/">Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”</a> &mdash; <span class="rel-desc">The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-29/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-29/">Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”</a> &mdash; <span class="rel-desc">The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on...</span></li><li><strong><a href="https://be850.sok.lv/ever/">Book850</a>:</strong> <a href="https://be850.sok.lv/ever/">Ch 73: Ever (ever)</a> &mdash; <span class="rel-desc">Basic English word #73 &#x27;ever&#x27;: The ever says: all the goes of it come under one say. The who came with the say and gave the ones...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -161,7 +180,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

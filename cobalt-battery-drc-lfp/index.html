@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,114 +34,126 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Goblin Ore That Runs Your Phone", "description": "Cobalt, the goblin ore that runs your phone: from bewitched Renaissance rock to battery chemistry — and the LFP exit.", "image": "https://i.ytimg.com/vi/x0dkG7RzmH4/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-04-11", "mainEntityOfPage": "https://eli5.sok.lv/cobalt-battery-drc-lfp/", "about": {"@type": "Thing", "name": "tech"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Goblin Ore That Runs Your Phone", "description": "Cobalt, the goblin ore that runs your phone: from bewitched Renaissance rock to battery chemistry — and the LFP exit.", "thumbnailUrl": ["https://i.ytimg.com/vi/x0dkG7RzmH4/hqdefault.jpg"], "uploadDate": "2026-04-11T00:00:00+00:00", "duration": "PT5M52S", "contentUrl": "https://www.youtube.com/watch?v=x0dkG7RzmH4", "embedUrl": "https://www.youtube-nocookie.com/embed/x0dkG7RzmH4", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is cobalt called a goblin metal?", "acceptedAnswer": {"@type": "Answer", "text": "Sixteenth-century German miners kept finding ore that looked like silver but did not behave like it, so they blamed mischievous underground spirits called kobolds. The name stuck to the metal and survives in the word cobalt itself."}}, {"@type": "Question", "name": "What does cobalt actually do in a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Inside the battery the video casts it as a personal trainer: cobalt keeps the cell from getting too hot and helps it last longer, and the video credits it with 60% of the market. Sony's 1991 use of cobalt chemistry kicked off the portable tech revolution."}}, {"@type": "Question", "name": "Why is cobalt mining an ethical problem?", "acceptedAnswer": {"@type": "Answer", "text": "About 75% of the world's cobalt comes from a single country, the Democratic Republic of the Congo, and much of it is mined in dangerous tunnels with child labor involved. That human cost is the main driver behind cobalt-free batteries like LFP."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/cobalt-battery-drc-lfp/#article", "headline": "The Goblin Ore That Runs Your Phone", "description": "Cobalt, the goblin ore that runs your phone: from bewitched Renaissance rock to battery chemistry — and the LFP exit.", "image": "https://i.ytimg.com/vi/x0dkG7RzmH4/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-04-11", "mainEntityOfPage": "https://eli5.sok.lv/cobalt-battery-drc-lfp/", "about": {"@type": "Thing", "name": "tech"}, "video": [{"@id": "https://eli5.sok.lv/cobalt-battery-drc-lfp/#video-x0dkG7RzmH4"}, {"@id": "https://eli5.sok.lv/cobalt-battery-drc-lfp/#video-Ca1e92MOuwA"}], "citation": "https://en.wikipedia.org/wiki/Cobalt"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/cobalt-battery-drc-lfp/#video-x0dkG7RzmH4", "name": "The Goblin Ore That Runs Your Phone", "description": "Cobalt, the goblin ore that runs your phone: from bewitched Renaissance rock to battery chemistry — and the LFP exit.", "thumbnailUrl": ["https://i.ytimg.com/vi/x0dkG7RzmH4/hqdefault.jpg"], "uploadDate": "2026-04-11T00:00:00+00:00", "embedUrl": "https://www.youtube-nocookie.com/embed/x0dkG7RzmH4", "contentUrl": "https://www.youtube.com/watch?v=x0dkG7RzmH4", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT5M52S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/cobalt-battery-drc-lfp/#video-Ca1e92MOuwA", "name": "The Goblin Ore Inside Your Smartphone Battery (Cobalt Origin)", "description": "Cobalt, the metal in your phone battery, is named after a mountain goblin that Renaissance miners blamed for poison.", "thumbnailUrl": ["https://i.ytimg.com/vi/Ca1e92MOuwA/hqdefault.jpg"], "uploadDate": "2026-08-22T10:35:09-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/Ca1e92MOuwA", "contentUrl": "https://www.youtube.com/watch?v=Ca1e92MOuwA", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M12S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/cobalt-battery-drc-lfp/#faq", "mainEntity": [{"@type": "Question", "name": "Why is cobalt called a goblin metal?", "acceptedAnswer": {"@type": "Answer", "text": "Sixteenth-century German miners kept finding ore that looked like silver but did not behave like it, so they blamed mischievous underground spirits called kobolds. The name stuck to the metal and survives in the word cobalt itself."}}, {"@type": "Question", "name": "What does cobalt actually do in a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Inside the battery the video casts it as a personal trainer: cobalt keeps the cell from getting too hot and helps it last longer, and the video credits it with 60% of the market. Sony's 1991 use of cobalt chemistry kicked off the portable tech revolution."}}, {"@type": "Question", "name": "Why is cobalt mining an ethical problem?", "acceptedAnswer": {"@type": "Answer", "text": "About 75% of the world's cobalt comes from a single country, the Democratic Republic of the Congo, and much of it is mined in dangerous tunnels with child labor involved. That human cost is the main driver behind cobalt-free batteries like LFP."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-tech">Tech</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-tech">Tech</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Tech</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Goblin Ore That Runs Your Phone</h1>
+<div class="tldr"><strong>TL;DR</strong>Cobalt, the goblin ore that runs your phone: from bewitched Renaissance rock to battery chemistry — and the LFP exit.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 5:52</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/x0dkG7RzmH4" title="The Goblin Ore That Runs Your Phone" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Goblin Ore That Runs Your Phone</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Goblin Ore That Runs Your Phone</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The Goblin Ore Inside Your Smartphone Battery (Cobalt Origin) (1:11)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="Ca1e92MOuwA" data-title="The Goblin Ore Inside Your Smartphone Battery (Cobalt Origin)" role="button" tabindex="0" aria-label="Load Short video: The Goblin Ore Inside Your Smartphone Battery (Cobalt Origin)" style="background-image:url(https://i.ytimg.com/vi/Ca1e92MOuwA/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/Ca1e92MOuwA/hqdefault.jpg" alt="The Goblin Ore Inside Your Smartphone Battery (Cobalt Origin)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=Ca1e92MOuwA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
 <p>Five centuries ago, German miners digging in the ore mountains kept pulling out rock that looked like silver but refused to behave like it. They decided the ore was bewitched and blamed mischievous underground spirits, the kobolds -- and the metal took its name from the goblins ever after. That cursed rock now sits in almost every pocket on the planet. Your phone is powered by goblin ore, and the story of how it got there runs from ancient paint shops to a Congolese mine shaft.</p>
-<p>Cobalt's career started long before the curse. Ancient jewelers ground it into a brilliant blue paint that outlasted almost everything around it -- the silvery-blue color that still carries the metal's name. The modern chapter opened in 1991, when Sony used this "goblin ore" to launch the portable tech revolution: a battery chemistry that finally let electronics leave the desk. The phone in your hand is a direct descendant of that moment.</p>
+<p>Cobalt&#x27;s career started long before the curse. Ancient jewelers ground it into a brilliant blue paint that outlasted almost everything around it -- the silvery-blue color that still carries the metal&#x27;s name. The modern chapter opened in 1991, when Sony used this &quot;goblin ore&quot; to launch the portable tech revolution: a battery chemistry that finally let electronics leave the desk. The phone in your hand is a direct descendant of that moment.</p>
 <p>Inside the battery, the video gives cobalt a job title: personal trainer. It keeps your gadgets from getting too hot and helps the battery last longer -- discipline the cell needs to survive daily charging. The video credits the metal with 60% of the market, which is why every gadget maker on Earth cares deeply where their cobalt comes from. The trainer keeps the whole portable world cool, literally.</p>
-<p>Then the story turns. One single country -- the Democratic Republic of the Congo -- holds almost all of the planet's cobalt: the video calls it the 75% rule. And the supply chain behind that number has a heartbreaking human cost. The metal is pulled from dangerous tunnels, and the mining involves child labor -- real children doing real harm to their bodies so that pockets elsewhere can stay charged. The goblin curse, it turns out, never left the ore; it just changed victims.</p>
+<p>Then the story turns. One single country -- the Democratic Republic of the Congo -- holds almost all of the planet&#x27;s cobalt: the video calls it the 75% rule. And the supply chain behind that number has a heartbreaking human cost. The metal is pulled from dangerous tunnels, and the mining involves child labor -- real children doing real harm to their bodies so that pockets elsewhere can stay charged. The goblin curse, it turns out, never left the ore; it just changed victims.</p>
 <p>Which is why the future is a race to fire the goblin entirely. Engineers are chasing batteries built without cobalt, and the front-runner already has a name: the LFP battery -- safer, cheaper, and, as the video puts it, goblin-free. The metal that began as an excuse for mischievous spirits, painted the ancient world blue, trained the modern battery, and exposed an ethical wound may end its career the way it began: by refusing to behave like anyone expected.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>Cobalt is named after kobolds -- 16th-century German miners blamed goblin spirits for the bewitched ore -- but its career spans ancient blue jewelry paint to Sony's 1991 battery that started the portable tech revolution.</li>
-<li>The video calls cobalt the battery's personal trainer: it keeps gadgets from overheating and makes batteries last longer, and it is credited with 60% of the market.</li>
-<li>One country, the DRC, holds about 75% of the world's cobalt, mined at a human cost of dangerous tunnels and child labor -- fueling the race to build goblin-free LFP batteries.</li>
+<li>Cobalt is named after kobolds -- 16th-century German miners blamed goblin spirits for the bewitched ore -- but its career spans ancient blue jewelry paint to Sony&#x27;s 1991 battery that started the portable tech revolution.</li>
+<li>The video calls cobalt the battery&#x27;s personal trainer: it keeps gadgets from overheating and makes batteries last longer, and it is credited with 60% of the market.</li>
+<li>One country, the DRC, holds about 75% of the world&#x27;s cobalt, mined at a human cost of dangerous tunnels and child labor -- fueling the race to build goblin-free LFP batteries.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>Why is cobalt called a goblin metal?</h3>
 <p>Sixteenth-century German miners kept finding ore that looked like silver but did not behave like it, so they blamed mischievous underground spirits called kobolds. The name stuck to the metal and survives in the word cobalt itself.</p>
 <h3>What does cobalt actually do in a phone?</h3>
-<p>Inside the battery the video casts it as a personal trainer: cobalt keeps the cell from getting too hot and helps it last longer, and the video credits it with 60% of the market. Sony's 1991 use of cobalt chemistry kicked off the portable tech revolution.</p>
+<p>Inside the battery the video casts it as a personal trainer: cobalt keeps the cell from getting too hot and helps it last longer, and the video credits it with 60% of the market. Sony&#x27;s 1991 use of cobalt chemistry kicked off the portable tech revolution.</p>
 <h3>Why is cobalt mining an ethical problem?</h3>
-<p>About 75% of the world's cobalt comes from a single country, the Democratic Republic of the Congo, and much of it is mined in dangerous tunnels with child labor involved. That human cost is the main driver behind cobalt-free batteries like LFP.</p>
+<p>About 75% of the world&#x27;s cobalt comes from a single country, the Democratic Republic of the Congo, and much of it is mined in dangerous tunnels with child labor involved. That human cost is the main driver behind cobalt-free batteries like LFP.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Cobalt" rel="noopener noreferrer">Cobalt — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=x0dkG7RzmH4" rel="noopener noreferrer">https://www.youtube.com/watch?v=x0dkG7RzmH4</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=x0dkG7RzmH4&amp;list=PLOH8_UQYhZbW1_gJlmsmSrz53Y260ximc" rel="noopener noreferrer">Minerals</a> &middot; <a href="https://www.youtube.com/playlist?list=PLOH8_UQYhZbW1_gJlmsmSrz53Y260ximc" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-01/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-01/">First Step by the Daugava</a> &mdash; <span class="rel-desc">Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -157,7 +169,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,116 +34,119 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Real Reason Ethereum Smart Contracts CANNOT Be Scammed!", "description": "You find a crowdfunding project online and want to back it. But the campaign is run by a stranger", "image": "https://i.ytimg.com/vi/9qj2xkGr_Vc/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-08-18", "mainEntityOfPage": "https://eli5.sok.lv/ethereum-smart-contract-escrow-vault/", "about": {"@type": "Thing", "name": "tech"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Real Reason Ethereum Smart Contracts CANNOT Be Scammed!", "description": "You find a crowdfunding project online and want to back it. But the campaign is run by a stranger", "thumbnailUrl": ["https://i.ytimg.com/vi/9qj2xkGr_Vc/hqdefault.jpg"], "uploadDate": "2026-08-18T00:00:00+00:00", "duration": "PT1M2S", "contentUrl": "https://www.youtube.com/watch?v=9qj2xkGr_Vc", "embedUrl": "https://www.youtube-nocookie.com/embed/9qj2xkGr_Vc", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an Ethereum smart contract?", "acceptedAnswer": {"@type": "Answer", "text": "A small program stored on the blockchain that holds funds and executes agreed rules by itself. In crowdfunding, it acts as a neutral vault: it collects backers' money, releases it to the creator when the goal is met, or issues refunds to everyone if the deadline passes short."}}, {"@type": "Question", "name": "Why is sending money directly to a stranger risky?", "acceptedAnswer": {"@type": "Answer", "text": "Because a direct transfer gives the stranger full discretion — they can keep your money and deliver nothing. There is no built-in guarantee, which is why people historically paid middlemen (escrow agents, platforms) to hold funds until both sides keep their promises."}}, {"@type": "Question", "name": "How does a smart contract prevent the creator from scamming backers?", "acceptedAnswer": {"@type": "Answer", "text": "The contract is immutable: after deployment, its author cannot rewrite the rules or spend the vault's funds off-rules. The money is only released by the code — payout on a reached goal, refund on a missed deadline — so the scammer's main tool, discretion over the money, simply does not exist."}}, {"@type": "Question", "name": "What happens if the crowdfunding goal is not reached?", "acceptedAnswer": {"@type": "Answer", "text": "The contract knows the deadline and the goal. When the deadline passes without reaching it, the same program mechanically issues refunds to every backer — automatically, with no support requests, because the refund is part of the code's own logic."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/ethereum-smart-contract-escrow-vault/#article", "headline": "The Real Reason Ethereum Smart Contracts CANNOT Be Scammed!", "description": "You find a crowdfunding project online and want to back it. But the campaign is run by a stranger", "image": "https://i.ytimg.com/vi/9qj2xkGr_Vc/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-08-18", "mainEntityOfPage": "https://eli5.sok.lv/ethereum-smart-contract-escrow-vault/", "about": {"@type": "Thing", "name": "tech"}, "video": [{"@id": "https://eli5.sok.lv/ethereum-smart-contract-escrow-vault/#video-9qj2xkGr_Vc"}], "citation": "https://en.wikipedia.org/wiki/Ethereum"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/ethereum-smart-contract-escrow-vault/#video-9qj2xkGr_Vc", "name": "The Real Reason Ethereum Smart Contracts CANNOT Be Scammed!", "description": "You find a crowdfunding project online and want to back it. But the campaign is run by a stranger", "thumbnailUrl": ["https://i.ytimg.com/vi/9qj2xkGr_Vc/hqdefault.jpg"], "uploadDate": "2026-08-18T01:14:40-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/9qj2xkGr_Vc", "contentUrl": "https://www.youtube.com/watch?v=9qj2xkGr_Vc", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M2S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/ethereum-smart-contract-escrow-vault/#faq", "mainEntity": [{"@type": "Question", "name": "What is an Ethereum smart contract?", "acceptedAnswer": {"@type": "Answer", "text": "A small program stored on the blockchain that holds funds and executes agreed rules by itself. In crowdfunding, it acts as a neutral vault: it collects backers' money, releases it to the creator when the goal is met, or issues refunds to everyone if the deadline passes short."}}, {"@type": "Question", "name": "Why is sending money directly to a stranger risky?", "acceptedAnswer": {"@type": "Answer", "text": "Because a direct transfer gives the stranger full discretion — they can keep your money and deliver nothing. There is no built-in guarantee, which is why people historically paid middlemen (escrow agents, platforms) to hold funds until both sides keep their promises."}}, {"@type": "Question", "name": "How does a smart contract prevent the creator from scamming backers?", "acceptedAnswer": {"@type": "Answer", "text": "The contract is immutable: after deployment, its author cannot rewrite the rules or spend the vault's funds off-rules. The money is only released by the code — payout on a reached goal, refund on a missed deadline — so the scammer's main tool, discretion over the money, simply does not exist."}}, {"@type": "Question", "name": "What happens if the crowdfunding goal is not reached?", "acceptedAnswer": {"@type": "Answer", "text": "The contract knows the deadline and the goal. When the deadline passes without reaching it, the same program mechanically issues refunds to every backer — automatically, with no support requests, because the refund is part of the code's own logic."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-tech">Tech</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-tech">Tech</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Tech</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Real Reason Ethereum Smart Contracts CANNOT Be Scammed!</h1>
+<div class="tldr"><strong>TL;DR</strong>You find a crowdfunding project online and want to back it. But the campaign is run by a stranger</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
-<div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Short &middot; 1:01</span></h2>
+<div class="vid vid-short">
 <iframe src="https://www.youtube-nocookie.com/embed/9qj2xkGr_Vc" title="The Real Reason Ethereum Smart Contracts CANNOT Be Scammed!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Real Reason Ethereum Smart Contracts CANNOT Be Scammed!</p>
+<p class="vid-cap"><strong>Short:</strong> The Real Reason Ethereum Smart Contracts CANNOT Be Scammed!</p>
 </div>
-
 </section>
 
 <article class="card story">
-<p>You find a crowdfunding project online and want to back it. But the campaign is run by a stranger, and your money would go straight to their personal account. Will they build the thing — or vanish with the cash? You have no way to know. For centuries, humanity's answer to this problem was a middleman: an escrow agent, a notary, a platform that holds the money and releases it only when both sides keep their promises. Every one of those answers costs fees, waits for office hours, and — the uncomfortable part — trusts a human who can make mistakes or cheat.</p>
-<p>Ethereum's smart contract is a different kind of answer: a small program living on the blockchain that plays the role of the middleman, but is made of code instead of a person. In the crowdfunding example, backers send their money not to the creator's account but to this program — an independent digital account that acts as a neutral vault. The code is immutable: once deployed, nobody, not even its author, can quietly rewrite the rules or dip a hand into the vault. The funds sit there under rules everyone can read in advance.</p>
-<p>From that point, the contract executes itself, exactly as written, 100% automatically. If the campaign reaches its goal, the vault opens and releases the money to the creator — no waiting for a manager's approval, no "we'll process your payout on Monday". If the deadline passes and the goal fell short, the same code mechanically issues refunds to every backer. Not as a favor, not after a support ticket — the refund is built into the very logic of the program, the way gravity is built into a dropped stone.</p>
-<p>This is why the scam scenario breaks down. A scammer needs discretion: the power to change their mind, move the funds, or simply ignore you. The smart contract holds no discretion at all. The creator cannot spend backers' money on something else mid-campaign, and the backers cannot claw their money out just because they got bored — the vault follows the published rules and nothing else. The trust that used to be placed in a person's honesty is replaced by trust in arithmetic: the same input always produces the same payout.</p>
-<p>The deep idea is bigger than crowdfunding. Smart contracts show that a promise can be enforced without anyone promising: the guarantee lives in the code, not in someone's word. Middlemen do not disappear because they became unnecessary in spirit — they disappear because a neutral vault that pays out on a goal and refunds on a deadline does their job cheaper, faster, and without ever asking for your trust.</p>
+<p>You find a crowdfunding project online and want to back it. But the campaign is run by a stranger, and your money would go straight to their personal account. Will they build the thing — or vanish with the cash? You have no way to know. For centuries, humanity&#x27;s answer to this problem was a middleman: an escrow agent, a notary, a platform that holds the money and releases it only when both sides keep their promises. Every one of those answers costs fees, waits for office hours, and — the uncomfortable part — trusts a human who can make mistakes or cheat.</p>
+<p>Ethereum&#x27;s smart contract is a different kind of answer: a small program living on the blockchain that plays the role of the middleman, but is made of code instead of a person. In the crowdfunding example, backers send their money not to the creator&#x27;s account but to this program — an independent digital account that acts as a neutral vault. The code is immutable: once deployed, nobody, not even its author, can quietly rewrite the rules or dip a hand into the vault. The funds sit there under rules everyone can read in advance.</p>
+<p>From that point, the contract executes itself, exactly as written, 100% automatically. If the campaign reaches its goal, the vault opens and releases the money to the creator — no waiting for a manager&#x27;s approval, no &quot;we&#x27;ll process your payout on Monday&quot;. If the deadline passes and the goal fell short, the same code mechanically issues refunds to every backer. Not as a favor, not after a support ticket — the refund is built into the very logic of the program, the way gravity is built into a dropped stone.</p>
+<p>This is why the scam scenario breaks down. A scammer needs discretion: the power to change their mind, move the funds, or simply ignore you. The smart contract holds no discretion at all. The creator cannot spend backers&#x27; money on something else mid-campaign, and the backers cannot claw their money out just because they got bored — the vault follows the published rules and nothing else. The trust that used to be placed in a person&#x27;s honesty is replaced by trust in arithmetic: the same input always produces the same payout.</p>
+<p>The deep idea is bigger than crowdfunding. Smart contracts show that a promise can be enforced without anyone promising: the guarantee lives in the code, not in someone&#x27;s word. Middlemen do not disappear because they became unnecessary in spirit — they disappear because a neutral vault that pays out on a goal and refunds on a deadline does their job cheaper, faster, and without ever asking for your trust.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>A smart contract replaces the human middleman: instead of sending money to a stranger, backers send it to an independent program that acts as a neutral vault on the blockchain.</li>
 <li>The vault executes its published rules with no discretion: goal reached — the funds release to the creator automatically; deadline passed short — every backer gets a mechanical refund.</li>
-<li>Because the code is immutable and fully automated, neither side can cheat: the creator cannot touch the funds off-rules, and trust in a person's honesty is replaced by trust in arithmetic.</li>
+<li>Because the code is immutable and fully automated, neither side can cheat: the creator cannot touch the funds off-rules, and trust in a person&#x27;s honesty is replaced by trust in arithmetic.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What is an Ethereum smart contract?</h3>
-<p>A small program stored on the blockchain that holds funds and executes agreed rules by itself. In crowdfunding, it acts as a neutral vault: it collects backers' money, releases it to the creator when the goal is met, or issues refunds to everyone if the deadline passes short.</p>
+<p>A small program stored on the blockchain that holds funds and executes agreed rules by itself. In crowdfunding, it acts as a neutral vault: it collects backers&#x27; money, releases it to the creator when the goal is met, or issues refunds to everyone if the deadline passes short.</p>
 <h3>Why is sending money directly to a stranger risky?</h3>
 <p>Because a direct transfer gives the stranger full discretion — they can keep your money and deliver nothing. There is no built-in guarantee, which is why people historically paid middlemen (escrow agents, platforms) to hold funds until both sides keep their promises.</p>
 <h3>How does a smart contract prevent the creator from scamming backers?</h3>
-<p>The contract is immutable: after deployment, its author cannot rewrite the rules or spend the vault's funds off-rules. The money is only released by the code — payout on a reached goal, refund on a missed deadline — so the scammer's main tool, discretion over the money, simply does not exist.</p>
+<p>The contract is immutable: after deployment, its author cannot rewrite the rules or spend the vault&#x27;s funds off-rules. The money is only released by the code — payout on a reached goal, refund on a missed deadline — so the scammer&#x27;s main tool, discretion over the money, simply does not exist.</p>
 <h3>What happens if the crowdfunding goal is not reached?</h3>
-<p>The contract knows the deadline and the goal. When the deadline passes without reaching it, the same program mechanically issues refunds to every backer — automatically, with no support requests, because the refund is part of the code's own logic.</p>
+<p>The contract knows the deadline and the goal. When the deadline passes without reaching it, the same program mechanically issues refunds to every backer — automatically, with no support requests, because the refund is part of the code&#x27;s own logic.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Ethereum" rel="noopener noreferrer">Ethereum — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=9qj2xkGr_Vc" rel="noopener noreferrer">https://www.youtube.com/watch?v=9qj2xkGr_Vc</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=9qj2xkGr_Vc&amp;list=PLOH8_UQYhZbU-bQHVjknoKSseTvUehyVU" rel="noopener noreferrer">Crypto</a> &middot; <a href="https://www.youtube.com/playlist?list=PLOH8_UQYhZbU-bQHVjknoKSseTvUehyVU" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://be850.sok.lv/who/">Book850</a>:</strong> <a href="https://be850.sok.lv/who/">Ch 60: Who (who)</a> &mdash; <span class="rel-desc">Basic English word #60 &#x27;who&#x27;: Every say has a who. i say the say of me — the who of it is me: the say goes with the one that...</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-12-02/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-02/">Chapter 8 · The Guardrail Held</a> &mdash; <span class="rel-desc">Paper Sky chapter 8, refreshed at 08:05 UTC: real snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT with no...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://papersky.sok.lv/journal/2026-12-02/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-02/">Chapter 8 · The Guardrail Held</a> &mdash; <span class="rel-desc">Paper Sky chapter 8, refreshed at 08:05 UTC: real snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT with no...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -159,7 +162,6 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

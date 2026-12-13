@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,115 +34,118 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Royal Treaty Hidden in the Ten Commandments", "description": "The Ten Commandments open like an ancient royal treaty: not ten virtues, but a contract between a monarch and a people.", "image": "https://i.ytimg.com/vi/THPmU4QFQlQ/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-18", "mainEntityOfPage": "https://eli5.sok.lv/commandments-royal-treaty/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Royal Treaty Hidden in the Ten Commandments", "description": "The Ten Commandments open like an ancient royal treaty: not ten virtues, but a contract between a monarch and a people.", "thumbnailUrl": ["https://i.ytimg.com/vi/THPmU4QFQlQ/hqdefault.jpg"], "uploadDate": "2026-09-18T00:00:00+00:00", "duration": "PT1M10S", "contentUrl": "https://www.youtube.com/watch?v=THPmU4QFQlQ", "embedUrl": "https://www.youtube-nocookie.com/embed/THPmU4QFQlQ", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the royal treaty pattern?", "acceptedAnswer": {"@type": "Answer", "text": "The structure ancient kings used for legal covenants: the king's name and title first, then a historical prologue listing what the king did for the vassal, then the demand for exclusive loyalty -- the shape the commandments' opening mirrors."}}, {"@type": "Question", "name": "How is the rescue from Egypt part of a legal document?", "acceptedAnswer": {"@type": "Answer", "text": "It functions as the treaty's historical prologue: the king's benefit to the vassal that justifies the loyalty clauses that follow -- obligations are framed as the answer to an already-given rescue."}}, {"@type": "Question", "name": "Why does the covenant frame matter for the rules themselves?", "acceptedAnswer": {"@type": "Answer", "text": "Because a treaty creates binding obligations rather than advice: loyalty is owed to the rescuing king, violation counts as breach, and the relationship can be formally broken and renewed -- which is exactly how the tradition treats the tablets."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/commandments-royal-treaty/#article", "headline": "The Royal Treaty Hidden in the Ten Commandments", "description": "The Ten Commandments open like an ancient royal treaty: not ten virtues, but a contract between a monarch and a people.", "image": "https://i.ytimg.com/vi/THPmU4QFQlQ/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-18", "mainEntityOfPage": "https://eli5.sok.lv/commandments-royal-treaty/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/commandments-royal-treaty/#video-THPmU4QFQlQ"}], "citation": "https://en.wikipedia.org/wiki/I_am_the_Lord_thy_God"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/commandments-royal-treaty/#video-THPmU4QFQlQ", "name": "The Royal Treaty Hidden in the Ten Commandments", "description": "The Ten Commandments open like an ancient royal treaty: not ten virtues, but a contract between a monarch and a people.", "thumbnailUrl": ["https://i.ytimg.com/vi/THPmU4QFQlQ/hqdefault.jpg"], "uploadDate": "2026-09-18T06:50:07-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/THPmU4QFQlQ", "contentUrl": "https://www.youtube.com/watch?v=THPmU4QFQlQ", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M10S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/commandments-royal-treaty/#faq", "mainEntity": [{"@type": "Question", "name": "What is the royal treaty pattern?", "acceptedAnswer": {"@type": "Answer", "text": "The structure ancient kings used for legal covenants: the king's name and title first, then a historical prologue listing what the king did for the vassal, then the demand for exclusive loyalty -- the shape the commandments' opening mirrors."}}, {"@type": "Question", "name": "How is the rescue from Egypt part of a legal document?", "acceptedAnswer": {"@type": "Answer", "text": "It functions as the treaty's historical prologue: the king's benefit to the vassal that justifies the loyalty clauses that follow -- obligations are framed as the answer to an already-given rescue."}}, {"@type": "Question", "name": "Why does the covenant frame matter for the rules themselves?", "acceptedAnswer": {"@type": "Answer", "text": "Because a treaty creates binding obligations rather than advice: loyalty is owed to the rescuing king, violation counts as breach, and the relationship can be formally broken and renewed -- which is exactly how the tradition treats the tablets."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Royal Treaty Hidden in the Ten Commandments</h1>
+<div class="tldr"><strong>TL;DR</strong>The Ten Commandments open like an ancient royal treaty: not ten virtues, but a contract between a monarch and a people.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
-<div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Short &middot; 1:09</span></h2>
+<div class="vid vid-short">
 <iframe src="https://www.youtube-nocookie.com/embed/THPmU4QFQlQ" title="The Royal Treaty Hidden in the Ten Commandments" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Royal Treaty Hidden in the Ten Commandments</p>
+<p class="vid-cap"><strong>Short:</strong> The Royal Treaty Hidden in the Ten Commandments</p>
 </div>
-
 </section>
 
 <article class="card story">
 <p>Read the Ten Commandments as a rulebook and you get ten moral laws. Read them the way the video asks you to, and something stranger appears: the opening lines follow the exact pattern ancient kings used to write legal treaties. Not a list of virtues -- a contract, signed by a monarch and delivered to a people.</p>
-<p>The pattern has steps, and the first one is identification. Ancient treaty documents opened with the king's name and title, the "who is speaking" that makes everything after it binding. The commandments open the same way: "I am the Lord thy God" -- a royal title plate before any rule appears. No king, no treaty; the sentence exists to establish whose seal is on the document.</p>
-<p>Step two is the historical prologue, and it is the treaty's argument for why anyone should sign. Kings would recount what they had done for the vassal -- the rescue, the protection, the generosity that created a debt of loyalty. Here the prologue is the rescue from Egypt: the liberation story functions as the "here is what I have already done for you" clause. The rules that follow are not arbitrary demands from a stranger; they are the terms offered by the king who claims credit for the rescue.</p>
-<p>Step three converts the debt into law: the loyalty demand. Treaties required the vassal to keep no other allegiance -- one lord, exclusively. "Thou shalt have no other gods before me" is that exclusivity clause almost word for word, the first and foundational stipulation before any behavior rules appear.</p>
-<p>What the covenant logic buys is the true power of the frame. Because the commandments are shaped like a treaty, the relationship they describe is legal rather than sentimental: obligations in exchange for rescue, enforced loyalty in exchange for protection. That is why the document can be broken ("broken tablets") and renewed -- treaties are renegotiated, and the same logic of violation and renewal carries through the tradition. A moral list merely advises; a treaty binds.</p>
-<p>So the opening lines -- from the king's royal title to the rescue from Egypt -- are not decoration before the rules. They are the legal foundation: identification, prologue, loyalty clause. The ten rules stand on a treaty skeleton, and the video's point is that you cannot understand what the commandments are doing until you see which document type they are written on.</p>
+<p>The pattern has steps, and the first one is identification. Ancient treaty documents opened with the king&#x27;s name and title, the &quot;who is speaking&quot; that makes everything after it binding. The commandments open the same way: &quot;I am the Lord thy God&quot; -- a royal title plate before any rule appears. No king, no treaty; the sentence exists to establish whose seal is on the document.</p>
+<p>Step two is the historical prologue, and it is the treaty&#x27;s argument for why anyone should sign. Kings would recount what they had done for the vassal -- the rescue, the protection, the generosity that created a debt of loyalty. Here the prologue is the rescue from Egypt: the liberation story functions as the &quot;here is what I have already done for you&quot; clause. The rules that follow are not arbitrary demands from a stranger; they are the terms offered by the king who claims credit for the rescue.</p>
+<p>Step three converts the debt into law: the loyalty demand. Treaties required the vassal to keep no other allegiance -- one lord, exclusively. &quot;Thou shalt have no other gods before me&quot; is that exclusivity clause almost word for word, the first and foundational stipulation before any behavior rules appear.</p>
+<p>What the covenant logic buys is the true power of the frame. Because the commandments are shaped like a treaty, the relationship they describe is legal rather than sentimental: obligations in exchange for rescue, enforced loyalty in exchange for protection. That is why the document can be broken (&quot;broken tablets&quot;) and renewed -- treaties are renegotiated, and the same logic of violation and renewal carries through the tradition. A moral list merely advises; a treaty binds.</p>
+<p>So the opening lines -- from the king&#x27;s royal title to the rescue from Egypt -- are not decoration before the rules. They are the legal foundation: identification, prologue, loyalty clause. The ten rules stand on a treaty skeleton, and the video&#x27;s point is that you cannot understand what the commandments are doing until you see which document type they are written on.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>The Ten Commandments' opening follows the ancient royal treaty pattern: a legal covenant format kings used with their subjects, not a bare moral list.</li>
-<li>Step 1 is the king's name and title -- "I am the Lord thy God" identifies whose seal makes the document binding; step 2 is the historical prologue -- the rescue from Egypt as "what I have already done for you."</li>
-<li>Step 3 is the exclusivity clause -- "no other gods before me" is the standard one-lord loyalty demand; the covenant frame is why the document can be broken and renewed like a treaty.</li>
+<li>The Ten Commandments&#x27; opening follows the ancient royal treaty pattern: a legal covenant format kings used with their subjects, not a bare moral list.</li>
+<li>Step 1 is the king&#x27;s name and title -- &quot;I am the Lord thy God&quot; identifies whose seal makes the document binding; step 2 is the historical prologue -- the rescue from Egypt as &quot;what I have already done for you.&quot;</li>
+<li>Step 3 is the exclusivity clause -- &quot;no other gods before me&quot; is the standard one-lord loyalty demand; the covenant frame is why the document can be broken and renewed like a treaty.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What is the royal treaty pattern?</h3>
-<p>The structure ancient kings used for legal covenants: the king's name and title first, then a historical prologue listing what the king did for the vassal, then the demand for exclusive loyalty -- the shape the commandments' opening mirrors.</p>
+<p>The structure ancient kings used for legal covenants: the king&#x27;s name and title first, then a historical prologue listing what the king did for the vassal, then the demand for exclusive loyalty -- the shape the commandments&#x27; opening mirrors.</p>
 <h3>How is the rescue from Egypt part of a legal document?</h3>
-<p>It functions as the treaty's historical prologue: the king's benefit to the vassal that justifies the loyalty clauses that follow -- obligations are framed as the answer to an already-given rescue.</p>
+<p>It functions as the treaty&#x27;s historical prologue: the king&#x27;s benefit to the vassal that justifies the loyalty clauses that follow -- obligations are framed as the answer to an already-given rescue.</p>
 <h3>Why does the covenant frame matter for the rules themselves?</h3>
 <p>Because a treaty creates binding obligations rather than advice: loyalty is owed to the rescuing king, violation counts as breach, and the relationship can be formally broken and renewed -- which is exactly how the tradition treats the tablets.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/I_am_the_Lord_thy_God" rel="noopener noreferrer">I am the Lord thy God — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=THPmU4QFQlQ" rel="noopener noreferrer">https://www.youtube.com/watch?v=THPmU4QFQlQ</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=THPmU4QFQlQ&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/but/">Book850</a>:</strong> <a href="https://be850.sok.lv/but/">Ch 63: But (but)</a> &mdash; <span class="rel-desc">Basic English word #63 &#x27;but&#x27;: The but says: two says, and the against between them. The say of me went; the say of you came...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-01/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-01/">First Step by the Daugava</a> &mdash; <span class="rel-desc">Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-11/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-11/">The Architecture of Endurance: Pausing Before the Spark Sparks</a> &mdash; <span class="rel-desc">From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today&#x27;s Tarot reading explores endurance.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -158,7 +161,6 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

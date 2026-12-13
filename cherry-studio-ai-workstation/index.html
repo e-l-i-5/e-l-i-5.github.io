@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,117 +34,115 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The ONLY AI Desktop App You Need: Cherry Studio Workstation", "description": "Cherry Studio puts every chatbot, translator and image tool into one open-source desktop app — the cure for AI tab fatigue.", "image": "https://i.ytimg.com/vi/GfwPjUDAlfY/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-10-16", "mainEntityOfPage": "https://eli5.sok.lv/cherry-studio-ai-workstation/", "about": {"@type": "Thing", "name": "ai"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The ONLY AI Desktop App You Need: Cherry Studio Workstation", "description": "Cherry Studio puts every chatbot, translator and image tool into one open-source desktop app — the cure for AI tab fatigue.", "thumbnailUrl": ["https://i.ytimg.com/vi/GfwPjUDAlfY/hqdefault.jpg"], "uploadDate": "2026-10-16T00:00:00+00:00", "duration": "PT8M34S", "contentUrl": "https://www.youtube.com/watch?v=GfwPjUDAlfY", "embedUrl": "https://www.youtube-nocookie.com/embed/GfwPjUDAlfY", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Cherry Studio Workstation?", "acceptedAnswer": {"@type": "Answer", "text": "An open-source desktop AI app for Windows, macOS and Linux that unifies chat, drawing and translation in one privacy-first workspace — designed to replace the daily juggling of dozens of AI browser tabs."}}, {"@type": "Question", "name": "Which AI models can it run?", "acceptedAnswer": {"@type": "Answer", "text": "More than 300 frontier models, including OpenAI, Claude, Gemini and DeepSeek, with support for 1-million-token context windows — and you can compare multiple models' answers side by side."}}, {"@type": "Question", "name": "How does it protect privacy?", "acceptedAnswer": {"@type": "Answer", "text": "Data is stored strictly on your local device: chats, files and knowledge bases never have to leave your computer. The privacy-first, 100%-local architecture is the app's founding principle."}}, {"@type": "Question", "name": "What are the specialized assistants?", "acceptedAnswer": {"@type": "Answer", "text": "Over 1,000 pre-configured assistants for different tasks, plus your own custom knowledge bases built from local files — so an assistant can answer from your documents rather than generic internet knowledge."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/cherry-studio-ai-workstation/#article", "headline": "The ONLY AI Desktop App You Need: Cherry Studio Workstation", "description": "Cherry Studio puts every chatbot, translator and image tool into one open-source desktop app — the cure for AI tab fatigue.", "image": "https://i.ytimg.com/vi/GfwPjUDAlfY/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-10-16", "mainEntityOfPage": "https://eli5.sok.lv/cherry-studio-ai-workstation/", "about": {"@type": "Thing", "name": "ai"}, "video": [{"@id": "https://eli5.sok.lv/cherry-studio-ai-workstation/#video-GfwPjUDAlfY"}]}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/cherry-studio-ai-workstation/#video-GfwPjUDAlfY", "name": "The ONLY AI Desktop App You Need: Cherry Studio Workstation", "description": "Cherry Studio puts every chatbot, translator and image tool into one open-source desktop app — the cure for AI tab fatigue.", "thumbnailUrl": ["https://i.ytimg.com/vi/GfwPjUDAlfY/hqdefault.jpg"], "uploadDate": "2026-10-16T04:28:11-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/GfwPjUDAlfY", "contentUrl": "https://www.youtube.com/watch?v=GfwPjUDAlfY", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT8M34S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/cherry-studio-ai-workstation/#faq", "mainEntity": [{"@type": "Question", "name": "What is Cherry Studio Workstation?", "acceptedAnswer": {"@type": "Answer", "text": "An open-source desktop AI app for Windows, macOS and Linux that unifies chat, drawing and translation in one privacy-first workspace — designed to replace the daily juggling of dozens of AI browser tabs."}}, {"@type": "Question", "name": "Which AI models can it run?", "acceptedAnswer": {"@type": "Answer", "text": "More than 300 frontier models, including OpenAI, Claude, Gemini and DeepSeek, with support for 1-million-token context windows — and you can compare multiple models' answers side by side."}}, {"@type": "Question", "name": "How does it protect privacy?", "acceptedAnswer": {"@type": "Answer", "text": "Data is stored strictly on your local device: chats, files and knowledge bases never have to leave your computer. The privacy-first, 100%-local architecture is the app's founding principle."}}, {"@type": "Question", "name": "What are the specialized assistants?", "acceptedAnswer": {"@type": "Answer", "text": "Over 1,000 pre-configured assistants for different tasks, plus your own custom knowledge bases built from local files — so an assistant can answer from your documents rather than generic internet knowledge."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-ai">AI &amp; tools</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-ai">AI &amp; tools</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; AI &amp; tools</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The ONLY AI Desktop App You Need: Cherry Studio Workstation</h1>
-<p class="sub">AI &amp; tools, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Cherry Studio puts every chatbot, translator and image tool into one open-source desktop app — the cure for AI tab fatigue.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 8:34</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/GfwPjUDAlfY" title="The ONLY AI Desktop App You Need: Cherry Studio Workstation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The ONLY AI Desktop App You Need: Cherry Studio Workstation</p>
+<p class="vid-cap"><strong>Explainer:</strong> The ONLY AI Desktop App You Need: Cherry Studio Workstation</p>
 </div>
-
 </section>
 
 <article class="card story">
-<p>Still jumping between dozens of AI tabs every single day? One tab for one chatbot, another for a translator, a third for an image tool — the "AI tab fatigue" problem is real, and it eats your focus. Cherry Studio Workstation is the open-source answer: one desktop app that replaces the pile of tabs with a single private powerhouse for Windows, macOS and Linux.</p>
+<p>Still jumping between dozens of AI tabs every single day? One tab for one chatbot, another for a translator, a third for an image tool — the &quot;AI tab fatigue&quot; problem is real, and it eats your focus. Cherry Studio Workstation is the open-source answer: one desktop app that replaces the pile of tabs with a single private powerhouse for Windows, macOS and Linux.</p>
 <p>The scale is the first surprise. Cherry Studio runs 300+ frontier AI models — OpenAI, Claude, Gemini, DeepSeek — from one window, and supports massive 1-million-token memory windows, so a single conversation can hold an entire book instead of a few paragraphs. The chat stops forgetting; the context stops vanishing.</p>
-<p>The game changer is side-by-side model debugging. Ask your question once and watch several models answer in parallel — then compare, judge, and pick the best response. Instead of trusting one chatbot's confidence, you see exactly where models disagree. For anyone working with AI seriously, this one feature changes the daily workflow.</p>
+<p>The game changer is side-by-side model debugging. Ask your question once and watch several models answer in parallel — then compare, judge, and pick the best response. Instead of trusting one chatbot&#x27;s confidence, you see exactly where models disagree. For anyone working with AI seriously, this one feature changes the daily workflow.</p>
 <p>Then there is the ready-made workforce: 1,000+ pre-configured specialized assistants, plus the ability to build your own knowledge bases from local files. Your documents, your notes, your rules — the assistant learns your material instead of guessing from the open internet.</p>
-<p>And the principle underneath everything is privacy-first: 100% local data. Your chats and your knowledge bases are stored strictly on your own device — not on someone else's server. For a tool that touches your documents and your questions every day, that architecture is not a bonus feature; it is the point.</p>
-<p>The price completes the argument: the community edition is completely free, and easy WebDAV sync keeps your setup consistent across devices. Chat, draw and translate in one all-in-one workspace — then ask yourself the video's closing question: what will you build first?</p>
+<p>And the principle underneath everything is privacy-first: 100% local data. Your chats and your knowledge bases are stored strictly on your own device — not on someone else&#x27;s server. For a tool that touches your documents and your questions every day, that architecture is not a bonus feature; it is the point.</p>
+<p>The price completes the argument: the community edition is completely free, and easy WebDAV sync keeps your setup consistent across devices. Chat, draw and translate in one all-in-one workspace — then ask yourself the video&#x27;s closing question: what will you build first?</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>Cherry Studio Workstation is a free, open-source, privacy-first desktop app (Windows, macOS, Linux) that ends "AI tab fatigue" by putting chat, drawing and translation in one workspace.</li>
+<li>Cherry Studio Workstation is a free, open-source, privacy-first desktop app (Windows, macOS, Linux) that ends &quot;AI tab fatigue&quot; by putting chat, drawing and translation in one workspace.</li>
 <li>It runs 300+ frontier models (OpenAI, Claude, Gemini, DeepSeek) with 1-million-token memory windows, side-by-side model comparison for debugging, and 1,000+ pre-configured specialized assistants.</li>
 <li>Knowledge bases build from your local files and stay 100% on your device, with free WebDAV sync to keep setups aligned.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What is Cherry Studio Workstation?</h3>
 <p>An open-source desktop AI app for Windows, macOS and Linux that unifies chat, drawing and translation in one privacy-first workspace — designed to replace the daily juggling of dozens of AI browser tabs.</p>
 <h3>Which AI models can it run?</h3>
-<p>More than 300 frontier models, including OpenAI, Claude, Gemini and DeepSeek, with support for 1-million-token context windows — and you can compare multiple models' answers side by side.</p>
+<p>More than 300 frontier models, including OpenAI, Claude, Gemini and DeepSeek, with support for 1-million-token context windows — and you can compare multiple models&#x27; answers side by side.</p>
 <h3>How does it protect privacy?</h3>
-<p>Data is stored strictly on your local device: chats, files and knowledge bases never have to leave your computer. The privacy-first, 100%-local architecture is the app's founding principle.</p>
+<p>Data is stored strictly on your local device: chats, files and knowledge bases never have to leave your computer. The privacy-first, 100%-local architecture is the app&#x27;s founding principle.</p>
 <h3>What are the specialized assistants?</h3>
 <p>Over 1,000 pre-configured assistants for different tasks, plus your own custom knowledge bases built from local files — so an assistant can answer from your documents rather than generic internet knowledge.</p>
-</div>
+</details>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=GfwPjUDAlfY&amp;list=PLCn5VYzuwIfw" rel="noopener noreferrer">AI</a> &middot; <a href="https://www.youtube.com/playlist?list=PLCn5VYzuwIfw" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-26/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-26/">Sky Chapter · Chapter 6 / Day 6 — “Mars Crosses the Line”</a> &mdash; <span class="rel-desc">Mars crossed the line. At 0° Virgo he has stepped out of the fire and into the workshop, while Jupiter sits almost pinned in Leo...</span></li><li><strong><a href="https://be850.sok.lv/but/">Book850</a>:</strong> <a href="https://be850.sok.lv/but/">Ch 63: But (but)</a> &mdash; <span class="rel-desc">Basic English word #63 &#x27;but&#x27;: The but says: two says, and the against between them. The say of me went; the say of you came...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://be850.sok.lv/but/">Book850</a>:</strong> <a href="https://be850.sok.lv/but/">Ch 63: But (but)</a> &mdash; <span class="rel-desc">Basic English word #63 &#x27;but&#x27;: The but says: two says, and the against between them. The say of me went; the say of you came...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -160,7 +158,6 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

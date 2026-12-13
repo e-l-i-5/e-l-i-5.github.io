@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,115 +34,118 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Tragic Myth Behind the Aries Ram (Golden Fleece Origin)", "description": "The Aries ram earned its stars through a rescue mission, a betrayal and a golden fleece that sent Greek heroes sailing.", "image": "https://i.ytimg.com/vi/ayDbhJvS9NA/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-08", "mainEntityOfPage": "https://eli5.sok.lv/aries-golden-fleece-ram-myth/", "about": {"@type": "Thing", "name": "astrology"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Tragic Myth Behind the Aries Ram (Golden Fleece Origin)", "description": "The Aries ram earned its stars through a rescue mission, a betrayal and a golden fleece that sent Greek heroes sailing.", "thumbnailUrl": ["https://i.ytimg.com/vi/ayDbhJvS9NA/hqdefault.jpg"], "uploadDate": "2026-09-08T00:00:00+00:00", "duration": "PT1M6S", "contentUrl": "https://www.youtube.com/watch?v=ayDbhJvS9NA", "embedUrl": "https://www.youtube-nocookie.com/embed/ayDbhJvS9NA", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is the Aries symbol a ram?", "acceptedAnswer": {"@type": "Answer", "text": "Because the constellation Aries was placed in the night sky to honor the magical flying ram of Greek myth -- the golden-wooled rescuer of a royal prince and princess. The zodiac symbol points back to that specific legendary animal, not to any ram."}}, {"@type": "Question", "name": "What was the Golden Fleece?", "acceptedAnswer": {"@type": "Answer", "text": "It was the ram's legendary coat of pure gold. After the ram's sacrifice, the fleece became the famous prize that sparked epic quests across the ancient world -- a single golden coat turning into the goal of heroic voyages."}}, {"@type": "Question", "name": "What is the tragic twist in the Aries myth?", "acceptedAnswer": {"@type": "Answer", "text": "The ram saved the prince's life and delivered both royal children safely across the sea, yet the safe arrival led to the ram's own sacrifice. The hero of the rescue was killed -- and then honored by the gods with a permanent place among the stars."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/aries-golden-fleece-ram-myth/#article", "headline": "The Tragic Myth Behind the Aries Ram (Golden Fleece Origin)", "description": "The Aries ram earned its stars through a rescue mission, a betrayal and a golden fleece that sent Greek heroes sailing.", "image": "https://i.ytimg.com/vi/ayDbhJvS9NA/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-08", "mainEntityOfPage": "https://eli5.sok.lv/aries-golden-fleece-ram-myth/", "about": {"@type": "Thing", "name": "astrology"}, "video": [{"@id": "https://eli5.sok.lv/aries-golden-fleece-ram-myth/#video-ayDbhJvS9NA"}], "citation": "https://en.wikipedia.org/wiki/Aries_(astrology)"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/aries-golden-fleece-ram-myth/#video-ayDbhJvS9NA", "name": "The Tragic Myth Behind the Aries Ram (Golden Fleece Origin)", "description": "The Aries ram earned its stars through a rescue mission, a betrayal and a golden fleece that sent Greek heroes sailing.", "thumbnailUrl": ["https://i.ytimg.com/vi/ayDbhJvS9NA/hqdefault.jpg"], "uploadDate": "2026-09-08T12:04:10-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/ayDbhJvS9NA", "contentUrl": "https://www.youtube.com/watch?v=ayDbhJvS9NA", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M6S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/aries-golden-fleece-ram-myth/#faq", "mainEntity": [{"@type": "Question", "name": "Why is the Aries symbol a ram?", "acceptedAnswer": {"@type": "Answer", "text": "Because the constellation Aries was placed in the night sky to honor the magical flying ram of Greek myth -- the golden-wooled rescuer of a royal prince and princess. The zodiac symbol points back to that specific legendary animal, not to any ram."}}, {"@type": "Question", "name": "What was the Golden Fleece?", "acceptedAnswer": {"@type": "Answer", "text": "It was the ram's legendary coat of pure gold. After the ram's sacrifice, the fleece became the famous prize that sparked epic quests across the ancient world -- a single golden coat turning into the goal of heroic voyages."}}, {"@type": "Question", "name": "What is the tragic twist in the Aries myth?", "acceptedAnswer": {"@type": "Answer", "text": "The ram saved the prince's life and delivered both royal children safely across the sea, yet the safe arrival led to the ram's own sacrifice. The hero of the rescue was killed -- and then honored by the gods with a permanent place among the stars."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Astrology</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Tragic Myth Behind the Aries Ram (Golden Fleece Origin)</h1>
-<p class="sub">Astrology, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>The Aries ram earned its stars through a rescue mission, a betrayal and a golden fleece that sent Greek heroes sailing.</div>
 
-<section class="watch">
-<h2>Watch</h2>
-<div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Short &middot; 1:06</span></h2>
+<div class="vid vid-short">
 <iframe src="https://www.youtube-nocookie.com/embed/ayDbhJvS9NA" title="The Tragic Myth Behind the Aries Ram (Golden Fleece Origin)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Tragic Myth Behind the Aries Ram (Golden Fleece Origin)</p>
+<p class="vid-cap"><strong>Short:</strong> The Tragic Myth Behind the Aries Ram (Golden Fleece Origin)</p>
 </div>
-
 </section>
 
 <article class="card story">
 <p>If you were born under Aries, you carry a ram on your chart -- but not a random one. The ram in the stars earned its place through a rescue mission, a betrayal, and a coat of gold that sent heroes sailing across the ancient world.</p>
 <p>It begins with a royal family in danger. The gods sent a magical flying ram to save a prince and a princess -- and this was no ordinary animal. Its wool was made of pure gold, and it could carry two children through the sky. The rescue worked: the ram lifted the royal pair onto its back and flew them across the sea, away from whatever waited for them at home. A myth rarely gives you a cleaner happy ending -- two children saved by a shining golden courier sent from above.</p>
-<p>Then comes the twist that gives the story its tragedy. The safe arrival led to the sacrifice of the very hero that saved the prince's life. The ram -- the loyal flyer, the golden rescuer -- was killed once its job was done. Think about how strange that is: the reward for carrying a prince to safety was the altar. The creature that did everything right ended its story as an offering, while the humans it saved went on living.</p>
+<p>Then comes the twist that gives the story its tragedy. The safe arrival led to the sacrifice of the very hero that saved the prince&#x27;s life. The ram -- the loyal flyer, the golden rescuer -- was killed once its job was done. Think about how strange that is: the reward for carrying a prince to safety was the altar. The creature that did everything right ended its story as an offering, while the humans it saved went on living.</p>
 <p>But the ram was not finished making history. Its legendary coat survived as the Golden Fleece, and that fleece became the prize of epic quests -- the glittering object heroes launched voyages to win. One discarded wool coat sent ship after ship into dangerous waters, which is exactly what a legend is supposed to do: outlive the body that carried it.</p>
 <p>The gods had one more move left. They placed the ram permanently in the night sky as the constellation Aries, so the rescuer that ended on an altar got a second ending among the stars. That is why your zodiac symbol is a ram at all: every Aries chart is a small monument to a flying golden hero.</p>
 <p>The myth is short, and every part of it pulls in a different direction. Loyalty rewarded with sacrifice. A death that launched a hundred quests. A hero erased on earth and immortalized in the sky. Next time someone asks why a ram opens the zodiac, you have the answer: it is not just an animal -- it is the portrait of a rescuer whose story was tragic on the ground and brilliant in the stars.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>Aries' ram comes from a rescue mission: the gods sent a flying ram with wool of pure gold to save a royal prince and princess, carrying them across the sea.</li>
+<li>Aries&#x27; ram comes from a rescue mission: the gods sent a flying ram with wool of pure gold to save a royal prince and princess, carrying them across the sea.</li>
 <li>The tragic twist: once the prince was safe, the ram itself -- the hero of the rescue -- was sacrificed.</li>
 <li>Its golden coat became the legendary Golden Fleece that sparked epic quests, and the gods honored the ram with a permanent home in the stars as the constellation Aries.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>Why is the Aries symbol a ram?</h3>
 <p>Because the constellation Aries was placed in the night sky to honor the magical flying ram of Greek myth -- the golden-wooled rescuer of a royal prince and princess. The zodiac symbol points back to that specific legendary animal, not to any ram.</p>
 <h3>What was the Golden Fleece?</h3>
-<p>It was the ram's legendary coat of pure gold. After the ram's sacrifice, the fleece became the famous prize that sparked epic quests across the ancient world -- a single golden coat turning into the goal of heroic voyages.</p>
+<p>It was the ram&#x27;s legendary coat of pure gold. After the ram&#x27;s sacrifice, the fleece became the famous prize that sparked epic quests across the ancient world -- a single golden coat turning into the goal of heroic voyages.</p>
 <h3>What is the tragic twist in the Aries myth?</h3>
-<p>The ram saved the prince's life and delivered both royal children safely across the sea, yet the safe arrival led to the ram's own sacrifice. The hero of the rescue was killed -- and then honored by the gods with a permanent place among the stars.</p>
+<p>The ram saved the prince&#x27;s life and delivered both royal children safely across the sea, yet the safe arrival led to the ram&#x27;s own sacrifice. The hero of the rescue was killed -- and then honored by the gods with a permanent place among the stars.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Aries_(astrology)" rel="noopener noreferrer">Aries (astrology) — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=ayDbhJvS9NA" rel="noopener noreferrer">https://www.youtube.com/watch?v=ayDbhJvS9NA</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=ayDbhJvS9NA&amp;list=PLJP9GYIJmreY" rel="noopener noreferrer">Astrology</a> &middot; <a href="https://www.youtube.com/playlist?list=PLJP9GYIJmreY" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-08/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-08/">Sky Chapter · The New Moon Circuit</a> &mdash; <span class="rel-desc">As the lens narrows back onto raw, unvarnished impulses, today&#x27;s fresh lunar cycle sparks a volatile short-circuit across our...</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-11-27/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-11-27/">Chapter 3 · The Switch Flipped, We Still Waited</a> &mdash; <span class="rel-desc">Paper Sky chapter 3: real 08:06 UTC snapshot, ELI5 board, honest $1,000 paper ledger — the buy trigger fired and we still chose...</span></li><li><strong><a href="https://be850.sok.lv/and/">Book850</a>:</strong> <a href="https://be850.sok.lv/and/">Ch 61: And (and)</a> &mdash; <span class="rel-desc">Basic English word #61 &#x27;and&#x27;: The and says: two says go as one. The say of me came with me; the say of you came with you. i put...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-29/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-29/">Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”</a> &mdash; <span class="rel-desc">The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on...</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-12-12/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-12/">Chapter 15 · Fortifying the Foundation</a> &mdash; <span class="rel-desc">Paper Sky chapter 15: verified snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT.</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -158,7 +161,6 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,121 +34,122 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Blind Contract and the Messenger: How Blockchains See the Real World", "description": "Smart contracts are windowless vaults: oracles are the messengers that carry real-world prices in. How blockchains see.", "image": "https://i.ytimg.com/vi/UCfjsIvdNWM/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-05-24", "mainEntityOfPage": "https://eli5.sok.lv/blockchain-oracle-blind-contract/", "about": {"@type": "Thing", "name": "tech"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Blind Contract and the Messenger: How Blockchains See the Real World", "description": "Smart contracts are windowless vaults: oracles are the messengers that carry real-world prices in. How blockchains see.", "thumbnailUrl": ["https://i.ytimg.com/vi/UCfjsIvdNWM/hqdefault.jpg"], "uploadDate": "2026-05-24T00:00:00+00:00", "duration": "PT7M4S", "contentUrl": "https://www.youtube.com/watch?v=UCfjsIvdNWM", "embedUrl": "https://www.youtube-nocookie.com/embed/UCfjsIvdNWM", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why can't a smart contract just fetch a stock price itself?", "acceptedAnswer": {"@type": "Answer", "text": "Because blockchains are intentionally isolated: letting the contract read the web directly would open the tamper-proof vault to outside manipulation, so the seal is a security feature and oracles exist to bridge it safely."}}, {"@type": "Question", "name": "What is the man-in-the-middle risk with oracles?", "acceptedAnswer": {"@type": "Answer", "text": "With one centralized messenger, an attacker can intercept the data in transit and substitute a fake price; the contract, unable to see the world itself, signs the corrupted answer as truth."}}, {"@type": "Question", "name": "If oracles are decentralized, is the system fully trustless?", "acceptedAnswer": {"@type": "Answer", "text": "No -- aggregators spread trust across many independent reporters so no single liar can win, but someone still chooses the messenger set and the rules; trust is reduced and distributed, never eliminated."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/blockchain-oracle-blind-contract/#article", "headline": "The Blind Contract and the Messenger: How Blockchains See the Real World", "description": "Smart contracts are windowless vaults: oracles are the messengers that carry real-world prices in. How blockchains see.", "image": "https://i.ytimg.com/vi/UCfjsIvdNWM/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-05-24", "mainEntityOfPage": "https://eli5.sok.lv/blockchain-oracle-blind-contract/", "about": {"@type": "Thing", "name": "tech"}, "video": [{"@id": "https://eli5.sok.lv/blockchain-oracle-blind-contract/#video-UCfjsIvdNWM"}, {"@id": "https://eli5.sok.lv/blockchain-oracle-blind-contract/#video-veEkzjEAgKU"}]}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/blockchain-oracle-blind-contract/#video-UCfjsIvdNWM", "name": "The Blind Contract and the Messenger: How Blockchains See the Real World", "description": "Smart contracts are windowless vaults: oracles are the messengers that carry real-world prices in. How blockchains see.", "thumbnailUrl": ["https://i.ytimg.com/vi/UCfjsIvdNWM/hqdefault.jpg"], "uploadDate": "2026-05-24T07:05:20-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/UCfjsIvdNWM", "contentUrl": "https://www.youtube.com/watch?v=UCfjsIvdNWM", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M4S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/blockchain-oracle-blind-contract/#video-veEkzjEAgKU", "name": "How Blockchains \"See\" the Real World! (Blockchain Oracles Explained) 🌐⛓️", "description": "Did you know that blockchains are completely cut off from the internet by design? 🤯 Without external data feeds, smart contracts can’t check real-time Bitcoin prices, stock quotes, or execution triggers. Watch this simp", "thumbnailUrl": ["https://i.ytimg.com/vi/veEkzjEAgKU/hqdefault.jpg"], "uploadDate": "2026-08-18T09:09:45-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/veEkzjEAgKU", "contentUrl": "https://www.youtube.com/watch?v=veEkzjEAgKU", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M12S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/blockchain-oracle-blind-contract/#faq", "mainEntity": [{"@type": "Question", "name": "Why can't a smart contract just fetch a stock price itself?", "acceptedAnswer": {"@type": "Answer", "text": "Because blockchains are intentionally isolated: letting the contract read the web directly would open the tamper-proof vault to outside manipulation, so the seal is a security feature and oracles exist to bridge it safely."}}, {"@type": "Question", "name": "What is the man-in-the-middle risk with oracles?", "acceptedAnswer": {"@type": "Answer", "text": "With one centralized messenger, an attacker can intercept the data in transit and substitute a fake price; the contract, unable to see the world itself, signs the corrupted answer as truth."}}, {"@type": "Question", "name": "If oracles are decentralized, is the system fully trustless?", "acceptedAnswer": {"@type": "Answer", "text": "No -- aggregators spread trust across many independent reporters so no single liar can win, but someone still chooses the messenger set and the rules; trust is reduced and distributed, never eliminated."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-tech">Tech</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-tech">Tech</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Tech</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Blind Contract and the Messenger: How Blockchains See the Real World</h1>
+<div class="tldr"><strong>TL;DR</strong>Smart contracts are windowless vaults: oracles are the messengers that carry real-world prices in. How blockchains see.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:04</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/UCfjsIvdNWM" title="The Blind Contract and the Messenger: How Blockchains See the Real World" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Blind Contract and the Messenger: How Blockchains See the Real World</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Blind Contract and the Messenger: How Blockchains See the Real World</p>
 </div>
-<details class="short-toggle">
-<summary>In a hurry? Watch the quick version — How Blockchains "See" the Real World! (Blockchain Oracles Explained) 🌐⛓️</summary>
-<div class="vid vid-short">
-<div class="yt-facade" data-vid="veEkzjEAgKU" data-title="How Blockchains &quot;See&quot; the Real World! (Blockchain Oracles Explained) 🌐⛓️" role="button" tabindex="0" aria-label="Play video: How Blockchains &quot;See&quot; the Real World! (Blockchain Oracles Explained) 🌐⛓️" style="background-image:url(https://i.ytimg.com/vi/veEkzjEAgKU/hqdefault.jpg)"><span class="yt-play" aria-hidden="true"></span></div>
-<p class="vid-cap">How Blockchains &quot;See&quot; the Real World! (Blockchain Oracles Explained) 🌐⛓️</p>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> How Blockchains &quot;See&quot; the Real World! (Blockchain Oracles Explained) 🌐⛓️ (1:12)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="veEkzjEAgKU" data-title="How Blockchains &quot;See&quot; the Real World! (Blockchain Oracles Explained) 🌐⛓️" role="button" tabindex="0" aria-label="Load Short video: How Blockchains &quot;See&quot; the Real World! (Blockchain Oracles Explained) 🌐⛓️" style="background-image:url(https://i.ytimg.com/vi/veEkzjEAgKU/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/veEkzjEAgKU/hqdefault.jpg" alt="How Blockchains &quot;See&quot; the Real World! (Blockchain Oracles Explained) 🌐⛓️" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=veEkzjEAgKU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
 </div>
 </details>
+</div>
 </section>
 
 <article class="card story">
-<p>A smart contract is a vault with perfect rules and no windows. It holds billions in locked value and enforces its terms flawlessly -- but it sits in a soundproof, windowless room. Ask it the current price of Apple or Tesla stock and it cannot answer, because a blockchain's security model deliberately seals it off from the outside world. The isolation is the feature: nobody can tamper with what the contract cannot see. The isolation is also the problem: the contract is blind exactly when it needs real-world facts.</p>
-<p>The fix is the blockchain oracle: a trusted friend who slides notes under the door. An off-chain service watches the real world -- price feeds, sensors, web data -- and passes the answer inside. The contract stays sealed; the messenger does the seeing. Push the vault's button from inside, and the note that comes back tells it what happened outside.</p>
+<p>A smart contract is a vault with perfect rules and no windows. It holds billions in locked value and enforces its terms flawlessly -- but it sits in a soundproof, windowless room. Ask it the current price of Apple or Tesla stock and it cannot answer, because a blockchain&#x27;s security model deliberately seals it off from the outside world. The isolation is the feature: nobody can tamper with what the contract cannot see. The isolation is also the problem: the contract is blind exactly when it needs real-world facts.</p>
+<p>The fix is the blockchain oracle: a trusted friend who slides notes under the door. An off-chain service watches the real world -- price feeds, sensors, web data -- and passes the answer inside. The contract stays sealed; the messenger does the seeing. Push the vault&#x27;s button from inside, and the note that comes back tells it what happened outside.</p>
 <p>The research literature (the Kustov and Salantha classification) sorts these messengers into five types. A Program oracle fetches digital web data -- prices, weather APIs. A Unit oracle is physical hardware: cameras and sensors reporting the actual world. An Entry oracle carries outside events in, triggering on-chain logic. An Exit oracle carries commands out -- the code that unlocks a real apartment door when the contract says so. And the Oracle Agreement is the layer where multiple messages get reconciled into one accepted answer.</p>
-<p>Which raises the dark question: what if the messenger lies? A centralized oracle is a single point of failure -- compromise it, and the blind contract signs whatever fiction arrives. A man-in-the-middle attack is exactly this: intercept the note and rewrite the price before it slides under the door. The vault's perfect security is worthless if the mail is corrupt.</p>
-<p>The mitigation is to distribute the trust: a crowd of independent messengers all report the same fact, and mathematical aggregators throw out outliers and accept the consensus -- one lying messenger cannot outvote twenty honest ones. Chainlink-style decentralized feeds power today's multi-billion dollar tokenized stocks and real-world-assets markets on this principle.</p>
-<p>But the video's crucial caveat deserves the last word: complete trustlessness is a myth. Somewhere at the edge of the system, someone chooses which messengers to hire and how many. The oracle does not remove trust -- it spreads it thin enough that no single liar can bend the answer. That is the honest limit of the digital security puzzle: blockchains do not eliminate the real world; they just hire a crowd to describe it.</p>
+<p>Which raises the dark question: what if the messenger lies? A centralized oracle is a single point of failure -- compromise it, and the blind contract signs whatever fiction arrives. A man-in-the-middle attack is exactly this: intercept the note and rewrite the price before it slides under the door. The vault&#x27;s perfect security is worthless if the mail is corrupt.</p>
+<p>The mitigation is to distribute the trust: a crowd of independent messengers all report the same fact, and mathematical aggregators throw out outliers and accept the consensus -- one lying messenger cannot outvote twenty honest ones. Chainlink-style decentralized feeds power today&#x27;s multi-billion dollar tokenized stocks and real-world-assets markets on this principle.</p>
+<p>But the video&#x27;s crucial caveat deserves the last word: complete trustlessness is a myth. Somewhere at the edge of the system, someone chooses which messengers to hire and how many. The oracle does not remove trust -- it spreads it thin enough that no single liar can bend the answer. That is the honest limit of the digital security puzzle: blockchains do not eliminate the real world; they just hire a crowd to describe it.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Smart contracts are deliberately sealed off from the outside world -- perfect rules, zero vision -- so they need oracles to learn real-world facts like stock prices.</li>
 <li>Oracles are messengers that slide notes under the door -- the Kustov-Salantha classification sorts them into five types: Program (web data), Unit (physical sensors), Entry (logic in), Exit (actuator out), Oracle Agreement (reconciling); a centralized messenger is a lying-messenger risk, where a man-in-the-middle rewrites the note and the blind contract signs the fiction.</li>
 <li>Decentralized crowds plus mathematical aggregators neutralize single liars (the Chainlink model behind tokenized stocks and RWA), but complete trustlessness is a myth -- someone still chooses the messengers.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>Why can't a smart contract just fetch a stock price itself?</h3>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>Why can&#x27;t a smart contract just fetch a stock price itself?</h3>
 <p>Because blockchains are intentionally isolated: letting the contract read the web directly would open the tamper-proof vault to outside manipulation, so the seal is a security feature and oracles exist to bridge it safely.</p>
 <h3>What is the man-in-the-middle risk with oracles?</h3>
 <p>With one centralized messenger, an attacker can intercept the data in transit and substitute a fake price; the contract, unable to see the world itself, signs the corrupted answer as truth.</p>
 <h3>If oracles are decentralized, is the system fully trustless?</h3>
 <p>No -- aggregators spread trust across many independent reporters so no single liar can win, but someone still chooses the messenger set and the rules; trust is reduced and distributed, never eliminated.</p>
-</div>
+</details>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=UCfjsIvdNWM&amp;list=PLOH8_UQYhZbU-bQHVjknoKSseTvUehyVU" rel="noopener noreferrer">Crypto</a> &middot; <a href="https://www.youtube.com/playlist?list=PLOH8_UQYhZbU-bQHVjknoKSseTvUehyVU" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-28/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-28/">Sky Chapter · Chapter 8 / Day 8 — “What It&#x27;s Worth”</a> &mdash; <span class="rel-desc">The exact square is gone. The Moon has walked from 8° to 23° Cancer — 83.9%, waning gibbous — and yesterday&#x27;s 0.12° bullseye...</span></li><li><strong><a href="https://be850.sok.lv/when/">Book850</a>:</strong> <a href="https://be850.sok.lv/when/">Ch 69: When (when)</a> &mdash; <span class="rel-desc">Basic English word #69 &#x27;when&#x27;: The when says: a say goes, and the when says the before and the after of it. The who came with...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-10/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-10/">A Simple World Action Model Strips Out Denoising for Fast Control</a> &mdash; <span class="rel-desc">A simple feature-to-action regression method predicts action chunks directly from frozen visual features using L1 loss.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/again/">Book850</a>:</strong> <a href="https://be850.sok.lv/again/">Ch 72: Again (again)</a> &mdash; <span class="rel-desc">Basic English word #72 &#x27;again&#x27;: The again says: a go may go again — the go of it after the go of it. The who came with the say...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-11/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-11/">Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks</a> &mdash; <span class="rel-desc">A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations.</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-12-02/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-02/">Chapter 8 · The Guardrail Held</a> &mdash; <span class="rel-desc">Paper Sky chapter 8, refreshed at 08:05 UTC: real snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT with no...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -164,7 +165,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

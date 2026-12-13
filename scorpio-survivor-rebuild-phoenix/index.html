@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,118 +34,130 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Scorpio: Fixed Water, Two Engines and the Phoenix", "description": "Scorpio is more than a sting: fixed water with two engines, revered across Mesopotamia, Egypt and Greece as the survivor.", "image": "https://i.ytimg.com/vi/lgkmdzmg6Uc/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-09", "mainEntityOfPage": "https://eli5.sok.lv/scorpio-survivor-rebuild-phoenix/", "about": {"@type": "Thing", "name": "astrology"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Scorpio: Fixed Water, Two Engines and the Phoenix", "description": "Scorpio is more than a sting: fixed water with two engines, revered across Mesopotamia, Egypt and Greece as the survivor.", "thumbnailUrl": ["https://i.ytimg.com/vi/lgkmdzmg6Uc/hqdefault.jpg"], "uploadDate": "2026-09-09T00:00:00+00:00", "duration": "PT6M30S", "contentUrl": "https://www.youtube.com/watch?v=lgkmdzmg6Uc", "embedUrl": "https://www.youtube-nocookie.com/embed/lgkmdzmg6Uc", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is Scorpio \"Fixed Water\" if water is supposed to flow?", "acceptedAnswer": {"@type": "Answer", "text": "Fixed means the water stays and concentrates instead of draining away. Depth plus holding pressure is what makes the sign the specialist in long, deep transformation rather than quick surface reactions."}}, {"@type": "Question", "name": "What do Mars and Pluto each give Scorpio?", "acceptedAnswer": {"@type": "Answer", "text": "Mars, the traditional ruler, gives protective courage -- the fight reflex. Pluto, the modern ruler, gives the power of rebirth -- collapsing an old identity and building a stronger one. Together with Fixed Water they make the ultimate survivor."}}, {"@type": "Question", "name": "What was GIR.TAB in ancient Babylon?", "acceptedAnswer": {"@type": "Answer", "text": "The cuneiform name for the Scorpio sector. Babylonian tradition placed scorpion-men at the gates of the underworld in the Epic of Gilgamesh -- guardian figures whose sting marked the boundary nothing unclean could cross."}}, {"@type": "Question", "name": "Why is Antares called the rival of Mars?", "acceptedAnswer": {"@type": "Answer", "text": "Antares is a blazing red supergiant at the heart of the constellation, and its color rivals the red planet Mars itself -- ancient stargazers encoded the competition right into the star's name, calling it the \"Heart of the Scorpion.\""}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/scorpio-survivor-rebuild-phoenix/#article", "headline": "Scorpio: Fixed Water, Two Engines and the Phoenix", "description": "Scorpio is more than a sting: fixed water with two engines, revered across Mesopotamia, Egypt and Greece as the survivor.", "image": "https://i.ytimg.com/vi/lgkmdzmg6Uc/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-09", "mainEntityOfPage": "https://eli5.sok.lv/scorpio-survivor-rebuild-phoenix/", "about": {"@type": "Thing", "name": "astrology"}, "video": [{"@id": "https://eli5.sok.lv/scorpio-survivor-rebuild-phoenix/#video-lgkmdzmg6Uc"}, {"@id": "https://eli5.sok.lv/scorpio-survivor-rebuild-phoenix/#video-9ux1d3Cikwc"}], "citation": "https://en.wikipedia.org/wiki/Scorpio_(astrology)"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/scorpio-survivor-rebuild-phoenix/#video-lgkmdzmg6Uc", "name": "Scorpio: Fixed Water, Two Engines and the Phoenix", "description": "Scorpio is more than a sting: fixed water with two engines, revered across Mesopotamia, Egypt and Greece as the survivor.", "thumbnailUrl": ["https://i.ytimg.com/vi/lgkmdzmg6Uc/hqdefault.jpg"], "uploadDate": "2026-09-09T04:40:54-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/lgkmdzmg6Uc", "contentUrl": "https://www.youtube.com/watch?v=lgkmdzmg6Uc", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT6M30S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/scorpio-survivor-rebuild-phoenix/#video-9ux1d3Cikwc", "name": "The Cosmic Treadmill: Why Scorpio Eternally Chases Orion", "description": "Open a star map and look at two famous constellations: Orion the hunter and Scorpio the scorpion.", "thumbnailUrl": ["https://i.ytimg.com/vi/9ux1d3Cikwc/hqdefault.jpg"], "uploadDate": "2026-09-09T04:37:43-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/9ux1d3Cikwc", "contentUrl": "https://www.youtube.com/watch?v=9ux1d3Cikwc", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT59S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/scorpio-survivor-rebuild-phoenix/#faq", "mainEntity": [{"@type": "Question", "name": "Why is Scorpio \"Fixed Water\" if water is supposed to flow?", "acceptedAnswer": {"@type": "Answer", "text": "Fixed means the water stays and concentrates instead of draining away. Depth plus holding pressure is what makes the sign the specialist in long, deep transformation rather than quick surface reactions."}}, {"@type": "Question", "name": "What do Mars and Pluto each give Scorpio?", "acceptedAnswer": {"@type": "Answer", "text": "Mars, the traditional ruler, gives protective courage -- the fight reflex. Pluto, the modern ruler, gives the power of rebirth -- collapsing an old identity and building a stronger one. Together with Fixed Water they make the ultimate survivor."}}, {"@type": "Question", "name": "What was GIR.TAB in ancient Babylon?", "acceptedAnswer": {"@type": "Answer", "text": "The cuneiform name for the Scorpio sector. Babylonian tradition placed scorpion-men at the gates of the underworld in the Epic of Gilgamesh -- guardian figures whose sting marked the boundary nothing unclean could cross."}}, {"@type": "Question", "name": "Why is Antares called the rival of Mars?", "acceptedAnswer": {"@type": "Answer", "text": "Antares is a blazing red supergiant at the heart of the constellation, and its color rivals the red planet Mars itself -- ancient stargazers encoded the competition right into the star's name, calling it the \"Heart of the Scorpion.\""}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Astrology</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Scorpio: Fixed Water, Two Engines and the Phoenix</h1>
-<p class="sub">Astrology, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Scorpio is more than a sting: fixed water with two engines, revered across Mesopotamia, Egypt and Greece as the survivor.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 6:30</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/lgkmdzmg6Uc" title="Scorpio: Fixed Water, Two Engines and the Phoenix" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Scorpio: Fixed Water, Two Engines and the Phoenix</p>
+<p class="vid-cap"><strong>Explainer:</strong> Scorpio: Fixed Water, Two Engines and the Phoenix</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The Cosmic Treadmill: Why Scorpio Eternally Chases Orion (0:59)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="9ux1d3Cikwc" data-title="The Cosmic Treadmill: Why Scorpio Eternally Chases Orion" role="button" tabindex="0" aria-label="Load Short video: The Cosmic Treadmill: Why Scorpio Eternally Chases Orion" style="background-image:url(https://i.ytimg.com/vi/9ux1d3Cikwc/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/9ux1d3Cikwc/hqdefault.jpg" alt="The Cosmic Treadmill: Why Scorpio Eternally Chases Orion" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=9ux1d3Cikwc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
-<p>Say the word Scorpio and most people hear one thing: the sting. Intense, mysterious, misunderstood -- the venomous tail does all the talking. The video tears that caricature down. Across ancient Mesopotamia, Egypt and Greece, this sign was revered as something far bigger than a bite: the ultimate guardian of transformation and rebirth. To see why, watch where it lives. The Sun passes through Scorpio's celestial sector from 210 to 240 degrees -- the deep stretch of mid-autumn, when the year itself is changing state. A sign born in the season of decay could have symbolized endings. Instead, it became the master of shadows: the specialist in what comes back.</p>
-<p>The old world agreed on this from every direction. Arabic calendars call the sector 'Aqrab, Persian calendars call it Aban, and Sanskrit tradition calls it Vrscika -- three civilizations, three words, one scorpion.</p>
+<p>Say the word Scorpio and most people hear one thing: the sting. Intense, mysterious, misunderstood -- the venomous tail does all the talking. The video tears that caricature down. Across ancient Mesopotamia, Egypt and Greece, this sign was revered as something far bigger than a bite: the ultimate guardian of transformation and rebirth. To see why, watch where it lives. The Sun passes through Scorpio&#x27;s celestial sector from 210 to 240 degrees -- the deep stretch of mid-autumn, when the year itself is changing state. A sign born in the season of decay could have symbolized endings. Instead, it became the master of shadows: the specialist in what comes back.</p>
+<p>The old world agreed on this from every direction. Arabic calendars call the sector &#x27;Aqrab, Persian calendars call it Aban, and Sanskrit tradition calls it Vrscika -- three civilizations, three words, one scorpion.</p>
 <p>So what is the recipe behind the reputation? It starts with Fixed Water. Water is depth: emotion, memory, the stuff that runs underneath. Fixed means the current does not rush away -- it stays, holds pressure, and concentrates. On top of that element sit two planetary engines. Mars contributes protective courage: the willingness to stand between danger and what matters. Pluto contributes the power of rebirth: letting a whole identity collapse and rebuilding a stronger one from the wreckage. Fixed Water under two engines is the formula of the ultimate survivor -- the sign that does not avoid a crisis, it metabolizes one.</p>
-<p>Scorpio's opposite across the zodiac is Taurus, and the video frames them as a cosmic seesaw. Taurus says "I have": peaceful, material stability, the pleasure of what is solid and owned. Scorpio says "I transform": deep psychological regeneration, the courage to release what is solid and become someone new.</p>
-<p>The scorpion's credentials go back to the cradle of writing. In ancient Babylon the sign was written GIR.TAB, and the sky held scorpion-men -- guardians stationed at the gates of the underworld in the Epic of Gilgamesh. The sting was never casual cruelty. A job description: nothing unclean passes, everything that passes comes out changed.</p>
-<p>On a clear night the sector still shows its beating heart. Antares, a blazing red supergiant, pulses at the center of the constellation as the "Heart of the Scorpion" -- so red, so Mars-like, that its very name declares it the rival of the war planet. (The famous sky-long feud with the hunter Orion is its own story, told elsewhere.)</p>
-<p>And the sting has a secret ending, encoded in the sign's three traditional symbols. The first stage is the crawling scorpion: defense, survival, the ground-level fight. The second is the soaring eagle: perspective, mastery, the fight won from above. The third is the reborn phoenix: it burns its own old self and rises. Scorpion, eagle, phoenix -- one survivor, three rebuilds: not a threat, but a promise that whatever burns you can become fuel.</p>
+<p>Scorpio&#x27;s opposite across the zodiac is Taurus, and the video frames them as a cosmic seesaw. Taurus says &quot;I have&quot;: peaceful, material stability, the pleasure of what is solid and owned. Scorpio says &quot;I transform&quot;: deep psychological regeneration, the courage to release what is solid and become someone new.</p>
+<p>The scorpion&#x27;s credentials go back to the cradle of writing. In ancient Babylon the sign was written GIR.TAB, and the sky held scorpion-men -- guardians stationed at the gates of the underworld in the Epic of Gilgamesh. The sting was never casual cruelty. A job description: nothing unclean passes, everything that passes comes out changed.</p>
+<p>On a clear night the sector still shows its beating heart. Antares, a blazing red supergiant, pulses at the center of the constellation as the &quot;Heart of the Scorpion&quot; -- so red, so Mars-like, that its very name declares it the rival of the war planet. (The famous sky-long feud with the hunter Orion is its own story, told elsewhere.)</p>
+<p>And the sting has a secret ending, encoded in the sign&#x27;s three traditional symbols. The first stage is the crawling scorpion: defense, survival, the ground-level fight. The second is the soaring eagle: perspective, mastery, the fight won from above. The third is the reborn phoenix: it burns its own old self and rises. Scorpion, eagle, phoenix -- one survivor, three rebuilds: not a threat, but a promise that whatever burns you can become fuel.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Scorpio rules the 210-240 degree sector of mid-autumn, and ancient cultures from Mesopotamia to Egypt and Greece honored it as the guardian of transformation and rebirth -- not just a venomous sting.</li>
-<li>The astrological recipe is Fixed Water plus two engines: Mars adds protective courage, Pluto adds the power of rebirth, and opposite Taurus ("I have") balances the seesaw against Scorpio ("I transform").</li>
-<li>Its deepest credentials are ancient and visible: Babylon's GIR.TAB scorpion-men guarded the underworld gates in the Epic of Gilgamesh, the red supergiant Antares beats as the "Heart of the Scorpion" and rival of Mars, and the three symbols -- scorpion, eagle, phoenix -- trace one survivor's three stages of rising.</li>
+<li>The astrological recipe is Fixed Water plus two engines: Mars adds protective courage, Pluto adds the power of rebirth, and opposite Taurus (&quot;I have&quot;) balances the seesaw against Scorpio (&quot;I transform&quot;).</li>
+<li>Its deepest credentials are ancient and visible: Babylon&#x27;s GIR.TAB scorpion-men guarded the underworld gates in the Epic of Gilgamesh, the red supergiant Antares beats as the &quot;Heart of the Scorpion&quot; and rival of Mars, and the three symbols -- scorpion, eagle, phoenix -- trace one survivor&#x27;s three stages of rising.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>Why is Scorpio "Fixed Water" if water is supposed to flow?</h3>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>Why is Scorpio &quot;Fixed Water&quot; if water is supposed to flow?</h3>
 <p>Fixed means the water stays and concentrates instead of draining away. Depth plus holding pressure is what makes the sign the specialist in long, deep transformation rather than quick surface reactions.</p>
 <h3>What do Mars and Pluto each give Scorpio?</h3>
 <p>Mars, the traditional ruler, gives protective courage -- the fight reflex. Pluto, the modern ruler, gives the power of rebirth -- collapsing an old identity and building a stronger one. Together with Fixed Water they make the ultimate survivor.</p>
 <h3>What was GIR.TAB in ancient Babylon?</h3>
 <p>The cuneiform name for the Scorpio sector. Babylonian tradition placed scorpion-men at the gates of the underworld in the Epic of Gilgamesh -- guardian figures whose sting marked the boundary nothing unclean could cross.</p>
 <h3>Why is Antares called the rival of Mars?</h3>
-<p>Antares is a blazing red supergiant at the heart of the constellation, and its color rivals the red planet Mars itself -- ancient stargazers encoded the competition right into the star's name, calling it the "Heart of the Scorpion."</p>
+<p>Antares is a blazing red supergiant at the heart of the constellation, and its color rivals the red planet Mars itself -- ancient stargazers encoded the competition right into the star&#x27;s name, calling it the &quot;Heart of the Scorpion.&quot;</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Scorpio_(astrology)" rel="noopener noreferrer">Scorpio (astrology) — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=lgkmdzmg6Uc" rel="noopener noreferrer">https://www.youtube.com/watch?v=lgkmdzmg6Uc</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=lgkmdzmg6Uc&amp;list=PLJP9GYIJmreY" rel="noopener noreferrer">Astrology</a> &middot; <a href="https://www.youtube.com/playlist?list=PLJP9GYIJmreY" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/near/">Book850</a>:</strong> <a href="https://be850.sok.lv/near/">Ch 77: Near (near)</a> &mdash; <span class="rel-desc">Basic English word #77 &#x27;near&#x27;: The near says: the far said the much of the from, and the near says the little of it — the go...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://vita.sok.lv/weekly/2026-11-29-vitamin-b12/">Vita</a>:</strong> <a href="https://vita.sok.lv/weekly/2026-11-29-vitamin-b12/">Vitamin B12 — the vitamin with a metal at its centre</a> &mdash; <span class="rel-desc">Vita note 5: cobalamin as a water-soluble vitamin and enzyme helper, with NIH ODS, EFSA and a dated study — no dose advice.</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -161,7 +173,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,119 +34,131 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Planet That Acts as a Cosmic Wrecking Ball", "description": "Jupiter could swallow 1,321 Earths and hurls comets like a wrecking ball — the giant is also the solar system's bodyguard.", "image": "https://i.ytimg.com/vi/JVzmscFNzcU/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-28", "mainEntityOfPage": "https://eli5.sok.lv/jupiter-cosmic-wrecking-ball/", "about": {"@type": "Thing", "name": "astronomy"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Planet That Acts as a Cosmic Wrecking Ball", "description": "Jupiter could swallow 1,321 Earths and hurls comets like a wrecking ball — the giant is also the solar system's bodyguard.", "thumbnailUrl": ["https://i.ytimg.com/vi/JVzmscFNzcU/hqdefault.jpg"], "uploadDate": "2026-09-28T00:00:00+00:00", "duration": "PT7M45S", "contentUrl": "https://www.youtube.com/watch?v=JVzmscFNzcU", "embedUrl": "https://www.youtube-nocookie.com/embed/JVzmscFNzcU", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is Jupiter called a cosmic wrecking ball?", "acceptedAnswer": {"@type": "Answer", "text": "Because of its massive size and gravity. It could swallow 1,321 Earths, and early in the solar system's history — by the Grand Tack Hypothesis — it migrated through the neighborhood like a cosmic bowling ball, scattering debris and reshaping orbits."}}, {"@type": "Question", "name": "Can you land on Jupiter?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no solid surface: the gas gets thicker and thicker with depth until it becomes liquid metallic hydrogen around a core hotter than 20,000 K. Anything trying to land would be crushed and melted long before reaching anything solid."}}, {"@type": "Question", "name": "What is the Great Red Spot?", "acceptedAnswer": {"@type": "Answer", "text": "A giant storm that has been raging for about 300 years — and it is bigger than the entire Earth. It sits in Jupiter's swirling ammonia clouds, which are whipped into long stripes by the planet's fast, under-10-hour spin."}}, {"@type": "Question", "name": "Why does Jupiter rain diamonds?", "acceptedAnswer": {"@type": "Answer", "text": "Deep inside Jupiter, the pressure is extreme. Hail-like \"mushballs\" sink through the atmosphere, and carbon down there is squeezed so hard that it forms diamonds, which sink further — a literal diamond rain inside the planet."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/jupiter-cosmic-wrecking-ball/#article", "headline": "The Planet That Acts as a Cosmic Wrecking Ball", "description": "Jupiter could swallow 1,321 Earths and hurls comets like a wrecking ball — the giant is also the solar system's bodyguard.", "image": "https://i.ytimg.com/vi/JVzmscFNzcU/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-28", "mainEntityOfPage": "https://eli5.sok.lv/jupiter-cosmic-wrecking-ball/", "about": {"@type": "Thing", "name": "astronomy"}, "video": [{"@id": "https://eli5.sok.lv/jupiter-cosmic-wrecking-ball/#video-JVzmscFNzcU"}, {"@id": "https://eli5.sok.lv/jupiter-cosmic-wrecking-ball/#video-x1OHVP0Ckj4"}], "citation": "https://en.wikipedia.org/wiki/Jupiter"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/jupiter-cosmic-wrecking-ball/#video-JVzmscFNzcU", "name": "The Planet That Acts as a Cosmic Wrecking Ball", "description": "Jupiter could swallow 1,321 Earths and hurls comets like a wrecking ball — the giant is also the solar system's bodyguard.", "thumbnailUrl": ["https://i.ytimg.com/vi/JVzmscFNzcU/hqdefault.jpg"], "uploadDate": "2026-09-28T00:00:00+00:00", "embedUrl": "https://www.youtube-nocookie.com/embed/JVzmscFNzcU", "contentUrl": "https://www.youtube.com/watch?v=JVzmscFNzcU", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M45S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/jupiter-cosmic-wrecking-ball/#video-x1OHVP0Ckj4", "name": "Why Jupiter Is Actually Shrinking Every Year", "description": "Most planets are mirrors: they soak up the Sun's light and glow it back, giving out no more heat than they receive.", "thumbnailUrl": ["https://i.ytimg.com/vi/x1OHVP0Ckj4/hqdefault.jpg"], "uploadDate": "2026-09-27T00:00:00+00:00", "embedUrl": "https://www.youtube-nocookie.com/embed/x1OHVP0Ckj4", "contentUrl": "https://www.youtube.com/watch?v=x1OHVP0Ckj4", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M13S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/jupiter-cosmic-wrecking-ball/#faq", "mainEntity": [{"@type": "Question", "name": "Why is Jupiter called a cosmic wrecking ball?", "acceptedAnswer": {"@type": "Answer", "text": "Because of its massive size and gravity. It could swallow 1,321 Earths, and early in the solar system's history — by the Grand Tack Hypothesis — it migrated through the neighborhood like a cosmic bowling ball, scattering debris and reshaping orbits."}}, {"@type": "Question", "name": "Can you land on Jupiter?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no solid surface: the gas gets thicker and thicker with depth until it becomes liquid metallic hydrogen around a core hotter than 20,000 K. Anything trying to land would be crushed and melted long before reaching anything solid."}}, {"@type": "Question", "name": "What is the Great Red Spot?", "acceptedAnswer": {"@type": "Answer", "text": "A giant storm that has been raging for about 300 years — and it is bigger than the entire Earth. It sits in Jupiter's swirling ammonia clouds, which are whipped into long stripes by the planet's fast, under-10-hour spin."}}, {"@type": "Question", "name": "Why does Jupiter rain diamonds?", "acceptedAnswer": {"@type": "Answer", "text": "Deep inside Jupiter, the pressure is extreme. Hail-like \"mushballs\" sink through the atmosphere, and carbon down there is squeezed so hard that it forms diamonds, which sink further — a literal diamond rain inside the planet."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astronomy">Astronomy</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astronomy">Astronomy</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Astronomy</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Planet That Acts as a Cosmic Wrecking Ball</h1>
-<p class="sub">Astronomy, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Jupiter could swallow 1,321 Earths and hurls comets like a wrecking ball — the giant is also the solar system&#x27;s bodyguard.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:45</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/JVzmscFNzcU" title="The Planet That Acts as a Cosmic Wrecking Ball" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Planet That Acts as a Cosmic Wrecking Ball</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Planet That Acts as a Cosmic Wrecking Ball</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Why Jupiter Is Actually Shrinking Every Year (1:13)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="x1OHVP0Ckj4" data-title="Why Jupiter Is Actually Shrinking Every Year" role="button" tabindex="0" aria-label="Load Short video: Why Jupiter Is Actually Shrinking Every Year" style="background-image:url(https://i.ytimg.com/vi/x1OHVP0Ckj4/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/x1OHVP0Ckj4/hqdefault.jpg" alt="Why Jupiter Is Actually Shrinking Every Year" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=x1OHVP0Ckj4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
 <p>Meet the biggest bully in the neighborhood — and its best bodyguard. Jupiter is so huge it could swallow 1,321 Earths, spins so fast that its whole day is under 10 hours, and storms so hard that gems fall from its sky. This is the planet that acts as a cosmic wrecking ball — and without it, you might not be here at all.</p>
 <p>Start with the size. Line up 1,321 planet Earths, pour them into one ball, and you get Jupiter. It is the undisputed king of our Solar System, and its gravity works like a giant vacuum cleaner: anything that flies too close gets caught, swallowed, or thrown out of the neighborhood.</p>
 <p>Next, the spin. Jupiter is the fastest-spinning planet we know — a full day there is under 10 hours. That wild spin whips the swirling ammonia clouds into long stripes, wrapping the whole planet in bands of wind.</p>
-<p>And the weather? The famous Great Red Spot is a storm that has been raging for about 300 years — and it is bigger than the entire Earth. Your whole planet would fit inside Jupiter's bad mood, with room to spare.</p>
-<p>The strange science goes deeper. Rain on Jupiter is not water. Hail-like "mushballs" sink through the deep air, and far below, pressure squeezes carbon until it literally rains diamonds. There is nowhere to land, either: the gas gets thicker and thicker until it turns into an ocean of liquid metallic hydrogen, wrapped around a core hotter than 20,000 K. A spaceship trying to "land" would be crushed, melted, and gone.</p>
+<p>And the weather? The famous Great Red Spot is a storm that has been raging for about 300 years — and it is bigger than the entire Earth. Your whole planet would fit inside Jupiter&#x27;s bad mood, with room to spare.</p>
+<p>The strange science goes deeper. Rain on Jupiter is not water. Hail-like &quot;mushballs&quot; sink through the deep air, and far below, pressure squeezes carbon until it literally rains diamonds. There is nowhere to land, either: the gas gets thicker and thicker until it turns into an ocean of liquid metallic hydrogen, wrapped around a core hotter than 20,000 K. A spaceship trying to &quot;land&quot; would be crushed, melted, and gone.</p>
 <p>Then there is the family. Jupiter has 115 known moons — a mini solar system of its own. The four biggest, the Galilean moons, are worlds of their own: Io with its volcanoes, Europa with its hidden ice ocean, Ganymede the giant, and ancient, crater-covered Callisto.</p>
 <p>But the real wrecking-ball story is history. The Grand Tack Hypothesis says that young Jupiter did not stay home: it rolled through the early solar system like a cosmic bowling ball, scattering debris, shaking up orbits, and clearing the road. That ancient migration — violent as it was — is one of the reasons life on Earth became possible at all.</p>
-<p>So here is the question the video leaves you with: are we just living in Jupiter's world? Its gravity still stands guard, catching and flinging danger away from the inner planets. The wrecking ball is also the bodyguard — and the king keeps its watch to this day.</p>
+<p>So here is the question the video leaves you with: are we just living in Jupiter&#x27;s world? Its gravity still stands guard, catching and flinging danger away from the inner planets. The wrecking ball is also the bodyguard — and the king keeps its watch to this day.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Jupiter could swallow 1,321 Earths, spins a full day in under 10 hours (the fastest planet), and wears swirling ammonia clouds with the 300-year Great Red Spot — a storm bigger than Earth.</li>
-<li>There is no ground to land on: gas thickens into liquid metallic hydrogen around a core hotter than 20,000 K, "mushballs" and sinking diamond rain fall through the deep air, and 115 moons orbit the king — led by the Galilean four: Io, Europa, Ganymede, Callisto.</li>
-<li>By the Grand Tack Hypothesis, young Jupiter rolled through the early solar system like a cosmic bowling ball — and its giant "vacuum cleaner" gravity cleared the road and still shields Earth, making our life possible.</li>
+<li>There is no ground to land on: gas thickens into liquid metallic hydrogen around a core hotter than 20,000 K, &quot;mushballs&quot; and sinking diamond rain fall through the deep air, and 115 moons orbit the king — led by the Galilean four: Io, Europa, Ganymede, Callisto.</li>
+<li>By the Grand Tack Hypothesis, young Jupiter rolled through the early solar system like a cosmic bowling ball — and its giant &quot;vacuum cleaner&quot; gravity cleared the road and still shields Earth, making our life possible.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>Why is Jupiter called a cosmic wrecking ball?</h3>
-<p>Because of its massive size and gravity. It could swallow 1,321 Earths, and early in the solar system's history — by the Grand Tack Hypothesis — it migrated through the neighborhood like a cosmic bowling ball, scattering debris and reshaping orbits.</p>
+<p>Because of its massive size and gravity. It could swallow 1,321 Earths, and early in the solar system&#x27;s history — by the Grand Tack Hypothesis — it migrated through the neighborhood like a cosmic bowling ball, scattering debris and reshaping orbits.</p>
 <h3>Can you land on Jupiter?</h3>
 <p>No. There is no solid surface: the gas gets thicker and thicker with depth until it becomes liquid metallic hydrogen around a core hotter than 20,000 K. Anything trying to land would be crushed and melted long before reaching anything solid.</p>
 <h3>What is the Great Red Spot?</h3>
-<p>A giant storm that has been raging for about 300 years — and it is bigger than the entire Earth. It sits in Jupiter's swirling ammonia clouds, which are whipped into long stripes by the planet's fast, under-10-hour spin.</p>
+<p>A giant storm that has been raging for about 300 years — and it is bigger than the entire Earth. It sits in Jupiter&#x27;s swirling ammonia clouds, which are whipped into long stripes by the planet&#x27;s fast, under-10-hour spin.</p>
 <h3>Why does Jupiter rain diamonds?</h3>
-<p>Deep inside Jupiter, the pressure is extreme. Hail-like "mushballs" sink through the atmosphere, and carbon down there is squeezed so hard that it forms diamonds, which sink further — a literal diamond rain inside the planet.</p>
+<p>Deep inside Jupiter, the pressure is extreme. Hail-like &quot;mushballs&quot; sink through the atmosphere, and carbon down there is squeezed so hard that it forms diamonds, which sink further — a literal diamond rain inside the planet.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Jupiter" rel="noopener noreferrer">Jupiter — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=JVzmscFNzcU" rel="noopener noreferrer">https://www.youtube.com/watch?v=JVzmscFNzcU</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=JVzmscFNzcU&amp;list=PLGw9R98bXlsI" rel="noopener noreferrer">Astronomy</a> &middot; <a href="https://www.youtube.com/playlist?list=PLGw9R98bXlsI" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://be850.sok.lv/who/">Book850</a>:</strong> <a href="https://be850.sok.lv/who/">Ch 60: Who (who)</a> &mdash; <span class="rel-desc">Basic English word #60 &#x27;who&#x27;: Every say has a who. i say the say of me — the who of it is me: the say goes with the one that...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-10/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-10/">A Simple World Action Model Strips Out Denoising for Fast Control</a> &mdash; <span class="rel-desc">A simple feature-to-action regression method predicts action chunks directly from frozen visual features using L1 loss.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://vita.sok.lv/weekly/2026-12-12-vitamin-k/">Vita</a>:</strong> <a href="https://vita.sok.lv/weekly/2026-12-12-vitamin-k/">Vitamin K — The Molecular Master Welder of Blood and Bone</a> &mdash; <span class="rel-desc">Vita note 12: Vitamin K acts as an essential organic fat-soluble cofactor for gamma-glutamyl carboxylase, orchestrating blood...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -162,7 +174,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

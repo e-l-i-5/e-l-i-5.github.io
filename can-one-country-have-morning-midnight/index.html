@@ -41,6 +41,7 @@ main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
 h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
 .sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
 .badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
 .tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
 .tldr strong{color:var(--accent-2);margin-right:.35rem}
 .card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
@@ -54,10 +55,23 @@ details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95re
 ul.short{margin:.4rem 0;padding-left:1.2rem}
 ul.short li{margin:.4rem 0}
 .watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
-.vid{margin:0 0 1.25rem}
+.vid{margin:0 0 1.15rem}
 .vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
+.vid-short{text-align:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
+.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
 a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
 a:hover{color:var(--accent-2)}
 .btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
@@ -69,30 +83,37 @@ a:hover{color:var(--accent-2)}
 footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "How Can One Country Have Morning and Midnight at the Same Time?", "description": "Explore how Russia stretches across eleven time zones, making morning and midnight happen simultaneously in one massive country.", "image": "https://i.ytimg.com/vi/8dVUpagOFjA/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-09", "mainEntityOfPage": "https://eli5.sok.lv/can-one-country-have-morning-midnight/", "about": {"@type": "Thing", "name": "geography"}, "citation": "https://en.wikipedia.org/wiki/Russia"}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "How Can One Country Have Morning and Midnight at the Same Time?", "description": "Explore how Russia stretches across eleven time zones, making morning and midnight happen simultaneously in one massive country.", "thumbnailUrl": ["https://i.ytimg.com/vi/8dVUpagOFjA/hqdefault.jpg"], "uploadDate": "2026-11-09 03:07:34-08:00", "duration": "PT5M50S", "contentUrl": "https://www.youtube.com/watch?v=8dVUpagOFjA", "embedUrl": "https://www.youtube-nocookie.com/embed/8dVUpagOFjA", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does Russia have so many time zones?", "acceptedAnswer": {"@type": "Answer", "text": "Russia has eleven time zones because it is the largest country in the world, stretching horizontally across an immense expanse from Eastern Europe to the Pacific Ocean. As the Earth spins, sunlight reaches its western and eastern edges at vastly different times."}}, {"@type": "Question", "name": "Where do most people in Russia live?", "acceptedAnswer": {"@type": "Answer", "text": "Three-quarters of the country's population live clustered in the urbanized European west. This busy corner contains major cultural centers like Saint Petersburg and the capital city, Moscow, leaving much of the North Asian land wild and sparse."}}, {"@type": "Question", "name": "How has the country changed over time?", "acceptedAnswer": {"@type": "Answer", "text": "Over a thousand years, it has changed its identity multiple times. It started as Kievan Rus in the 9th century, became a royal empire under Tsars, transformed into the Soviet Union in the 20th century, and finally became the Russian Federation in 1991."}}]}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Planet-Sized Country With 11 Time Zones!", "description": "Explore Russia, the planet-sized country stretching across 11 time zones with a surface area matching the dwarf planet Pluto.", "thumbnailUrl": ["https://i.ytimg.com/vi/RkB1JwLuGSA/hqdefault.jpg"], "uploadDate": "2026-11-09 03:00:38-08:00", "duration": "PT6M38S", "contentUrl": "https://www.youtube.com/watch?v=RkB1JwLuGSA", "embedUrl": "https://www.youtube-nocookie.com/embed/RkB1JwLuGSA", "publisher": {"@type": "Organization", "name": "KraSer"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/can-one-country-have-morning-midnight/#article", "headline": "How Can One Country Have Morning and Midnight at the Same Time?", "description": "Explore how Russia stretches across eleven time zones, making morning and midnight happen simultaneously in one massive country.", "image": "https://i.ytimg.com/vi/8dVUpagOFjA/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-09", "mainEntityOfPage": "https://eli5.sok.lv/can-one-country-have-morning-midnight/", "about": {"@type": "Thing", "name": "geography"}, "video": [{"@id": "https://eli5.sok.lv/can-one-country-have-morning-midnight/#video-8dVUpagOFjA"}, {"@id": "https://eli5.sok.lv/can-one-country-have-morning-midnight/#video-RkB1JwLuGSA"}, {"@id": "https://eli5.sok.lv/can-one-country-have-morning-midnight/#video-4JC8_e0_m30"}], "citation": "https://en.wikipedia.org/wiki/Russia"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/can-one-country-have-morning-midnight/#video-8dVUpagOFjA", "name": "How Can One Country Have Morning and Midnight at the Same Time?", "description": "Explore how Russia stretches across eleven time zones, making morning and midnight happen simultaneously in one massive country.", "thumbnailUrl": ["https://i.ytimg.com/vi/8dVUpagOFjA/hqdefault.jpg"], "uploadDate": "2026-11-09T03:07:34-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/8dVUpagOFjA", "contentUrl": "https://www.youtube.com/watch?v=8dVUpagOFjA", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT5M50S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/can-one-country-have-morning-midnight/#video-RkB1JwLuGSA", "name": "The Planet-Sized Country With 11 Time Zones!", "description": "Explore Russia, the planet-sized country stretching across 11 time zones with a surface area matching the dwarf planet Pluto.", "thumbnailUrl": ["https://i.ytimg.com/vi/RkB1JwLuGSA/hqdefault.jpg"], "uploadDate": "2026-11-09T03:00:38-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/RkB1JwLuGSA", "contentUrl": "https://www.youtube.com/watch?v=RkB1JwLuGSA", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT6M38S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/can-one-country-have-morning-midnight/#video-4JC8_e0_m30", "name": "Why the World's Biggest Slavic Country Has a Viking Name!", "description": "Did you know that the name of the world's largest Slavic country doesn't actually come from a Slavic language at all? 🛶⚔️ If you look back 1,000 years, the secret origin of the name \"Russia\" is hidden inside a wooden Viking longboat: • In the 9th century, Swed", "thumbnailUrl": ["https://i.ytimg.com/vi/4JC8_e0_m30/hqdefault.jpg"], "uploadDate": "2026-11-09T02:57:24-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/4JC8_e0_m30", "contentUrl": "https://www.youtube.com/watch?v=4JC8_e0_m30", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M15S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/can-one-country-have-morning-midnight/#faq", "mainEntity": [{"@type": "Question", "name": "Why does Russia have so many time zones?", "acceptedAnswer": {"@type": "Answer", "text": "Russia has eleven time zones because it is the largest country in the world, stretching horizontally across an immense expanse from Eastern Europe to the Pacific Ocean. As the Earth spins, sunlight reaches its western and eastern edges at vastly different times."}}, {"@type": "Question", "name": "Where do most people in Russia live?", "acceptedAnswer": {"@type": "Answer", "text": "Three-quarters of the country's population live clustered in the urbanized European west. This busy corner contains major cultural centers like Saint Petersburg and the capital city, Moscow, leaving much of the North Asian land wild and sparse."}}, {"@type": "Question", "name": "How has the country changed over time?", "acceptedAnswer": {"@type": "Answer", "text": "Over a thousand years, it has changed its identity multiple times. It started as Kievan Rus in the 9th century, became a royal empire under Tsars, transformed into the Soviet Union in the 20th century, and finally became the Russian Federation in 1991."}}]}]}
 </script>
 </head>
 <body>
 <main>
 <nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-geography">Geography</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
-<span class="badge">ELI5 &middot; Geography</span>
+<span class="badge">ELI5 &middot; Geography</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>How Can One Country Have Morning and Midnight at the Same Time?</h1>
 <div class="tldr"><strong>TL;DR</strong>Explore how Russia stretches across eleven time zones, making morning and midnight happen simultaneously in one massive country.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 5:50</span></h2>
 <div class="vid vid-full">
 <iframe src="https://www.youtube-nocookie.com/embed/8dVUpagOFjA" title="How Can One Country Have Morning and Midnight at the Same Time?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">How Can One Country Have Morning and Midnight at the Same Time?</p>
+<p class="vid-cap"><strong>Explainer:</strong> How Can One Country Have Morning and Midnight at the Same Time?</p>
+</div>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> The Planet-Sized Country With 11 Time Zones! (6:38)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="RkB1JwLuGSA" data-title="The Planet-Sized Country With 11 Time Zones!" role="button" tabindex="0" aria-label="Load Explainer video: The Planet-Sized Country With 11 Time Zones!" style="background-image:url(https://i.ytimg.com/vi/RkB1JwLuGSA/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/RkB1JwLuGSA/hqdefault.jpg" alt="The Planet-Sized Country With 11 Time Zones!" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=RkB1JwLuGSA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Why the World&#x27;s Biggest Slavic Country Has a Viking Name! (1:15)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="4JC8_e0_m30" data-title="Why the World&#x27;s Biggest Slavic Country Has a Viking Name!" role="button" tabindex="0" aria-label="Load Short video: Why the World&#x27;s Biggest Slavic Country Has a Viking Name!" style="background-image:url(https://i.ytimg.com/vi/4JC8_e0_m30/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/4JC8_e0_m30/hqdefault.jpg" alt="Why the World&#x27;s Biggest Slavic Country Has a Viking Name!" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=4JC8_e0_m30" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
 </div>
 </section>
 
@@ -128,26 +149,16 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
 </div>
 
 <p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-28/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-28/">Sky Chapter · Chapter 8 / Day 8 — “What It&#x27;s Worth”</a> &mdash; <span class="rel-desc">The exact square is gone. The Moon has walked from 8° to 23° Cancer — 83.9%, waning gibbous — and yesterday&#x27;s 0.12° bullseye...</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-10/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-10/">The Architecture of Endurance Under a Fresh New Moon</a> &mdash; <span class="rel-desc">From restorative quiet to crisp intellectual command and realistic tests of physical endurance under a fresh new moon.</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-12-08/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-08/">Chapter 11 · The New Moon Circuit</a> &mdash; <span class="rel-desc">Paper Sky chapter 11: verified snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-
-
-<section class="card video-cluster" id="video-cluster">
-<h2>Companion Videos &amp; Cluster</h2>
-<p><strong>Companion ELI5 Story:</strong> <a href="https://eli5.sok.lv/planet-sized-country-11-time-zones/">The Planet-Sized Country With 11 Time Zones!</a></p>
-<details class="vid"><summary>Watch companion video: The Planet-Sized Country With 11 Time Zones!</summary><div class="vid vid-full" style="margin-top:.75rem"><iframe src="https://www.youtube-nocookie.com/embed/RkB1JwLuGSA" title="The Planet-Sized Country With 11 Time Zones!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></details>
-</section>
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://lv.sok.lv/chapters/chapter-02/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-02/">Seven Pockets and One Task</a> &mdash; <span class="rel-desc">Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,...</span></li><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -163,6 +174,7 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
   }
 })();
 </script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

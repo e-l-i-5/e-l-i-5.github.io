@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,118 +34,130 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The First Commandment: Ancient Gods, Furnaces, Modern Idols", "description": "Why exclusive loyalty takes spot one: the First Commandment as a four-act drama of ancient gods, furnaces and modern idols.", "image": "https://i.ytimg.com/vi/WcfZLD1MaeU/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/first-commandment-no-other-gods/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The First Commandment: Ancient Gods, Furnaces, Modern Idols", "description": "Why exclusive loyalty takes spot one: the First Commandment as a four-act drama of ancient gods, furnaces and modern idols.", "thumbnailUrl": ["https://i.ytimg.com/vi/WcfZLD1MaeU/hqdefault.jpg"], "uploadDate": "2026-09-19T00:00:00+00:00", "duration": "PT7M39S", "contentUrl": "https://www.youtube.com/watch?v=WcfZLD1MaeU", "embedUrl": "https://www.youtube-nocookie.com/embed/WcfZLD1MaeU", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does \"no other gods\" come first?", "acceptedAnswer": {"@type": "Answer", "text": "Because it is the foundation the other commandments stand on. A demand for exclusive loyalty, stated before any other rule, answers the question of ultimate authority first: only when one loyalty clearly outranks every other commitment can the rest of the rulebook hold."}}, {"@type": "Question", "name": "What did the commandment mean in the world of many gods?", "acceptedAnswer": {"@type": "Answer", "text": "Its first audience had lived for centuries amid Egyptian polytheism, where every city and river had its deity and adding one more was normal. Against that backdrop, the commandment was radical: not one god among many, but the clearing away of all rivals."}}, {"@type": "Question", "name": "How do the Elijah and fiery furnace stories relate to it?", "acceptedAnswer": {"@type": "Answer", "text": "They are the rule in action. On Mount Carmel, Elijah staged a single-god showdown against the prophets of Baal; in Babylon, Shadrach, Meshach, and Abednego chose the furnace over bowing to the empire's statue. Both stories say the same thing: this loyalty outranks pressure, fashion, and kings."}}, {"@type": "Question", "name": "What are the \"modern idols\" the commandment warns about?", "acceptedAnswer": {"@type": "Answer", "text": "Following Jesus on Mammon, Paul on idols of the heart, and Luther's \"whatever your heart clings to,\" today's versions are wealth, status, ambition, astrology, and the smartphone screen -- things that quietly take the throne of trust. The commandment's question still stands: what sits on your throne?"}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/first-commandment-no-other-gods/#article", "headline": "The First Commandment: Ancient Gods, Furnaces, Modern Idols", "description": "Why exclusive loyalty takes spot one: the First Commandment as a four-act drama of ancient gods, furnaces and modern idols.", "image": "https://i.ytimg.com/vi/WcfZLD1MaeU/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/first-commandment-no-other-gods/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/first-commandment-no-other-gods/#video-WcfZLD1MaeU"}, {"@id": "https://eli5.sok.lv/first-commandment-no-other-gods/#video-7VOsLiP-PAA"}], "citation": "https://en.wikipedia.org/wiki/Thou_shalt_have_no_other_gods_before_me"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/first-commandment-no-other-gods/#video-WcfZLD1MaeU", "name": "The First Commandment: Ancient Gods, Furnaces, Modern Idols", "description": "Why exclusive loyalty takes spot one: the First Commandment as a four-act drama of ancient gods, furnaces and modern idols.", "thumbnailUrl": ["https://i.ytimg.com/vi/WcfZLD1MaeU/hqdefault.jpg"], "uploadDate": "2026-09-19T02:57:24-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/WcfZLD1MaeU", "contentUrl": "https://www.youtube.com/watch?v=WcfZLD1MaeU", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M39S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/first-commandment-no-other-gods/#video-7VOsLiP-PAA", "name": "What the First Commandment ACTUALLY Means (It's Not Statues!)", "description": "Think the First Commandment is only about refusing to bow down to ancient golden calves? Think again.", "thumbnailUrl": ["https://i.ytimg.com/vi/7VOsLiP-PAA/hqdefault.jpg"], "uploadDate": "2026-09-18T06:54:04-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/7VOsLiP-PAA", "contentUrl": "https://www.youtube.com/watch?v=7VOsLiP-PAA", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M15S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/first-commandment-no-other-gods/#faq", "mainEntity": [{"@type": "Question", "name": "Why does \"no other gods\" come first?", "acceptedAnswer": {"@type": "Answer", "text": "Because it is the foundation the other commandments stand on. A demand for exclusive loyalty, stated before any other rule, answers the question of ultimate authority first: only when one loyalty clearly outranks every other commitment can the rest of the rulebook hold."}}, {"@type": "Question", "name": "What did the commandment mean in the world of many gods?", "acceptedAnswer": {"@type": "Answer", "text": "Its first audience had lived for centuries amid Egyptian polytheism, where every city and river had its deity and adding one more was normal. Against that backdrop, the commandment was radical: not one god among many, but the clearing away of all rivals."}}, {"@type": "Question", "name": "How do the Elijah and fiery furnace stories relate to it?", "acceptedAnswer": {"@type": "Answer", "text": "They are the rule in action. On Mount Carmel, Elijah staged a single-god showdown against the prophets of Baal; in Babylon, Shadrach, Meshach, and Abednego chose the furnace over bowing to the empire's statue. Both stories say the same thing: this loyalty outranks pressure, fashion, and kings."}}, {"@type": "Question", "name": "What are the \"modern idols\" the commandment warns about?", "acceptedAnswer": {"@type": "Answer", "text": "Following Jesus on Mammon, Paul on idols of the heart, and Luther's \"whatever your heart clings to,\" today's versions are wealth, status, ambition, astrology, and the smartphone screen -- things that quietly take the throne of trust. The commandment's question still stands: what sits on your throne?"}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The First Commandment: Ancient Gods, Furnaces, Modern Idols</h1>
+<div class="tldr"><strong>TL;DR</strong>Why exclusive loyalty takes spot one: the First Commandment as a four-act drama of ancient gods, furnaces and modern idols.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:39</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/WcfZLD1MaeU" title="The First Commandment: Ancient Gods, Furnaces, Modern Idols" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The First Commandment: Ancient Gods, Furnaces, Modern Idols</p>
+<p class="vid-cap"><strong>Explainer:</strong> The First Commandment: Ancient Gods, Furnaces, Modern Idols</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> What the First Commandment ACTUALLY Means (It&#x27;s Not Statues!) (1:14)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="7VOsLiP-PAA" data-title="What the First Commandment ACTUALLY Means (It&#x27;s Not Statues!)" role="button" tabindex="0" aria-label="Load Short video: What the First Commandment ACTUALLY Means (It&#x27;s Not Statues!)" style="background-image:url(https://i.ytimg.com/vi/7VOsLiP-PAA/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/7VOsLiP-PAA/hqdefault.jpg" alt="What the First Commandment ACTUALLY Means (It&#x27;s Not Statues!)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=7VOsLiP-PAA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
-<p>"Thou shalt have no other gods before me." Of all the rules ever handed down, why did a demand for exclusive loyalty take the number one spot? The answer is not a lecture -- it is a four-act drama, and each act is a story people walked away from shaken.</p>
-<p>Act one is the backstory that made the rule necessary: 400 years of Egyptian polytheism. The people who eventually received this commandment had lived for generations in a world crowded with gods -- gods of the river, of the sun, of the harvest -- where adding one more deity to the shelf was the most natural thing imaginable. In that world, the opening commandment was not a reminder; it was a revolution. It did not say "we have a god too." It said: clear the shelf.</p>
+<p>&quot;Thou shalt have no other gods before me.&quot; Of all the rules ever handed down, why did a demand for exclusive loyalty take the number one spot? The answer is not a lecture -- it is a four-act drama, and each act is a story people walked away from shaken.</p>
+<p>Act one is the backstory that made the rule necessary: 400 years of Egyptian polytheism. The people who eventually received this commandment had lived for generations in a world crowded with gods -- gods of the river, of the sun, of the harvest -- where adding one more deity to the shelf was the most natural thing imaginable. In that world, the opening commandment was not a reminder; it was a revolution. It did not say &quot;we have a god too.&quot; It said: clear the shelf.</p>
 <p>Act two shows what that loyalty looked like in a showdown. Elijah, standing alone against the prophets of Baal on Mount Carmel, turned the question into a public experiment: whoever answers -- that one is God. The episode is remembered as a contest of fire, but underneath it is the First Commandment in action: one altar, one loyalty, no blending.</p>
-<p>Act three raises the price. In Babylon, Shadrach, Meshach, and Abednego were ordered to bow to a giant statue -- the empire's own "other god." They refused, and the furnace was their sentence. The story's point was never the fire; it was that the first rule outranks the king's rule, even when the king holds the thermostat.</p>
+<p>Act three raises the price. In Babylon, Shadrach, Meshach, and Abednego were ordered to bow to a giant statue -- the empire&#x27;s own &quot;other god.&quot; They refused, and the furnace was their sentence. The story&#x27;s point was never the fire; it was that the first rule outranks the king&#x27;s rule, even when the king holds the thermostat.</p>
 <p>Act four is how the rule moved from crisis into ordinary days. The Shema -- the daily declaration of one God -- and the Mezuzah, the small scroll case fixed to the doorpost, wove the commandment into the rhythm of life: say it morning and night, touch it coming and going. Loyalty was no longer a dramatic event; it became a habit you could hold in your hand.</p>
 <p>Then the New Testament authors turned the rule inward. Jesus framed the choice as God versus Mammon -- you cannot serve both masters -- and Paul warned against idols of the heart, the cravings that rule us from inside. Martin Luther sharpened it further: your god is whatever your heart clings to and trusts. That is where the modern list comes from -- wealth, status, ambition, even the horoscope on your phone screen. The idols stopped looking like statues; now they look like tabs in a browser.</p>
 <p>So why does this demand for exclusivity sit at number one? Because every rule after it depends on it. A rulebook can only hold authority above your other commitments if something does -- and the first commandment is simply the declaration of what that something is. The shelf gets cleared first; everything else is built on the empty space.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>The First Commandment's demand for exclusive loyalty was a revolution in a world of 400 years of Egyptian polytheism: not "another god for the shelf" but "clear the shelf" -- which is why it holds the number one spot.</li>
-<li>The rule was tested in escalating stories -- Elijah's showdown with the prophets of Baal on Mount Carmel, the fiery furnace of Shadrach, Meshach, and Abednego in Babylon -- and embedded in daily life through the Shema and the Mezuzah.</li>
-<li>Jesus, Paul, and Luther turned it inward: Mammon, idols of the heart, "whatever your heart clings to" -- modern idols like wealth, status, astrology, and smartphone screens, because every later rule depends on what sits on the throne first.</li>
+<li>The First Commandment&#x27;s demand for exclusive loyalty was a revolution in a world of 400 years of Egyptian polytheism: not &quot;another god for the shelf&quot; but &quot;clear the shelf&quot; -- which is why it holds the number one spot.</li>
+<li>The rule was tested in escalating stories -- Elijah&#x27;s showdown with the prophets of Baal on Mount Carmel, the fiery furnace of Shadrach, Meshach, and Abednego in Babylon -- and embedded in daily life through the Shema and the Mezuzah.</li>
+<li>Jesus, Paul, and Luther turned it inward: Mammon, idols of the heart, &quot;whatever your heart clings to&quot; -- modern idols like wealth, status, astrology, and smartphone screens, because every later rule depends on what sits on the throne first.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>Why does "no other gods" come first?</h3>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>Why does &quot;no other gods&quot; come first?</h3>
 <p>Because it is the foundation the other commandments stand on. A demand for exclusive loyalty, stated before any other rule, answers the question of ultimate authority first: only when one loyalty clearly outranks every other commitment can the rest of the rulebook hold.</p>
 <h3>What did the commandment mean in the world of many gods?</h3>
 <p>Its first audience had lived for centuries amid Egyptian polytheism, where every city and river had its deity and adding one more was normal. Against that backdrop, the commandment was radical: not one god among many, but the clearing away of all rivals.</p>
 <h3>How do the Elijah and fiery furnace stories relate to it?</h3>
-<p>They are the rule in action. On Mount Carmel, Elijah staged a single-god showdown against the prophets of Baal; in Babylon, Shadrach, Meshach, and Abednego chose the furnace over bowing to the empire's statue. Both stories say the same thing: this loyalty outranks pressure, fashion, and kings.</p>
-<h3>What are the "modern idols" the commandment warns about?</h3>
-<p>Following Jesus on Mammon, Paul on idols of the heart, and Luther's "whatever your heart clings to," today's versions are wealth, status, ambition, astrology, and the smartphone screen -- things that quietly take the throne of trust. The commandment's question still stands: what sits on your throne?</p>
+<p>They are the rule in action. On Mount Carmel, Elijah staged a single-god showdown against the prophets of Baal; in Babylon, Shadrach, Meshach, and Abednego chose the furnace over bowing to the empire&#x27;s statue. Both stories say the same thing: this loyalty outranks pressure, fashion, and kings.</p>
+<h3>What are the &quot;modern idols&quot; the commandment warns about?</h3>
+<p>Following Jesus on Mammon, Paul on idols of the heart, and Luther&#x27;s &quot;whatever your heart clings to,&quot; today&#x27;s versions are wealth, status, ambition, astrology, and the smartphone screen -- things that quietly take the throne of trust. The commandment&#x27;s question still stands: what sits on your throne?</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Thou_shalt_have_no_other_gods_before_me" rel="noopener noreferrer">Thou shalt have no other gods before me — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=WcfZLD1MaeU" rel="noopener noreferrer">https://www.youtube.com/watch?v=WcfZLD1MaeU</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=WcfZLD1MaeU&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/ever/">Book850</a>:</strong> <a href="https://be850.sok.lv/ever/">Ch 73: Ever (ever)</a> &mdash; <span class="rel-desc">Basic English word #73 &#x27;ever&#x27;: The ever says: all the goes of it come under one say. The who came with the say and gave the ones...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-29/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-29/">Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”</a> &mdash; <span class="rel-desc">The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-10/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-10/">Sky Chapter · The Friction of First Intent</a> &mdash; <span class="rel-desc">The New Moon’s initial spark meets the hard edge of reality, turning yesterday&#x27;s optimism into a rigorous test of endurance.</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-12-10/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-10/">Chapter 13 · The Friction of First Intent</a> &mdash; <span class="rel-desc">Paper Sky chapter 13: verified snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT.</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-01/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-01/">First Step by the Daugava</a> &mdash; <span class="rel-desc">Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -161,7 +173,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

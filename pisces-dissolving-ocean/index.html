@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,120 +34,126 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Pisces: Where the Zodiac Dissolves Into the Ocean", "description": "Every wheel needs a point where it stops being a wheel, and the zodiac ends at Pisces: the sector from 330 to 360 degrees", "image": "https://i.ytimg.com/vi/Seb_HAh8yTY/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-10", "mainEntityOfPage": "https://eli5.sok.lv/pisces-dissolving-ocean/", "about": {"@type": "Thing", "name": "astrology"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Pisces: Where the Zodiac Dissolves Into the Ocean", "description": "Every wheel needs a point where it stops being a wheel, and the zodiac ends at Pisces: the sector from 330 to 360 degrees", "thumbnailUrl": ["https://i.ytimg.com/vi/Seb_HAh8yTY/hqdefault.jpg"], "uploadDate": "2026-09-10T00:00:00+00:00", "duration": "PT8M17S", "contentUrl": "https://www.youtube.com/watch?v=Seb_HAh8yTY", "embedUrl": "https://www.youtube-nocookie.com/embed/Seb_HAh8yTY", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is Pisces considered the \"end\" of the zodiac?", "acceptedAnswer": {"@type": "Answer", "text": "It occupies the last 30-degree sector (330-360), where the Sun finishes its yearly lap just before the spring equinox begins Aries -- so Pisces is the dissolving boundary before the cycle restarts."}}, {"@type": "Question", "name": "What does Mutable Water mean?", "acceptedAnswer": {"@type": "Answer", "text": "Water is the feeling element; mutable is the adaptable, wrap-up mode of the three modalities. Together they describe empathy that flows around obstacles rather than fighting them -- the season's job is to end the year softly."}}, {"@type": "Question", "name": "Where do the two fish come from?", "acceptedAnswer": {"@type": "Answer", "text": "Babylon saw the constellation as SIM.MAḪ, a sacred swallow-fish tied to the fertile Tigris-Euphrates floods; Greek myth recast it as Aphrodite and Eros escaping Typhon with their tails bound by a ribbon, whose knot is marked by the star Alrescha."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/pisces-dissolving-ocean/#article", "headline": "Pisces: Where the Zodiac Dissolves Into the Ocean", "description": "Every wheel needs a point where it stops being a wheel, and the zodiac ends at Pisces: the sector from 330 to 360 degrees", "image": "https://i.ytimg.com/vi/Seb_HAh8yTY/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-10", "mainEntityOfPage": "https://eli5.sok.lv/pisces-dissolving-ocean/", "about": {"@type": "Thing", "name": "astrology"}, "video": [{"@id": "https://eli5.sok.lv/pisces-dissolving-ocean/#video-Seb_HAh8yTY"}, {"@id": "https://eli5.sok.lv/pisces-dissolving-ocean/#video-nqyxeeBrF9o"}], "citation": "https://en.wikipedia.org/wiki/Pisces_(astrology)"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/pisces-dissolving-ocean/#video-Seb_HAh8yTY", "name": "Pisces: Where the Zodiac Dissolves Into the Ocean", "description": "Every wheel needs a point where it stops being a wheel, and the zodiac ends at Pisces: the sector from 330 to 360 degrees", "thumbnailUrl": ["https://i.ytimg.com/vi/Seb_HAh8yTY/hqdefault.jpg"], "uploadDate": "2026-09-10T05:35:13-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/Seb_HAh8yTY", "contentUrl": "https://www.youtube.com/watch?v=Seb_HAh8yTY", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT8M17S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/pisces-dissolving-ocean/#video-nqyxeeBrF9o", "name": "The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts", "description": "Millions check the Pisces horoscope daily, but almost no one realizes its classic glyph hides a life-or-death escape! In this quick animated breakdown, discover the geometry and myth behind the two fish: • The Hidden G", "thumbnailUrl": ["https://i.ytimg.com/vi/nqyxeeBrF9o/hqdefault.jpg"], "uploadDate": "2026-09-10T05:31:26-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/nqyxeeBrF9o", "contentUrl": "https://www.youtube.com/watch?v=nqyxeeBrF9o", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M21S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/pisces-dissolving-ocean/#faq", "mainEntity": [{"@type": "Question", "name": "Why is Pisces considered the \"end\" of the zodiac?", "acceptedAnswer": {"@type": "Answer", "text": "It occupies the last 30-degree sector (330-360), where the Sun finishes its yearly lap just before the spring equinox begins Aries -- so Pisces is the dissolving boundary before the cycle restarts."}}, {"@type": "Question", "name": "What does Mutable Water mean?", "acceptedAnswer": {"@type": "Answer", "text": "Water is the feeling element; mutable is the adaptable, wrap-up mode of the three modalities. Together they describe empathy that flows around obstacles rather than fighting them -- the season's job is to end the year softly."}}, {"@type": "Question", "name": "Where do the two fish come from?", "acceptedAnswer": {"@type": "Answer", "text": "Babylon saw the constellation as SIM.MAḪ, a sacred swallow-fish tied to the fertile Tigris-Euphrates floods; Greek myth recast it as Aphrodite and Eros escaping Typhon with their tails bound by a ribbon, whose knot is marked by the star Alrescha."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Astrology</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Pisces: Where the Zodiac Dissolves Into the Ocean</h1>
-<p class="sub">Astrology, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Every wheel needs a point where it stops being a wheel, and the zodiac ends at Pisces: the sector from 330 to 360 degrees</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 8:17</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/Seb_HAh8yTY" title="Pisces: Where the Zodiac Dissolves Into the Ocean" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Pisces: Where the Zodiac Dissolves Into the Ocean</p>
+<p class="vid-cap"><strong>Explainer:</strong> Pisces: Where the Zodiac Dissolves Into the Ocean</p>
 </div>
-<details class="short-toggle">
-<summary>In a hurry? Watch the quick version — The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts</summary>
-<div class="vid vid-short">
-<div class="yt-facade" data-vid="nqyxeeBrF9o" data-title="The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts" role="button" tabindex="0" aria-label="Play video: The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts" style="background-image:url(https://i.ytimg.com/vi/nqyxeeBrF9o/hqdefault.jpg)"><span class="yt-play" aria-hidden="true"></span></div>
-<p class="vid-cap">The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts</p>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts (1:21)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="nqyxeeBrF9o" data-title="The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts" role="button" tabindex="0" aria-label="Load Short video: The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts" style="background-image:url(https://i.ytimg.com/vi/nqyxeeBrF9o/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/nqyxeeBrF9o/hqdefault.jpg" alt="The Secret Code in the Pisces Glyph (Why They Are Tied Together!) ♓️🐟 #Shorts" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=nqyxeeBrF9o" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
 </div>
 </details>
+</div>
 </section>
 
 <article class="card story">
 <p>Every wheel needs a point where it stops being a wheel, and the zodiac ends at Pisces: the sector from 330 to 360 degrees, where the Sun walks through the melting ice of late winter and the whole circle dissolves back into the cosmic ocean before the spring equinox restarts it. Pisces is the last slice, the boundary where all twelve signs run together like rivers into a sea -- which is why the fish feel less like a character and more like a mood: everything softening, everything returning to source.</p>
-<p>The recipe builds the mood precisely. Pisces is Mutable Water: water as in feeling, mutable as in adaptable and ready to end rather than begin -- the close-out mode of the most emotional element. To that, tradition assigns two bosses with different flavors: Jupiter, the expansive planet of faith and growth, and Neptune, the modern discovery of mysticism and blur. The combination makes the archetypal dreamer: empathy without edges, faith without footnotes. Every sign has an opposite on the wheel, and Pisces's mirror is Virgo, which gives the axis its meaning: meticulous practical detail ("I analyze") balanced against boundless spiritual surrender ("I believe"). The wheel's final lesson is that the detail-hunter and the mystic are two ends of one rope.</p>
+<p>The recipe builds the mood precisely. Pisces is Mutable Water: water as in feeling, mutable as in adaptable and ready to end rather than begin -- the close-out mode of the most emotional element. To that, tradition assigns two bosses with different flavors: Jupiter, the expansive planet of faith and growth, and Neptune, the modern discovery of mysticism and blur. The combination makes the archetypal dreamer: empathy without edges, faith without footnotes. Every sign has an opposite on the wheel, and Pisces&#x27;s mirror is Virgo, which gives the axis its meaning: meticulous practical detail (&quot;I analyze&quot;) balanced against boundless spiritual surrender (&quot;I believe&quot;). The wheel&#x27;s final lesson is that the detail-hunter and the mystic are two ends of one rope.</p>
 <p>The fish themselves swim in from ancient Babylon. There the constellation was SIM.MAḪ, the sacred swallow-fish, tied to the life-giving floods of the Tigris and Euphrates -- the waters that decided whether the year fed or starved Mesopotamia. The Greeks rewrote the image with the myth of Aphrodite and Eros escaping the monster Typhon by diving into the river and binding their tails with a sacred ribbon so neither would be lost in the current. Survival through togetherness, empathy as a life strategy: the myth is the personality trait, told as an action scene.</p>
-<p>The calendar ran with the image everywhere: the Arab tradition calls the sector al-Ḥūt (the fish), Persia kept Esfand in its calendar, India knows the sector as Mīna -- same thawing slice, a dozen names. And the constellation pins the whole story to one star: Alrescha, the celestial knot, the star that marks the ribbon's knot where the two fish pull in opposite directions -- the eternal tug-of-war between harsh earthly reality and divine fantasy, drawn on the sky as a literal cord.</p>
+<p>The calendar ran with the image everywhere: the Arab tradition calls the sector al-Ḥūt (the fish), Persia kept Esfand in its calendar, India knows the sector as Mīna -- same thawing slice, a dozen names. And the constellation pins the whole story to one star: Alrescha, the celestial knot, the star that marks the ribbon&#x27;s knot where the two fish pull in opposite directions -- the eternal tug-of-war between harsh earthly reality and divine fantasy, drawn on the sky as a literal cord.</p>
 <p>So Pisces closes the zodiac the way water closes the day: the sector of thaw and flood, Mutable Water with two bosses, one knot-star, and a story where love survives a monster by tying itself to its own other half.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>Pisces occupies the zodiac's final slice, 330-360 degrees: the Sun's late-winter walk through thawing ice before the spring equinox restarts the wheel.</li>
-<li>The recipe is Mutable Water plus two bosses -- Jupiter's expansive faith and Neptune's mysticism -- producing the archetypal dreamer, mirrored by Virgo on the opposite side of the wheel (I analyze vs I believe).</li>
-<li>The image is Babylonian -- SIM.MAḪ, the sacred swallow-fish of the Tigris-Euphrates floods, retold by Greece as Aphrodite and Eros tying their tails to survive Typhon; the knot-star Alrescha anchors the ribbon, and the world's calendars agree: al-Ḥūt, Esfand, Mīna.</li>
+<li>Pisces occupies the zodiac&#x27;s final slice, 330-360 degrees: the Sun&#x27;s late-winter walk through thawing ice before the spring equinox restarts the wheel.</li>
+<li>The recipe is Mutable Water plus two bosses -- Jupiter&#x27;s expansive faith and Neptune&#x27;s mysticism -- producing the archetypal dreamer, mirrored by Virgo on the opposite side of the wheel (I analyze vs I believe).</li>
+<li>The image is Babylonian -- SIM.MAḪ, the sacred swallow-fish of the Tigris-Euphrates floods, retold by Greece as Aphrodite and Eros tying their tails to survive Typhon; the knot-star Alrescha anchors the ribbon, and the world&#x27;s calendars agree: al-Ḥūt, Esfand, Mīna.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>Why is Pisces considered the "end" of the zodiac?</h3>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>Why is Pisces considered the &quot;end&quot; of the zodiac?</h3>
 <p>It occupies the last 30-degree sector (330-360), where the Sun finishes its yearly lap just before the spring equinox begins Aries -- so Pisces is the dissolving boundary before the cycle restarts.</p>
 <h3>What does Mutable Water mean?</h3>
-<p>Water is the feeling element; mutable is the adaptable, wrap-up mode of the three modalities. Together they describe empathy that flows around obstacles rather than fighting them -- the season's job is to end the year softly.</p>
+<p>Water is the feeling element; mutable is the adaptable, wrap-up mode of the three modalities. Together they describe empathy that flows around obstacles rather than fighting them -- the season&#x27;s job is to end the year softly.</p>
 <h3>Where do the two fish come from?</h3>
 <p>Babylon saw the constellation as SIM.MAḪ, a sacred swallow-fish tied to the fertile Tigris-Euphrates floods; Greek myth recast it as Aphrodite and Eros escaping Typhon with their tails bound by a ribbon, whose knot is marked by the star Alrescha.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Pisces_(astrology)" rel="noopener noreferrer">Pisces (astrology) — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=Seb_HAh8yTY" rel="noopener noreferrer">https://www.youtube.com/watch?v=Seb_HAh8yTY</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=Seb_HAh8yTY&amp;list=PLJP9GYIJmreY" rel="noopener noreferrer">Astrology</a> &middot; <a href="https://www.youtube.com/playlist?list=PLJP9GYIJmreY" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://be850.sok.lv/but/">Book850</a>:</strong> <a href="https://be850.sok.lv/but/">Ch 63: But (but)</a> &mdash; <span class="rel-desc">Basic English word #63 &#x27;but&#x27;: The but says: two says, and the against between them. The say of me went; the say of you came...</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-13/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-13/">The Architecture of Insight: From Fractured Drift to Focused Fire</a> &mdash; <span class="rel-desc">Move from mood drift into emotional peak and clear initiative as the waxing crescent moon lights up Aquarius.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -163,7 +169,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

@@ -3,166 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
-     everything denied by default — no analytics cookies before an explicit opt-in. -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied',
-    ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500});
-</script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJ0Y7GCCC3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-TJ0Y7GCCC3');
-</script>
-<title>How the Solar Wind Blew Mars&#x27; Oceans Away</title>
-<meta name="description" content="How the solar wind stripped Mars bare: with no magnetic shield, the Sun&#x27;s particles blew its oceans off into space.">
-<link rel="canonical" href="https://eli5.sok.lv/solar-wind-mars-oceans/">
-<meta property="og:type" content="article">
-<meta property="og:title" content="How the Solar Wind Blew Mars&#x27; Oceans Away">
-<meta property="og:description" content="How the solar wind stripped Mars bare: with no magnetic shield, the Sun&#x27;s particles blew its oceans off into space.">
-<meta property="og:url" content="https://eli5.sok.lv/solar-wind-mars-oceans/">
-<meta property="og:site_name" content="ELI5">
-<meta property="og:image" content="https://i.ytimg.com/vi/1nbv1KkC7gE/hqdefault.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<title>Mars: The Secrets of Our Rust-Covered Neighbor (Moved)</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://eli5.sok.lv/mars-rust-covered-neighbor/">
+<meta http-equiv="refresh" content="0; url=https://eli5.sok.lv/mars-rust-covered-neighbor/">
+<meta property="og:url" content="https://eli5.sok.lv/mars-rust-covered-neighbor/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#121016">
-<link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
-.vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
-.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
-#ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+:root{--bg:#121016;--card:#1C1824;--fg:#F1F5F9;--mut:#94A3B8;--bdr:#322B42;--acc:#FB7185}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);padding:3rem 1.25rem}
+main{max-width:42rem;margin:0 auto;background:var(--card);border:1px solid var(--bdr);border-radius:14px;padding:1.5rem}
+a{color:var(--acc)}
 </style>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "How the Solar Wind Blew Mars' Oceans Away", "description": "How the solar wind stripped Mars bare: with no magnetic shield, the Sun's particles blew its oceans off into space.", "image": "https://i.ytimg.com/vi/1nbv1KkC7gE/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-27", "mainEntityOfPage": "https://eli5.sok.lv/solar-wind-mars-oceans/", "about": {"@type": "Thing", "name": "space"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "How the Solar Wind Blew Mars' Oceans Away", "description": "How the solar wind stripped Mars bare: with no magnetic shield, the Sun's particles blew its oceans off into space.", "thumbnailUrl": ["https://i.ytimg.com/vi/1nbv1KkC7gE/hqdefault.jpg"], "uploadDate": "2026-09-27T00:00:00+00:00", "duration": "PT1M21S", "contentUrl": "https://www.youtube.com/watch?v=1nbv1KkC7gE", "embedUrl": "https://www.youtube-nocookie.com/embed/1nbv1KkC7gE", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did Mars lose its magnetic field?", "acceptedAnswer": {"@type": "Answer", "text": "Mars is smaller than Earth, so its interior cooled much faster. The magnetic field is generated by moving liquid metal in the core, and once the core cooled and stopped flowing, the field collapsed and the protective shield shut down."}}, {"@type": "Question", "name": "How does the solar wind strip an atmosphere?", "acceptedAnswer": {"@type": "Answer", "text": "The solar wind is a stream of charged particles flying from the Sun at high speed. With no magnetic shield to deflect them, the particles strike air molecules directly and knock them into space, one collision at a time — the stripping process works like a slow game of cosmic billiards."}}, {"@type": "Question", "name": "Where did the water actually go?", "acceptedAnswer": {"@type": "Answer", "text": "As the atmosphere thinned, pressure and warmth dropped, so liquid water could no longer stay stable on the surface. Some of it froze into the ground, and some evaporated into the upper air, where the solar wind carried it away molecule by molecule."}}, {"@type": "Question", "name": "Could Mars ever get its atmosphere back?", "acceptedAnswer": {"@type": "Answer", "text": "Not by natural processes on any human timescale: the magnetic core has solidified, so the umbrella would have to be switched back on first. Without a working shield, any new gas added to the planet would be stripped by the same solar wind that took the original atmosphere."}}]}
-</script>
+<script>location.replace("https://eli5.sok.lv/mars-rust-covered-neighbor/");</script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-space">Space</a></nav>
-<h1>How the Solar Wind Blew Mars&#x27; Oceans Away</h1>
-
-
-<section class="watch">
-<h2>Watch</h2>
-<div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
-<iframe src="https://www.youtube-nocookie.com/embed/1nbv1KkC7gE" title="How the Solar Wind Blew Mars&#x27; Oceans Away" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">How the Solar Wind Blew Mars&#x27; Oceans Away</p>
-</div>
-
-</section>
-
-<article class="card story">
-<p>Four billion years ago, Mars was a blue world. Rivers ran across its surface, a thick atmosphere kept the warmth in, and a hot magnetic core churned deep underground. Today the same planet is a frozen red wasteland, and the difference between those two pictures comes down to one invisible switch: the magnetic shield. When it failed, the Sun itself finished the job.</p>
-<p>Start with the shield. A planet's magnetic field is generated by liquid metal moving inside its core, and it works like an umbrella against the solar wind — a steady stream of charged particles that the Sun throws into space at hundreds of kilometers per second. Earth still has its active core, so the umbrella stays open. Mars is a smaller planet, so its core cooled much faster. When the liquid metal slowed down and stiffened, the magnetic field collapsed, and the umbrella over Mars simply shut down.</p>
-<p>What happened next is a slow-motion game of cosmic billiards. With nothing left to deflect the incoming particles, the solar wind hit the Martian atmosphere directly, knocking molecules away one by one into deep space — each collision passing its energy along like a cue ball striking a rack. Over hundreds of millions of years that molecular pinball stripped the atmosphere thinner and thinner. And that is the crucial link to the oceans: an atmosphere is a lid that holds warmth and pressure on the water. As the lid was pulled away, the pressure dropped, liquid water could no longer stay stable, and the rivers and seas either froze or evaporated off the top of the thinning air.</p>
-<p>The dried-out Red Planet is therefore not a mystery but a sequence: core cools, shield collapses, wind strips the air, air thins, water goes. Earth kept the same four-billion-year clock running with one advantage — a core that never cooled. Every Mars rover that rolls over a dry riverbed is reading the receipt of that loss, and it is also a warning filed in rock: the magnetic field you cannot see is the reason the oceans you can see are still here.</p>
-</article>
-
-<div class="card">
-<h2>The short version</h2>
-<ul class="short">
-<li>Mars once had rivers, a thick atmosphere and an active magnetic core; today it is a frozen wasteland.</li>
-<li>When the Martian core cooled, its magnetic shield collapsed and the solar wind began stripping the atmosphere molecule by molecule, like cosmic billiard balls.</li>
-<li>Losing the atmosphere removed the pressure lid over the water, so the oceans dried out — Earth's still-working core is why its oceans survived.</li>
-</ul>
-</div>
-
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>Why did Mars lose its magnetic field?</h3>
-<p>Mars is smaller than Earth, so its interior cooled much faster. The magnetic field is generated by moving liquid metal in the core, and once the core cooled and stopped flowing, the field collapsed and the protective shield shut down.</p>
-<h3>How does the solar wind strip an atmosphere?</h3>
-<p>The solar wind is a stream of charged particles flying from the Sun at high speed. With no magnetic shield to deflect them, the particles strike air molecules directly and knock them into space, one collision at a time — the stripping process works like a slow game of cosmic billiards.</p>
-<h3>Where did the water actually go?</h3>
-<p>As the atmosphere thinned, pressure and warmth dropped, so liquid water could no longer stay stable on the surface. Some of it froze into the ground, and some evaporated into the upper air, where the solar wind carried it away molecule by molecule.</p>
-<h3>Could Mars ever get its atmosphere back?</h3>
-<p>Not by natural processes on any human timescale: the magnetic core has solidified, so the umbrella would have to be switched back on first. Without a working shield, any new gas added to the planet would be stripped by the same solar wind that took the original atmosphere.</p>
-</div>
-
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
-<div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=1nbv1KkC7gE&amp;list=PLGw9R98bXlsI" rel="noopener noreferrer">Astronomy</a> &middot; <a href="https://www.youtube.com/playlist?list=PLGw9R98bXlsI" rel="noopener noreferrer">Full series &rarr;</a></div>
-
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-05/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-05/">Sky Chapter · The Voltage Beneath the Floorboards</a> &mdash; <span class="rel-desc">Yesterday&#x27;s quiet hesitation snaps into sharp focus as a high-voltage square between Mars and Uranus electrifies the ground we...</span></li><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
-<aside class="ad-slot ad-aads" aria-label="Sponsored placement">
-<div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
-  <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
-          style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
-</div>
-</aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<p><strong>Moved (301 / Canonical):</strong> <code>/solar-wind-mars-oceans/</code> has been consolidated into <a href="https://eli5.sok.lv/mars-rust-covered-neighbor/">Mars: The Secrets of Our Rust-Covered Neighbor</a>.</p>
+<p><a href="https://eli5.sok.lv/">&larr; Browse all ELI5 stories</a></p>
 </main>
-<div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
-<script>
-(function(){
-  var box = document.getElementById('ck');
-  function save(v){ try{ localStorage.setItem('ck', v); }catch(e){ } box.hidden = true; }
-  var s = null; try{ s = localStorage.getItem('ck'); }catch(e){ }
-  if (s === 'ok') { gtag('consent', 'update', {analytics_storage: 'granted'}); }
-  if (box) {
-    box.hidden = !!s;
-    document.getElementById('ck-ok').onclick = function(){ save('ok'); gtag('consent', 'update', {analytics_storage: 'granted'}); };
-    document.getElementById('ck-no').onclick = function(){ save('no'); };
-  }
-})();
-</script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
-<script type="text/javascript">
-var infolinks_pid = 3450404;
-var infolinks_wsid = 0;
-</script>
-<script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>
 </body>
 </html>

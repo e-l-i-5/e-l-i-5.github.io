@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,116 +34,128 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Fifth Commandment: The First Brick of Civilization", "description": "Honour your parents is not just a family value: ancient scholars read the Fifth Commandment as civilization's first brick.", "image": "https://i.ytimg.com/vi/zkkcmfe72oE/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/fifth-commandment-honor-parents/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Fifth Commandment: The First Brick of Civilization", "description": "Honour your parents is not just a family value: ancient scholars read the Fifth Commandment as civilization's first brick.", "thumbnailUrl": ["https://i.ytimg.com/vi/zkkcmfe72oE/hqdefault.jpg"], "uploadDate": "2026-09-19T00:00:00+00:00", "duration": "PT6M37S", "contentUrl": "https://www.youtube.com/watch?v=zkkcmfe72oE", "embedUrl": "https://www.youtube-nocookie.com/embed/zkkcmfe72oE", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is honoring parents called the \"first brick\" of civilization?", "acceptedAnswer": {"@type": "Answer", "text": "Because the family is seen as society's basic cell (a point the Catholic Catechism makes explicitly): if the bond between generations collapses, every larger structure built on it -- community, law, state -- loses its foundation."}}, {"@type": "Question", "name": "What are the \"Three Partners in Creation\"?", "acceptedAnswer": {"@type": "Answer", "text": "A Talmudic concept: every human being has three authors -- father, mother, and God. Since your parents cooperated in the act of creation itself, honoring them is honoring your own makers."}}, {"@type": "Question", "name": "Does the commandment demand unlimited obedience?", "acceptedAnswer": {"@type": "Answer", "text": "No. The tradition draws a hard limit: if a parent asks you to do something wrong, the higher law wins and refusal is required -- compelled marriages are a classic case. Even a \"wicked\" parent is honored for the position held (Calvin's view), not for personal virtue."}}, {"@type": "Question", "name": "What is the promised reward for honoring parents?", "acceptedAnswer": {"@type": "Answer", "text": "It is the first commandment delivered with a promise attached: \"that your days may be long\" -- a flourishing life. The logic is practical as much as spiritual: honoring the load-bearing first brick keeps the whole house standing."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/fifth-commandment-honor-parents/#article", "headline": "The Fifth Commandment: The First Brick of Civilization", "description": "Honour your parents is not just a family value: ancient scholars read the Fifth Commandment as civilization's first brick.", "image": "https://i.ytimg.com/vi/zkkcmfe72oE/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/fifth-commandment-honor-parents/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/fifth-commandment-honor-parents/#video-zkkcmfe72oE"}, {"@id": "https://eli5.sok.lv/fifth-commandment-honor-parents/#video-qwOyjsOgJCs"}], "citation": "https://en.wikipedia.org/wiki/Honour_thy_father_and_thy_mother"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/fifth-commandment-honor-parents/#video-zkkcmfe72oE", "name": "The Fifth Commandment: The First Brick of Civilization", "description": "Honour your parents is not just a family value: ancient scholars read the Fifth Commandment as civilization's first brick.", "thumbnailUrl": ["https://i.ytimg.com/vi/zkkcmfe72oE/hqdefault.jpg"], "uploadDate": "2026-09-19T06:03:59-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/zkkcmfe72oE", "contentUrl": "https://www.youtube.com/watch?v=zkkcmfe72oE", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT6M37S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/fifth-commandment-honor-parents/#video-qwOyjsOgJCs", "name": "Why the 5th Commandment Compares Parents to GOD! 📜🧬 #Shorts", "description": "Ever wondered why the 5th Commandment treats disrespecting your parents as equal to disrespecting God? The ancient Talmudic tradition reveals a mind-blowing concept! Ancient scholars viewed human life as a three-way partnership: the father builds the skeletal", "thumbnailUrl": ["https://i.ytimg.com/vi/qwOyjsOgJCs/hqdefault.jpg"], "uploadDate": "2026-09-18T07:08:37-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/qwOyjsOgJCs", "contentUrl": "https://www.youtube.com/watch?v=qwOyjsOgJCs", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M15S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/fifth-commandment-honor-parents/#faq", "mainEntity": [{"@type": "Question", "name": "Why is honoring parents called the \"first brick\" of civilization?", "acceptedAnswer": {"@type": "Answer", "text": "Because the family is seen as society's basic cell (a point the Catholic Catechism makes explicitly): if the bond between generations collapses, every larger structure built on it -- community, law, state -- loses its foundation."}}, {"@type": "Question", "name": "What are the \"Three Partners in Creation\"?", "acceptedAnswer": {"@type": "Answer", "text": "A Talmudic concept: every human being has three authors -- father, mother, and God. Since your parents cooperated in the act of creation itself, honoring them is honoring your own makers."}}, {"@type": "Question", "name": "Does the commandment demand unlimited obedience?", "acceptedAnswer": {"@type": "Answer", "text": "No. The tradition draws a hard limit: if a parent asks you to do something wrong, the higher law wins and refusal is required -- compelled marriages are a classic case. Even a \"wicked\" parent is honored for the position held (Calvin's view), not for personal virtue."}}, {"@type": "Question", "name": "What is the promised reward for honoring parents?", "acceptedAnswer": {"@type": "Answer", "text": "It is the first commandment delivered with a promise attached: \"that your days may be long\" -- a flourishing life. The logic is practical as much as spiritual: honoring the load-bearing first brick keeps the whole house standing."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Fifth Commandment: The First Brick of Civilization</h1>
+<div class="tldr"><strong>TL;DR</strong>Honour your parents is not just a family value: ancient scholars read the Fifth Commandment as civilization&#x27;s first brick.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 6:36</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/zkkcmfe72oE" title="The Fifth Commandment: The First Brick of Civilization" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Fifth Commandment: The First Brick of Civilization</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Fifth Commandment: The First Brick of Civilization</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Why the 5th Commandment Compares Parents to GOD! 📜🧬 #Shorts (1:15)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="qwOyjsOgJCs" data-title="Why the 5th Commandment Compares Parents to GOD! 📜🧬 #Shorts" role="button" tabindex="0" aria-label="Load Short video: Why the 5th Commandment Compares Parents to GOD! 📜🧬 #Shorts" style="background-image:url(https://i.ytimg.com/vi/qwOyjsOgJCs/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/qwOyjsOgJCs/hqdefault.jpg" alt="Why the 5th Commandment Compares Parents to GOD! 📜🧬 #Shorts" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=qwOyjsOgJCs" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
-<p>"Honour thy father and thy mother" sounds like the simplest rule on the stone tablets -- a family value carved between laws about murder and theft. Ancient scholars read it the other way around: this is the indispensable first brick of human civilization, the commandment from which all social order grows. A society is a wall of bricks; the family is the cell it is built from; and honor is the mortar. Remove that one brick, and the argument goes, nothing above it stays standing.</p>
-<p>The rule itself comes from Exodus, delivered among the Ten Commandments on the Tablets of Stone. Its everyday demands are startlingly practical: provide daily care for aging parents, and never disturb a resting parent -- protecting their sleep is written down as an act of honor. The Talmud deepens the picture with the "Three Partners in Creation": every person has three authors -- father, mother, and God -- so honoring your parents is honoring the workshop that made you.</p>
-<p>The circle of honor then expands outward. In the broadest reading, "parents" works like synecdoche: one word standing for all legitimate authority, so teachers, mentors and civic leaders fall inside the honor owed. The Catholic Catechism makes the political version explicit: the family is the cell of society, and the health of the whole structure mirrors the health of its cells.</p>
-<p>Does honor mean blind obedience? The tradition itself says no. When a parent commands something wrong, the higher law wins -- there are things you must refuse, compelled marriages among the classic cases. Even honoring a "wicked" parent was debated: Calvin's line was that position, not personal virtue, carries the honor. The rule honors the office while refusing to sanctify abuse.</p>
+<p>&quot;Honour thy father and thy mother&quot; sounds like the simplest rule on the stone tablets -- a family value carved between laws about murder and theft. Ancient scholars read it the other way around: this is the indispensable first brick of human civilization, the commandment from which all social order grows. A society is a wall of bricks; the family is the cell it is built from; and honor is the mortar. Remove that one brick, and the argument goes, nothing above it stays standing.</p>
+<p>The rule itself comes from Exodus, delivered among the Ten Commandments on the Tablets of Stone. Its everyday demands are startlingly practical: provide daily care for aging parents, and never disturb a resting parent -- protecting their sleep is written down as an act of honor. The Talmud deepens the picture with the &quot;Three Partners in Creation&quot;: every person has three authors -- father, mother, and God -- so honoring your parents is honoring the workshop that made you.</p>
+<p>The circle of honor then expands outward. In the broadest reading, &quot;parents&quot; works like synecdoche: one word standing for all legitimate authority, so teachers, mentors and civic leaders fall inside the honor owed. The Catholic Catechism makes the political version explicit: the family is the cell of society, and the health of the whole structure mirrors the health of its cells.</p>
+<p>Does honor mean blind obedience? The tradition itself says no. When a parent commands something wrong, the higher law wins -- there are things you must refuse, compelled marriages among the classic cases. Even honoring a &quot;wicked&quot; parent was debated: Calvin&#x27;s line was that position, not personal virtue, carries the honor. The rule honors the office while refusing to sanctify abuse.</p>
 <p>And this is the only commandment of the ten delivered with a promise attached: honor your parents, and you will live long and flourish in the land. The reward clause reads like engineering, not sentiment -- the first brick is load-bearing, and the builders who respect it get to live in the house.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>The Fifth Commandment (Exodus, Tablets of Stone) is read by ancient scholars as civilization's first brick: the family is the cell of society, and honor is the mortar.</li>
-<li>The Talmud counts "Three Partners in Creation" -- father, mother, God -- and honor is practical: daily care, protecting a resting parent's sleep; the circle expands to teachers, mentors and civic leaders.</li>
-<li>Honor has limits (a wrong command meets the higher law; even a "wicked" parent is honored for position, per Calvin) and it is the only commandment carrying a promise: long life and prosperity.</li>
+<li>The Fifth Commandment (Exodus, Tablets of Stone) is read by ancient scholars as civilization&#x27;s first brick: the family is the cell of society, and honor is the mortar.</li>
+<li>The Talmud counts &quot;Three Partners in Creation&quot; -- father, mother, God -- and honor is practical: daily care, protecting a resting parent&#x27;s sleep; the circle expands to teachers, mentors and civic leaders.</li>
+<li>Honor has limits (a wrong command meets the higher law; even a &quot;wicked&quot; parent is honored for position, per Calvin) and it is the only commandment carrying a promise: long life and prosperity.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>Why is honoring parents called the "first brick" of civilization?</h3>
-<p>Because the family is seen as society's basic cell (a point the Catholic Catechism makes explicitly): if the bond between generations collapses, every larger structure built on it -- community, law, state -- loses its foundation.</p>
-<h3>What are the "Three Partners in Creation"?</h3>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>Why is honoring parents called the &quot;first brick&quot; of civilization?</h3>
+<p>Because the family is seen as society&#x27;s basic cell (a point the Catholic Catechism makes explicitly): if the bond between generations collapses, every larger structure built on it -- community, law, state -- loses its foundation.</p>
+<h3>What are the &quot;Three Partners in Creation&quot;?</h3>
 <p>A Talmudic concept: every human being has three authors -- father, mother, and God. Since your parents cooperated in the act of creation itself, honoring them is honoring your own makers.</p>
 <h3>Does the commandment demand unlimited obedience?</h3>
-<p>No. The tradition draws a hard limit: if a parent asks you to do something wrong, the higher law wins and refusal is required -- compelled marriages are a classic case. Even a "wicked" parent is honored for the position held (Calvin's view), not for personal virtue.</p>
+<p>No. The tradition draws a hard limit: if a parent asks you to do something wrong, the higher law wins and refusal is required -- compelled marriages are a classic case. Even a &quot;wicked&quot; parent is honored for the position held (Calvin&#x27;s view), not for personal virtue.</p>
 <h3>What is the promised reward for honoring parents?</h3>
-<p>It is the first commandment delivered with a promise attached: "that your days may be long" -- a flourishing life. The logic is practical as much as spiritual: honoring the load-bearing first brick keeps the whole house standing.</p>
+<p>It is the first commandment delivered with a promise attached: &quot;that your days may be long&quot; -- a flourishing life. The logic is practical as much as spiritual: honoring the load-bearing first brick keeps the whole house standing.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Honour_thy_father_and_thy_mother" rel="noopener noreferrer">Honour thy father and thy mother — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=zkkcmfe72oE" rel="noopener noreferrer">https://www.youtube.com/watch?v=zkkcmfe72oE</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=zkkcmfe72oE&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://vita.sok.lv/weekly/2026-12-10-vitamin-e/">Vita</a>:</strong> <a href="https://vita.sok.lv/weekly/2026-12-10-vitamin-e/">Vitamin E — Molecular bodyguard of the cell membrane bilayer</a> &mdash; <span class="rel-desc">Vita note 10: Fat-soluble antioxidant families safeguarding lipid structures, backed by NIH ODS, EFSA, and Europe PMC data — no...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-10/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-10/">Sky Chapter · The Friction of First Intent</a> &mdash; <span class="rel-desc">The New Moon’s initial spark meets the hard edge of reality, turning yesterday&#x27;s optimism into a rigorous test of endurance.</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-12-10/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-10/">Chapter 13 · The Friction of First Intent</a> &mdash; <span class="rel-desc">Paper Sky chapter 13: verified snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT.</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-01/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-01/">First Step by the Daugava</a> &mdash; <span class="rel-desc">Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -159,7 +171,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

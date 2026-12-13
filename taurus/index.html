@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -21,11 +21,11 @@
   gtag('config', 'G-TJ0Y7GCCC3');
 </script>
 <title>Building Taurus from Scratch: The Stolen #1 Throne &amp; Secret Superpowers</title>
-<meta name="description" content="Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses.">
+<meta name="description" content="Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses. Today we build the Bull: Taurus,">
 <link rel="canonical" href="https://eli5.sok.lv/taurus/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Building Taurus from Scratch: The Stolen #1 Throne &amp; Secret Superpowers">
-<meta property="og:description" content="Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses.">
+<meta property="og:description" content="Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses. Today we build the Bull: Taurus,">
 <meta property="og:url" content="https://eli5.sok.lv/taurus/">
 <meta property="og:site_name" content="ELI5">
 <meta property="og:image" content="https://i.ytimg.com/vi/3AXBkVzrtWc/hqdefault.jpg">
@@ -34,123 +34,129 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Building Taurus from Scratch: The Stolen #1 Throne & Secret Superpowers", "description": "Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses.", "image": "https://i.ytimg.com/vi/3AXBkVzrtWc/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-08", "mainEntityOfPage": "https://eli5.sok.lv/taurus/", "about": {"@type": "Thing", "name": "astrology"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Building Taurus from Scratch: The Stolen #1 Throne & Secret Superpowers", "description": "Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses.", "thumbnailUrl": ["https://i.ytimg.com/vi/3AXBkVzrtWc/hqdefault.jpg"], "uploadDate": "2026-09-08T00:00:00+00:00", "duration": "PT6M21S", "contentUrl": "https://www.youtube.com/watch?v=3AXBkVzrtWc", "embedUrl": "https://www.youtube-nocookie.com/embed/3AXBkVzrtWc", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are Taurus's dates and main traits?", "acceptedAnswer": {"@type": "Answer", "text": "Roughly April 20 to May 20. In astrology it is the archetype of steadiness: patient, practical, comfort-loving and famously stubborn &mdash; the sign of building and finishing, not starting."}}, {"@type": "Question", "name": "Why is Taurus called an Earth sign, and what does that mean?", "acceptedAnswer": {"@type": "Answer", "text": "Earth signs (Taurus, Virgo, Capricorn) are associated with stability, material reality and practical results. For Taurus that reads as reliability: it values what can be touched, grown and kept."}}, {"@type": "Question", "name": "Which planets rule Taurus?", "acceptedAnswer": {"@type": "Answer", "text": "Venus is the ruler &mdash; the planet of value, beauty and pleasure &mdash; and the Moon is exalted in Taurus, meaning it is considered especially strong there. Mars and Uranus are its challenge points, bringing disruption to a sign that loves routine."}}, {"@type": "Question", "name": "Why was Taurus the first sign in ancient times?", "acceptedAnswer": {"@type": "Answer", "text": "Mesopotamian astrologers marked the year's start at the spring equinox, which fell in Taurus about 4,000&ndash;5,000 years ago. Earth's slow axial wobble (precession) shifted the equinox into Aries, so Taurus \"lost\" its #1 throne &mdash; to astronomy, not to another empire."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/taurus/#article", "headline": "Building Taurus from Scratch: The Stolen #1 Throne & Secret Superpowers", "description": "Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses. Today we build the Bull: Taurus,", "image": "https://i.ytimg.com/vi/3AXBkVzrtWc/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-08", "mainEntityOfPage": "https://eli5.sok.lv/taurus/", "about": {"@type": "Thing", "name": "astrology"}, "video": [{"@id": "https://eli5.sok.lv/taurus/#video-3AXBkVzrtWc"}, {"@id": "https://eli5.sok.lv/taurus/#video-6cjVo0CwGUI"}], "citation": "https://en.wikipedia.org/wiki/Taurus_(astrology)"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/taurus/#video-3AXBkVzrtWc", "name": "Building Taurus from Scratch: The Stolen #1 Throne & Secret Superpowers", "description": "Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses.", "thumbnailUrl": ["https://i.ytimg.com/vi/3AXBkVzrtWc/hqdefault.jpg"], "uploadDate": "2026-09-08T12:21:34-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/3AXBkVzrtWc", "contentUrl": "https://www.youtube.com/watch?v=3AXBkVzrtWc", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT6M21S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/taurus/#video-6cjVo0CwGUI", "name": "Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts", "description": "If Aries always kicks off the modern zodiac, why was Taurus originally crowned the absolute FIRST sign? To find out, we have to travel 4,000 years back to the Bronze Age in ancient Mesopotamia: • The Great Bull of Heav", "thumbnailUrl": ["https://i.ytimg.com/vi/6cjVo0CwGUI/hqdefault.jpg"], "uploadDate": "2026-09-08T12:17:11-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/6cjVo0CwGUI", "contentUrl": "https://www.youtube.com/watch?v=6cjVo0CwGUI", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M3S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/taurus/#faq", "mainEntity": [{"@type": "Question", "name": "What are Taurus's dates and main traits?", "acceptedAnswer": {"@type": "Answer", "text": "Roughly April 20 to May 20. In astrology it is the archetype of steadiness: patient, practical, comfort-loving and famously stubborn &mdash; the sign of building and finishing, not starting."}}, {"@type": "Question", "name": "Why is Taurus called an Earth sign, and what does that mean?", "acceptedAnswer": {"@type": "Answer", "text": "Earth signs (Taurus, Virgo, Capricorn) are associated with stability, material reality and practical results. For Taurus that reads as reliability: it values what can be touched, grown and kept."}}, {"@type": "Question", "name": "Which planets rule Taurus?", "acceptedAnswer": {"@type": "Answer", "text": "Venus is the ruler &mdash; the planet of value, beauty and pleasure &mdash; and the Moon is exalted in Taurus, meaning it is considered especially strong there. Mars and Uranus are its challenge points, bringing disruption to a sign that loves routine."}}, {"@type": "Question", "name": "Why was Taurus the first sign in ancient times?", "acceptedAnswer": {"@type": "Answer", "text": "Mesopotamian astrologers marked the year's start at the spring equinox, which fell in Taurus about 4,000&ndash;5,000 years ago. Earth's slow axial wobble (precession) shifted the equinox into Aries, so Taurus \"lost\" its #1 throne &mdash; to astronomy, not to another empire."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Astrology</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Building Taurus from Scratch: The Stolen #1 Throne &amp; Secret Superpowers</h1>
-<p class="sub">Astrology, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses. Today we build the Bull: Taurus,</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 6:21</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/3AXBkVzrtWc" title="Building Taurus from Scratch: The Stolen #1 Throne &amp; Secret Superpowers" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Building Taurus from Scratch: The Stolen #1 Throne &amp; Secret Superpowers</p>
+<p class="vid-cap"><strong>Explainer:</strong> Building Taurus from Scratch: The Stolen #1 Throne &amp; Secret Superpowers</p>
 </div>
-<details class="short-toggle">
-<summary>In a hurry? Watch the quick version — Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts</summary>
-<div class="vid vid-short">
-<div class="yt-facade" data-vid="6cjVo0CwGUI" data-title="Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts" role="button" tabindex="0" aria-label="Play video: Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts" style="background-image:url(https://i.ytimg.com/vi/6cjVo0CwGUI/hqdefault.jpg)"><span class="yt-play" aria-hidden="true"></span></div>
-<p class="vid-cap">Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts</p>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts (1:03)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="6cjVo0CwGUI" data-title="Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts" role="button" tabindex="0" aria-label="Load Short video: Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts" style="background-image:url(https://i.ytimg.com/vi/6cjVo0CwGUI/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/6cjVo0CwGUI/hqdefault.jpg" alt="Why Taurus Lost Its #1 Spot in the Zodiac ♉️✨ #Shorts" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=6cjVo0CwGUI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
 </div>
 </details>
+</div>
 </section>
 
 <article class="card story">
-<p>Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses. Today we build the Bull: Taurus, the zodiac's most steadfast character — a sign whose story includes a stolen throne, a planetary boss fight, and a superpower called "never giving up."</p>
-<p>Start with the baseline stats. Taurus occupies slot #2, running from about April 20 to May 20, its name straight from Latin: Taurus, the Bull. Its ultimate rival across the wheel is Scorpio — the axis of stubborn comfort versus intense transformation, each one the other's mirror and opponent.</p>
-<p>The cosmic superpowers come from two layers. First, the element: Taurus is an Earth sign, and Earth in astrology means grounded stability — practical, patient, focused on what is real and buildable. Second, the modality: Taurus is Fixed, the mode of sustaining and finishing. Cardinal signs start things, mutable signs scatter them, and Fixed signs refuse to let go until the work is done. The garden analogy makes it click: Aries is the spark that plants new seeds, but Taurus is the one who shows up every single day so those seeds actually bloom.</p>
-<p>Every character has bosses pulling the strings, and Taurus answers to Venus — the planet of beauty, value and pleasure — which is why the Bull loves comfort, good food and beautiful things. The Moon sits in exaltation here, meaning it is honored and works especially well in Taurus, adding steadiness to emotions. The weak points: Mars and Uranus, the disruptors, because nothing frustrates a Fixed Earth sign like sudden change it did not choose.</p>
-<p>Now the stolen throne. Today's Taurus is sign #2 — but the ancient Mesopotamians, who built this system at the dawn of the Bronze Age, crowned the "Great Bull of Heaven" as the FIRST sign of the year. What moved it? Earth itself: our planet wobbles on its axis over roughly 26,000 years (astronomers call it precession), and the slow wobble slid the spring equinox backward from Taurus into Aries, demoting the Bull one slot — a throne stolen not by war, but by astronomy.</p>
-<p>The Bull has relatives everywhere: Vrishabha in Vedic astrology, Ordibehesht in the Solar Hijri calendar. Same character, different save files — the sign that holds the world steady, one patient step at a time.</p>
+<p>Imagine the zodiac as a video game, and each sign as a character build with its own stats, abilities and ruling bosses. Today we build the Bull: Taurus, the zodiac&#x27;s most steadfast character &amp;mdash; a sign whose story includes a stolen throne, a planetary boss fight, and a superpower called &quot;never giving up.&quot;</p>
+<p>Start with the baseline stats. Taurus occupies slot #2, running from about April 20 to May 20, its name straight from Latin: Taurus, the Bull. Its ultimate rival across the wheel is Scorpio &amp;mdash; the axis of stubborn comfort versus intense transformation, each one the other&#x27;s mirror and opponent.</p>
+<p>The cosmic superpowers come from two layers. First, the element: Taurus is an Earth sign, and Earth in astrology means grounded stability &amp;mdash; practical, patient, focused on what is real and buildable. Second, the modality: Taurus is Fixed, the mode of sustaining and finishing. Cardinal signs start things, mutable signs scatter them, and Fixed signs refuse to let go until the work is done. The garden analogy makes it click: Aries is the spark that plants new seeds, but Taurus is the one who shows up every single day so those seeds actually bloom.</p>
+<p>Every character has bosses pulling the strings, and Taurus answers to Venus &amp;mdash; the planet of beauty, value and pleasure &amp;mdash; which is why the Bull loves comfort, good food and beautiful things. The Moon sits in exaltation here, meaning it is honored and works especially well in Taurus, adding steadiness to emotions. The weak points: Mars and Uranus, the disruptors, because nothing frustrates a Fixed Earth sign like sudden change it did not choose.</p>
+<p>Now the stolen throne. Today&#x27;s Taurus is sign #2 &amp;mdash; but the ancient Mesopotamians, who built this system at the dawn of the Bronze Age, crowned the &quot;Great Bull of Heaven&quot; as the FIRST sign of the year. What moved it? Earth itself: our planet wobbles on its axis over roughly 26,000 years (astronomers call it precession), and the slow wobble slid the spring equinox backward from Taurus into Aries, demoting the Bull one slot &amp;mdash; a throne stolen not by war, but by astronomy.</p>
+<p>The Bull has relatives everywhere: Vrishabha in Vedic astrology, Ordibehesht in the Solar Hijri calendar. Same character, different save files &amp;mdash; the sign that holds the world steady, one patient step at a time.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Taurus = Earth element (grounded stability) + Fixed modality (the master finisher): Aries plants the seeds, Taurus makes spring actually bloom.</li>
-<li>Its planetary boss is Venus, with the Moon exalted (honored) — while Mars and Uranus, the disruptors, are its weak points.</li>
-<li>Mesopotamians crowned the Bull sign #1 ("Great Bull of Heaven"); Earth's axial wobble, precession, slid the equinox into Aries and stole the throne.</li>
+<li>Its planetary boss is Venus, with the Moon exalted (honored) &amp;mdash; while Mars and Uranus, the disruptors, are its weak points.</li>
+<li>Mesopotamians crowned the Bull sign #1 (&quot;Great Bull of Heaven&quot;); Earth&#x27;s axial wobble, precession, slid the equinox into Aries and stole the throne.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>What are Taurus's dates and main traits?</h3>
-<p>Roughly April 20 to May 20. In astrology it is the archetype of steadiness: patient, practical, comfort-loving and famously stubborn — the sign of building and finishing, not starting.</p>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>What are Taurus&#x27;s dates and main traits?</h3>
+<p>Roughly April 20 to May 20. In astrology it is the archetype of steadiness: patient, practical, comfort-loving and famously stubborn &amp;mdash; the sign of building and finishing, not starting.</p>
 <h3>Why is Taurus called an Earth sign, and what does that mean?</h3>
 <p>Earth signs (Taurus, Virgo, Capricorn) are associated with stability, material reality and practical results. For Taurus that reads as reliability: it values what can be touched, grown and kept.</p>
 <h3>Which planets rule Taurus?</h3>
-<p>Venus is the ruler — the planet of value, beauty and pleasure — and the Moon is exalted in Taurus, meaning it is considered especially strong there. Mars and Uranus are its challenge points, bringing disruption to a sign that loves routine.</p>
+<p>Venus is the ruler &amp;mdash; the planet of value, beauty and pleasure &amp;mdash; and the Moon is exalted in Taurus, meaning it is considered especially strong there. Mars and Uranus are its challenge points, bringing disruption to a sign that loves routine.</p>
 <h3>Why was Taurus the first sign in ancient times?</h3>
-<p>Mesopotamian astrologers marked the year's start at the spring equinox, which fell in Taurus about 4,000–5,000 years ago. Earth's slow axial wobble (precession) shifted the equinox into Aries, so Taurus "lost" its #1 throne — to astronomy, not to another empire.</p>
+<p>Mesopotamian astrologers marked the year&#x27;s start at the spring equinox, which fell in Taurus about 4,000&amp;ndash;5,000 years ago. Earth&#x27;s slow axial wobble (precession) shifted the equinox into Aries, so Taurus &quot;lost&quot; its #1 throne &amp;mdash; to astronomy, not to another empire.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Taurus_(astrology)" rel="noopener noreferrer">Taurus (astrology) — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=3AXBkVzrtWc" rel="noopener noreferrer">https://www.youtube.com/watch?v=3AXBkVzrtWc</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=3AXBkVzrtWc&amp;list=PLJP9GYIJmreY" rel="noopener noreferrer">Astrology</a> &middot; <a href="https://www.youtube.com/playlist?list=PLJP9GYIJmreY" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-25/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-25/">Sky Chapter · Chapter 5 / Day 5 — “The Moon Changes Rooms”</a> &mdash; <span class="rel-desc">The full Moon packs up and moves house — out of Taurus, into Gemini, still 99.8% lit and standing across from the Sagittarius...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -166,7 +172,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

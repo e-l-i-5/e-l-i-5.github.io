@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,123 +34,129 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Year of the Horse: The 7th Place Race and Peak Yang", "description": "The Horse is pure freedom in Eastern astrology — fiery, untamable, yet only seventh in the race. Peak Yang, explained.", "image": "https://i.ytimg.com/vi/LLpKznDSUBs/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-11", "mainEntityOfPage": "https://eli5.sok.lv/year-of-the-horse/", "about": {"@type": "Thing", "name": "astrology"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Year of the Horse: The 7th Place Race and Peak Yang", "description": "The Horse is pure freedom in Eastern astrology — fiery, untamable, yet only seventh in the race. Peak Yang, explained.", "thumbnailUrl": ["https://i.ytimg.com/vi/LLpKznDSUBs/hqdefault.jpg"], "uploadDate": "2026-09-11T00:00:00+00:00", "duration": "PT7M20S", "contentUrl": "https://www.youtube.com/watch?v=LLpKznDSUBs", "embedUrl": "https://www.youtube-nocookie.com/embed/LLpKznDSUBs", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How did the Horse finish only seventh in the Great Race?", "acceptedAnswer": {"@type": "Answer", "text": "The Snake had secretly ridden along on the Horse's hoof and sprang a shoreline ambush right before the finish: the startled Horse reared back, lost the decisive instant, and watched the Snake slither into sixth place. Raw speed was outplayed by patience and a hidden trick."}}, {"@type": "Question", "name": "What is the Earthly Branch Wu?", "acceptedAnswer": {"@type": "Answer", "text": "The Horse's slice of the day — the two-hour block from 11:00 AM to 1:00 PM, the moment of absolute solar peak. Noon is \"horse o'clock\": while other animals rest in the heat, the Horse stands alert, embodying radiant, expansive Yang energy."}}, {"@type": "Question", "name": "Why is the 2026 Fire Horse special?", "acceptedAnswer": {"@type": "Answer", "text": "Because each of the five elemental Horses comes once in the 60-year cycle — Water in 2002, Wood in 2014 — and 2026 delivers the Fire Horse: peak yang stacked upon peak yang, the rarest and most incandescent Horse combination the sexagenary clock can produce."}}, {"@type": "Question", "name": "What are the Horse year's luck traditions?", "acceptedAnswer": {"@type": "Answer", "text": "Favorable solar colors — gold, orange, yellow and red — echoing high noon's palette; auspicious numbers 4, 5 and 7; and sunflower talismans, the flower that follows the sun. The Horse's energy is also said to resonate in sun-drenched lands like Brazil, Mexico, Mongolia and South Africa."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/year-of-the-horse/#article", "headline": "Year of the Horse: The 7th Place Race and Peak Yang", "description": "The Horse is pure freedom in Eastern astrology — fiery, untamable, yet only seventh in the race. Peak Yang, explained.", "image": "https://i.ytimg.com/vi/LLpKznDSUBs/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-11", "mainEntityOfPage": "https://eli5.sok.lv/year-of-the-horse/", "about": {"@type": "Thing", "name": "astrology"}, "video": [{"@id": "https://eli5.sok.lv/year-of-the-horse/#video-LLpKznDSUBs"}, {"@id": "https://eli5.sok.lv/year-of-the-horse/#video-xWRJUSFS18M"}], "citation": "https://en.wikipedia.org/wiki/Horse_(zodiac)"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/year-of-the-horse/#video-LLpKznDSUBs", "name": "Year of the Horse: The 7th Place Race and Peak Yang", "description": "The Horse is pure freedom in Eastern astrology — fiery, untamable, yet only seventh in the race. Peak Yang, explained.", "thumbnailUrl": ["https://i.ytimg.com/vi/LLpKznDSUBs/hqdefault.jpg"], "uploadDate": "2026-09-11T07:29:45-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/LLpKznDSUBs", "contentUrl": "https://www.youtube.com/watch?v=LLpKznDSUBs", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M20S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/year-of-the-horse/#video-xWRJUSFS18M", "name": "The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts", "description": "Think you're just a Horse in the Chinese Zodiac? That is actually only HALF of your astrological identity! The full ancient calendar is an interlocking 60-year mechanical gear system called the Sexagenary Cycle. In this", "thumbnailUrl": ["https://i.ytimg.com/vi/xWRJUSFS18M/hqdefault.jpg"], "uploadDate": "2026-09-11T07:21:52-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/xWRJUSFS18M", "contentUrl": "https://www.youtube.com/watch?v=xWRJUSFS18M", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M20S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/year-of-the-horse/#faq", "mainEntity": [{"@type": "Question", "name": "How did the Horse finish only seventh in the Great Race?", "acceptedAnswer": {"@type": "Answer", "text": "The Snake had secretly ridden along on the Horse's hoof and sprang a shoreline ambush right before the finish: the startled Horse reared back, lost the decisive instant, and watched the Snake slither into sixth place. Raw speed was outplayed by patience and a hidden trick."}}, {"@type": "Question", "name": "What is the Earthly Branch Wu?", "acceptedAnswer": {"@type": "Answer", "text": "The Horse's slice of the day — the two-hour block from 11:00 AM to 1:00 PM, the moment of absolute solar peak. Noon is \"horse o'clock\": while other animals rest in the heat, the Horse stands alert, embodying radiant, expansive Yang energy."}}, {"@type": "Question", "name": "Why is the 2026 Fire Horse special?", "acceptedAnswer": {"@type": "Answer", "text": "Because each of the five elemental Horses comes once in the 60-year cycle — Water in 2002, Wood in 2014 — and 2026 delivers the Fire Horse: peak yang stacked upon peak yang, the rarest and most incandescent Horse combination the sexagenary clock can produce."}}, {"@type": "Question", "name": "What are the Horse year's luck traditions?", "acceptedAnswer": {"@type": "Answer", "text": "Favorable solar colors — gold, orange, yellow and red — echoing high noon's palette; auspicious numbers 4, 5 and 7; and sunflower talismans, the flower that follows the sun. The Horse's energy is also said to resonate in sun-drenched lands like Brazil, Mexico, Mongolia and South Africa."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-astrology">Astrology</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Astrology</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Year of the Horse: The 7th Place Race and Peak Yang</h1>
-<p class="sub">Astrology, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>The Horse is pure freedom in Eastern astrology — fiery, untamable, yet only seventh in the race. Peak Yang, explained.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:20</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/LLpKznDSUBs" title="Year of the Horse: The 7th Place Race and Peak Yang" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Year of the Horse: The 7th Place Race and Peak Yang</p>
+<p class="vid-cap"><strong>Explainer:</strong> Year of the Horse: The 7th Place Race and Peak Yang</p>
 </div>
-<details class="short-toggle">
-<summary>In a hurry? Watch the quick version — The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts</summary>
-<div class="vid vid-short">
-<div class="yt-facade" data-vid="xWRJUSFS18M" data-title="The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts" role="button" tabindex="0" aria-label="Play video: The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts" style="background-image:url(https://i.ytimg.com/vi/xWRJUSFS18M/hqdefault.jpg)"><span class="yt-play" aria-hidden="true"></span></div>
-<p class="vid-cap">The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts</p>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts (1:20)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="xWRJUSFS18M" data-title="The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts" role="button" tabindex="0" aria-label="Load Short video: The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts" style="background-image:url(https://i.ytimg.com/vi/xWRJUSFS18M/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/xWRJUSFS18M/hqdefault.jpg" alt="The 60-Year Clock: Why You Only Know Half of Your Chinese Zodiac! 🐎⚙️ #Shorts" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=xWRJUSFS18M" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
 </div>
 </details>
+</div>
 </section>
 
 <article class="card story">
-<p>The Horse is Eastern astrology's picture of pure freedom — fiery, optimistic, untamable, a lightning-fast runner that hates a closed gate. And yet in the zodiac's official standings, this magnificent sprinter holds only seventh place. A champion beaten by a tiny snake? The story of how that happened — and why the Horse still rules the most powerful hour of the day — is the best kind of calendar lore.</p>
-<p>Start with the race everyone remembers. The Horse was galloping brilliantly toward the Jade Emperor's finish line when the shoreline sprang its surprise: the Snake, which had secretly hitched a ride on the Horse's own hoof, suddenly uncoiled — and the startled steed reared back in shock. In that lost instant the Snake slithered across in sixth place, and the fastest runner in the field took seventh. Speed, the calendar seems to say, does not protect you from an ambush you never saw coming.</p>
-<p>But here is the horse's consolation prize, and it is a grand one: High Noon. Each zodiac animal anchors a two-hour slice of the day — and the Horse owns the Earthly Branch Wu, the block from 11:00 AM to 1:00 PM, when the sun stands at its absolute peak of radiant light. While every other creature wilts and naps, the Horse stands alert in the full blaze. Its astrological recipe is pure expansive Yang energy: fierce independence, unstoppable drive, warmth that fills the whole sky.</p>
+<p>The Horse is Eastern astrology&#x27;s picture of pure freedom — fiery, optimistic, untamable, a lightning-fast runner that hates a closed gate. And yet in the zodiac&#x27;s official standings, this magnificent sprinter holds only seventh place. A champion beaten by a tiny snake? The story of how that happened — and why the Horse still rules the most powerful hour of the day — is the best kind of calendar lore.</p>
+<p>Start with the race everyone remembers. The Horse was galloping brilliantly toward the Jade Emperor&#x27;s finish line when the shoreline sprang its surprise: the Snake, which had secretly hitched a ride on the Horse&#x27;s own hoof, suddenly uncoiled — and the startled steed reared back in shock. In that lost instant the Snake slithered across in sixth place, and the fastest runner in the field took seventh. Speed, the calendar seems to say, does not protect you from an ambush you never saw coming.</p>
+<p>But here is the horse&#x27;s consolation prize, and it is a grand one: High Noon. Each zodiac animal anchors a two-hour slice of the day — and the Horse owns the Earthly Branch Wu, the block from 11:00 AM to 1:00 PM, when the sun stands at its absolute peak of radiant light. While every other creature wilts and naps, the Horse stands alert in the full blaze. Its astrological recipe is pure expansive Yang energy: fierce independence, unstoppable drive, warmth that fills the whole sky.</p>
 <p>The 60-year clock then multiplies the Horse by five. Every Horse year carries one of the five elements: 2002 was the Water Horse, 2014 the Wood Horse — and 2026, blazingly rare, is the Fire Horse: the Horse of peak yang stacked on peak yang, the most incandescent combination the sexagenary cycle can produce. Right on schedule, the cycle is about to hand the torch to its most flammable runner.</p>
-<p>Folk tradition even ships a luck toolkit for the year: solar colors — gold, orange, yellow and red, the palette of high noon — auspicious numbers 4, 5 and 7, and sunflower talismans, flowers that literally turn to face the sun the way the Horse faces the sky. The Horse's energetic resonance, the tradition claims, runs strongest in sun-drenched lands: Brazil, Mexico, Mongolia and South Africa.</p>
+<p>Folk tradition even ships a luck toolkit for the year: solar colors — gold, orange, yellow and red, the palette of high noon — auspicious numbers 4, 5 and 7, and sunflower talismans, flowers that literally turn to face the sun the way the Horse faces the sky. The Horse&#x27;s energetic resonance, the tradition claims, runs strongest in sun-drenched lands: Brazil, Mexico, Mongolia and South Africa.</p>
 <p>So the seventh-place finisher turns out to be anything but a loser. Out-schemed once by a patient snake, the Horse still owns the brightest hours, the boldest element, and — this very year — the rarest fire the calendar has to give.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>In the Jade Emperor's Great Race the galloping Horse was startled at the shoreline by the Snake hidden on its hoof — the Snake took sixth place and the shocked sprinter crossed seventh.</li>
+<li>In the Jade Emperor&#x27;s Great Race the galloping Horse was startled at the shoreline by the Snake hidden on its hoof — the Snake took sixth place and the shocked sprinter crossed seventh.</li>
 <li>The Horse rules the Earthly Branch Wu, the High Noon block from 11:00 AM to 1:00 PM: the peak of radiant sunlight and pure expansive Yang — fierce independence and unstoppable drive.</li>
 <li>The 60-year sexagenary cycle builds five elemental Horses — 2002 Water, 2014 Wood, and the blazingly rare 2026 Fire Horse — with solar luck colors (gold, orange, yellow, red), numbers 4, 5, 7 and sunflower talismans attached to the year.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>How did the Horse finish only seventh in the Great Race?</h3>
-<p>The Snake had secretly ridden along on the Horse's hoof and sprang a shoreline ambush right before the finish: the startled Horse reared back, lost the decisive instant, and watched the Snake slither into sixth place. Raw speed was outplayed by patience and a hidden trick.</p>
+<p>The Snake had secretly ridden along on the Horse&#x27;s hoof and sprang a shoreline ambush right before the finish: the startled Horse reared back, lost the decisive instant, and watched the Snake slither into sixth place. Raw speed was outplayed by patience and a hidden trick.</p>
 <h3>What is the Earthly Branch Wu?</h3>
-<p>The Horse's slice of the day — the two-hour block from 11:00 AM to 1:00 PM, the moment of absolute solar peak. Noon is "horse o'clock": while other animals rest in the heat, the Horse stands alert, embodying radiant, expansive Yang energy.</p>
+<p>The Horse&#x27;s slice of the day — the two-hour block from 11:00 AM to 1:00 PM, the moment of absolute solar peak. Noon is &quot;horse o&#x27;clock&quot;: while other animals rest in the heat, the Horse stands alert, embodying radiant, expansive Yang energy.</p>
 <h3>Why is the 2026 Fire Horse special?</h3>
 <p>Because each of the five elemental Horses comes once in the 60-year cycle — Water in 2002, Wood in 2014 — and 2026 delivers the Fire Horse: peak yang stacked upon peak yang, the rarest and most incandescent Horse combination the sexagenary clock can produce.</p>
-<h3>What are the Horse year's luck traditions?</h3>
-<p>Favorable solar colors — gold, orange, yellow and red — echoing high noon's palette; auspicious numbers 4, 5 and 7; and sunflower talismans, the flower that follows the sun. The Horse's energy is also said to resonate in sun-drenched lands like Brazil, Mexico, Mongolia and South Africa.</p>
+<h3>What are the Horse year&#x27;s luck traditions?</h3>
+<p>Favorable solar colors — gold, orange, yellow and red — echoing high noon&#x27;s palette; auspicious numbers 4, 5 and 7; and sunflower talismans, the flower that follows the sun. The Horse&#x27;s energy is also said to resonate in sun-drenched lands like Brazil, Mexico, Mongolia and South Africa.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Horse_(zodiac)" rel="noopener noreferrer">Horse (zodiac) — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=LLpKznDSUBs" rel="noopener noreferrer">https://www.youtube.com/watch?v=LLpKznDSUBs</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=LLpKznDSUBs&amp;list=PLJP9GYIJmreY" rel="noopener noreferrer">Astrology</a> &middot; <a href="https://www.youtube.com/playlist?list=PLJP9GYIJmreY" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://be850.sok.lv/all/">Book850</a>:</strong> <a href="https://be850.sok.lv/all/">Ch 46: All (all)</a> &mdash; <span class="rel-desc">Basic English word #46 &#x27;all&#x27;: The coming came for the say of me; I took it as one; the says of them went with it as one keep of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-12/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-12/">Sky Chapter · Fortifying the Foundation</a> &mdash; <span class="rel-desc">Yesterday’s structural tests revealed where the frame moves; today, quiet precision locks the groundwork into place.</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -166,7 +172,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

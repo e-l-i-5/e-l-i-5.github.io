@@ -41,6 +41,7 @@ main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
 h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
 .sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
 .badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
 .tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
 .tldr strong{color:var(--accent-2);margin-right:.35rem}
 .card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
@@ -54,10 +55,23 @@ details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95re
 ul.short{margin:.4rem 0;padding-left:1.2rem}
 ul.short li{margin:.4rem 0}
 .watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
-.vid{margin:0 0 1.25rem}
+.vid{margin:0 0 1.15rem}
 .vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
+.vid-short{text-align:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
+.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
 a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
 a:hover{color:var(--accent-2)}
 .btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
@@ -69,30 +83,37 @@ a:hover{color:var(--accent-2)}
 footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Vanished Medieval Realm Europe Fought Over for 500 Years", "description": "Discover Livonia, the medieval Baltic powerhouse and historical treehouse that vanished after centuries of war.", "image": "https://i.ytimg.com/vi/tWfbAXLkH68/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-09", "mainEntityOfPage": "https://eli5.sok.lv/country-europe-fought-over-500-years/", "about": {"@type": "Thing", "name": "history"}, "citation": "https://en.wikipedia.org/wiki/Livonia"}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Vanished Medieval Realm Europe Fought Over for 500 Years", "description": "Discover Livonia, the medieval Baltic powerhouse and historical treehouse that vanished after centuries of war.", "thumbnailUrl": ["https://i.ytimg.com/vi/tWfbAXLkH68/hqdefault.jpg"], "uploadDate": "2026-11-09 07:24:24-08:00", "duration": "PT5M4S", "contentUrl": "https://www.youtube.com/watch?v=tWfbAXLkH68", "embedUrl": "https://www.youtube-nocookie.com/embed/tWfbAXLkH68", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What was Livonia?", "acceptedAnswer": {"@type": "Answer", "text": "Livonia is a historical region located on the present-day lands of Latvia and Estonia, named after the native Livonians. During the Middle Ages, it grew into a powerful and wealthy trading hub that attracted foreign conquerors."}}, {"@type": "Question", "name": "Why did everyone fight over Livonia?", "acceptedAnswer": {"@type": "Answer", "text": "The region sat on prime Baltic real estate containing the richest sea-trading routes of the era. Its economic value and strategic location made it an irresistible target for neighboring powers like Russia, Sweden, Denmark, and Poland-Lithuania."}}, {"@type": "Question", "name": "What happened to Livonia in the end?", "acceptedAnswer": {"@type": "Answer", "text": "After a devastating 25-year conflict known as the Livonian War starting in 1558, the territory was carved up and ruled by various foreign empires. In 1918, the old realm vanished entirely when the land was reorganized into the independent nations of Estonia and Latvia."}}]}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Richest Medieval Country That Completely Vanished From Maps", "description": "Discover Livonia, the medieval Baltic superpower that vanished from maps after centuries of invasions.", "thumbnailUrl": ["https://i.ytimg.com/vi/WRRw6nln86g/hqdefault.jpg"], "uploadDate": "2026-11-10 01:11:05-08:00", "duration": "PT4M32S", "contentUrl": "https://www.youtube.com/watch?v=WRRw6nln86g", "embedUrl": "https://www.youtube-nocookie.com/embed/WRRw6nln86g", "publisher": {"@type": "Organization", "name": "KraSer"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/country-europe-fought-over-500-years/#article", "headline": "The Vanished Medieval Realm Europe Fought Over for 500 Years", "description": "Discover Livonia, the medieval Baltic powerhouse and historical treehouse that vanished after centuries of war.", "image": "https://i.ytimg.com/vi/tWfbAXLkH68/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-09", "mainEntityOfPage": "https://eli5.sok.lv/country-europe-fought-over-500-years/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/country-europe-fought-over-500-years/#video-tWfbAXLkH68"}, {"@id": "https://eli5.sok.lv/country-europe-fought-over-500-years/#video-WRRw6nln86g"}, {"@id": "https://eli5.sok.lv/country-europe-fought-over-500-years/#video-dXzH2-kE7n4"}], "citation": "https://en.wikipedia.org/wiki/Livonia"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/country-europe-fought-over-500-years/#video-tWfbAXLkH68", "name": "The Vanished Medieval Realm Europe Fought Over for 500 Years", "description": "Discover Livonia, the medieval Baltic powerhouse and historical treehouse that vanished after centuries of war.", "thumbnailUrl": ["https://i.ytimg.com/vi/tWfbAXLkH68/hqdefault.jpg"], "uploadDate": "2026-11-09T07:24:24-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/tWfbAXLkH68", "contentUrl": "https://www.youtube.com/watch?v=tWfbAXLkH68", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT5M4S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/country-europe-fought-over-500-years/#video-WRRw6nln86g", "name": "The Richest Medieval Country That Completely Vanished From Maps", "description": "Discover Livonia, the medieval Baltic superpower that vanished from maps after centuries of invasions.", "thumbnailUrl": ["https://i.ytimg.com/vi/WRRw6nln86g/hqdefault.jpg"], "uploadDate": "2026-11-10T01:11:05-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/WRRw6nln86g", "contentUrl": "https://www.youtube.com/watch?v=WRRw6nln86g", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT4M32S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/country-europe-fought-over-500-years/#video-dXzH2-kE7n4", "name": "The Super-Rich Country That Disappeared and Split in Two!", "description": "Ever wonder how a massive, wealthy country can completely vanish from world maps? 🏰🗺️💥 Hundreds of years ago, a medieval realm controlled the richest sea-trading routes in Northern Europe: LIVONIA! It dominated the entire Baltic coast, but its treasure chest m", "thumbnailUrl": ["https://i.ytimg.com/vi/dXzH2-kE7n4/hqdefault.jpg"], "uploadDate": "2026-11-09T07:20:30-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/dXzH2-kE7n4", "contentUrl": "https://www.youtube.com/watch?v=dXzH2-kE7n4", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M14S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/country-europe-fought-over-500-years/#faq", "mainEntity": [{"@type": "Question", "name": "What was Livonia?", "acceptedAnswer": {"@type": "Answer", "text": "Livonia is a historical region located on the present-day lands of Latvia and Estonia, named after the native Livonians. During the Middle Ages, it grew into a powerful and wealthy trading hub that attracted foreign conquerors."}}, {"@type": "Question", "name": "Why did everyone fight over Livonia?", "acceptedAnswer": {"@type": "Answer", "text": "The region sat on prime Baltic real estate containing the richest sea-trading routes of the era. Its economic value and strategic location made it an irresistible target for neighboring powers like Russia, Sweden, Denmark, and Poland-Lithuania."}}, {"@type": "Question", "name": "What happened to Livonia in the end?", "acceptedAnswer": {"@type": "Answer", "text": "After a devastating 25-year conflict known as the Livonian War starting in 1558, the territory was carved up and ruled by various foreign empires. In 1918, the old realm vanished entirely when the land was reorganized into the independent nations of Estonia and Latvia."}}]}]}
 </script>
 </head>
 <body>
 <main>
 <nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
-<span class="badge">ELI5 &middot; History &amp; society</span>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Vanished Medieval Realm Europe Fought Over for 500 Years</h1>
 <div class="tldr"><strong>TL;DR</strong>Discover Livonia, the medieval Baltic powerhouse and historical treehouse that vanished after centuries of war.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 5:05</span></h2>
 <div class="vid vid-full">
 <iframe src="https://www.youtube-nocookie.com/embed/tWfbAXLkH68" title="The Vanished Medieval Realm Europe Fought Over for 500 Years" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Vanished Medieval Realm Europe Fought Over for 500 Years</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Vanished Medieval Realm Europe Fought Over for 500 Years</p>
+</div>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> The Richest Medieval Country That Completely Vanished From Maps (4:32)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="WRRw6nln86g" data-title="The Richest Medieval Country That Completely Vanished From Maps" role="button" tabindex="0" aria-label="Load Explainer video: The Richest Medieval Country That Completely Vanished From Maps" style="background-image:url(https://i.ytimg.com/vi/WRRw6nln86g/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/WRRw6nln86g/hqdefault.jpg" alt="The Richest Medieval Country That Completely Vanished From Maps" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=WRRw6nln86g" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The Super-Rich Country That Disappeared and Split in Two! (1:14)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="dXzH2-kE7n4" data-title="The Super-Rich Country That Disappeared and Split in Two!" role="button" tabindex="0" aria-label="Load Short video: The Super-Rich Country That Disappeared and Split in Two!" style="background-image:url(https://i.ytimg.com/vi/dXzH2-kE7n4/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/dXzH2-kE7n4/hqdefault.jpg" alt="The Super-Rich Country That Disappeared and Split in Two!" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=dXzH2-kE7n4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
 </div>
 </section>
 
@@ -128,24 +149,16 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
 
 <p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=tWfbAXLkH68&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
-<section class="card video-cluster" id="video-cluster">
-<h2>Companion Videos &amp; Cluster</h2>
-<p><strong>Companion ELI5 Story:</strong> <a href="https://eli5.sok.lv/richest-medieval-country-completely-vanished/">The Richest Medieval Country That Completely Vanished From Maps</a></p>
-<details class="vid"><summary>Watch companion video: The Richest Medieval Country That Completely Vanished From Maps</summary><div class="vid vid-full" style="margin-top:.75rem"><iframe src="https://www.youtube-nocookie.com/embed/WRRw6nln86g" title="The Richest Medieval Country That Completely Vanished From Maps" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></details>
-<details class="vid"><summary>Quick Short (60s): How the USSR Moved Over 1,500 Factories East to Save Its Tanks in 1941!</summary><div class="vid vid-short" style="margin-top:.75rem"><iframe src="https://www.youtube-nocookie.com/embed/IJEdGHfG2uI" title="How the USSR Moved Over 1,500 Factories East to Save Its Tanks in 1941!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></details>
-</section>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/why/">Book850</a>:</strong> <a href="https://be850.sok.lv/why/">Ch 71: Why (why)</a> &mdash; <span class="rel-desc">Basic English word #71 &#x27;why&#x27;: The why says: every say is on a from, and the why says the from under the from of it. The who came...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-12-02/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-02/">Chapter 8 · The Guardrail Held</a> &mdash; <span class="rel-desc">Paper Sky chapter 8, refreshed at 08:05 UTC: real snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT with no...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://vita.sok.lv/weekly/2026-12-10-vitamin-e/">Vita</a>:</strong> <a href="https://vita.sok.lv/weekly/2026-12-10-vitamin-e/">Vitamin E — Molecular bodyguard of the cell membrane bilayer</a> &mdash; <span class="rel-desc">Vita note 10: Fat-soluble antioxidant families safeguarding lipid structures, backed by NIH ODS, EFSA, and Europe PMC data — no...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-03/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-03/">Words Traveling Between Towns</a> &mdash; <span class="rel-desc">Learn Latvian possession with &#x27;Man ir...&#x27;, modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station.</span></li><li><strong><a href="https://be850.sok.lv/then/">Book850</a>:</strong> <a href="https://be850.sok.lv/then/">Ch 81: Then (then)</a> &mdash; <span class="rel-desc">Basic English word #81 &#x27;then&#x27;: The then says: one go goes, and one go comes after it — the then is the say of the goes one after...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -161,6 +174,7 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
   }
 })();
 </script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

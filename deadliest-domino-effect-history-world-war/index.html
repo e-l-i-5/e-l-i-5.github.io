@@ -41,6 +41,7 @@ main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
 h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
 .sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
 .badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
 .tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
 .tldr strong{color:var(--accent-2);margin-right:.35rem}
 .card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
@@ -54,10 +55,23 @@ details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95re
 ul.short{margin:.4rem 0;padding-left:1.2rem}
 ul.short li{margin:.4rem 0}
 .watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
-.vid{margin:0 0 1.25rem}
+.vid{margin:0 0 1.15rem}
 .vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
+.vid-short{text-align:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
+.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
 a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
 a:hover{color:var(--accent-2)}
 .btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
@@ -69,30 +83,37 @@ a:hover{color:var(--accent-2)}
 footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Deadliest Domino Effect: How One Spark Ignited World War I", "description": "Discover how a single spark in 1914 ignited a global chain reaction, reshaping empires and the modern world through the lens of WWI.", "image": "https://i.ytimg.com/vi/Ojqn3oTOQyw/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-14", "mainEntityOfPage": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/", "about": {"@type": "Thing", "name": "history"}, "citation": "https://en.wikipedia.org/wiki/World_War_I"}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Deadliest Domino Effect: How One Spark Ignited World War I", "description": "Discover how a single spark in 1914 ignited a global chain reaction, reshaping empires and the modern world through the lens of WWI.", "thumbnailUrl": ["https://i.ytimg.com/vi/Ojqn3oTOQyw/hqdefault.jpg"], "uploadDate": "2026-11-14 06:55:37-08:00", "duration": "PT9M39S", "contentUrl": "https://www.youtube.com/watch?v=Ojqn3oTOQyw", "embedUrl": "https://www.youtube-nocookie.com/embed/Ojqn3oTOQyw", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did a small assassination lead to a global war?", "acceptedAnswer": {"@type": "Answer", "text": "Because of a web of secret alliances, countries had promised to defend each other if attacked. When one nation declared war, its allies were obligated to join in, turning a local dispute into a massive, multi-country conflict almost overnight."}}, {"@type": "Question", "name": "What made World War I different from previous wars?", "acceptedAnswer": {"@type": "Answer", "text": "It was the first major conflict to fully utilize the power of the Industrial Revolution for killing. The introduction of machine guns, artillery, and chemical weapons meant that defensive positions like trenches became nearly impossible to break, leading to years of stalemate and massive casualties."}}, {"@type": "Question", "name": "How did the war change the world afterward?", "acceptedAnswer": {"@type": "Answer", "text": "The war led to the fall of four major empires and forced a total redraw of international borders. It also left behind a legacy of trauma and instability that fundamentally shifted how global politics were handled in the 20th century."}}]}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "How Invisible Strings and Secret Alliances Triggered World War I", "description": "Discover how secret defense alliances and a single tragic spark in Sarajevo triggered a devastating global conflict across Europe.", "thumbnailUrl": ["https://i.ytimg.com/vi/srW9ymEfsXo/hqdefault.jpg"], "uploadDate": "2026-11-15 12:10:45-08:00", "duration": "PT5M10S", "contentUrl": "https://www.youtube.com/watch?v=srW9ymEfsXo", "embedUrl": "https://www.youtube-nocookie.com/embed/srW9ymEfsXo", "publisher": {"@type": "Organization", "name": "KraSer"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/#article", "headline": "The Deadliest Domino Effect: How One Spark Ignited World War I", "description": "Discover how a single spark in 1914 ignited a global chain reaction, reshaping empires and the modern world through the lens of WWI.", "image": "https://i.ytimg.com/vi/Ojqn3oTOQyw/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-14", "mainEntityOfPage": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/#video-Ojqn3oTOQyw"}, {"@id": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/#video-srW9ymEfsXo"}, {"@id": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/#video-_O79j2vO3vc"}], "citation": "https://en.wikipedia.org/wiki/World_War_I"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/#video-Ojqn3oTOQyw", "name": "The Deadliest Domino Effect: How One Spark Ignited World War I", "description": "Discover how a single spark in 1914 ignited a global chain reaction, reshaping empires and the modern world through the lens of WWI.", "thumbnailUrl": ["https://i.ytimg.com/vi/Ojqn3oTOQyw/hqdefault.jpg"], "uploadDate": "2026-11-14T06:55:37-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/Ojqn3oTOQyw", "contentUrl": "https://www.youtube.com/watch?v=Ojqn3oTOQyw", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT9M39S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/#video-srW9ymEfsXo", "name": "How Invisible Strings and Secret Alliances Triggered World War I", "description": "Discover how secret defense alliances and a single tragic spark in Sarajevo triggered a devastating global conflict across Europe.", "thumbnailUrl": ["https://i.ytimg.com/vi/srW9ymEfsXo/hqdefault.jpg"], "uploadDate": "2026-11-15T12:10:45-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/srW9ymEfsXo", "contentUrl": "https://www.youtube.com/watch?v=srW9ymEfsXo", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT5M10S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/#video-_O79j2vO3vc", "name": "The Secret Domino Effect That Triggered World War I (Explained in 85 Seconds)", "description": "Imagine a group of friends who all promise: \"If someone hits you, I’ll hit them back!\" Sounds like a smart way to stop fights, right? In 1914, Europe tried this exact rule with giant empires—and accidentally set off the biggest chain reaction in human history.", "thumbnailUrl": ["https://i.ytimg.com/vi/_O79j2vO3vc/hqdefault.jpg"], "uploadDate": "2026-11-14T06:52:08-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/_O79j2vO3vc", "contentUrl": "https://www.youtube.com/watch?v=_O79j2vO3vc", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M26S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/deadliest-domino-effect-history-world-war/#faq", "mainEntity": [{"@type": "Question", "name": "Why did a small assassination lead to a global war?", "acceptedAnswer": {"@type": "Answer", "text": "Because of a web of secret alliances, countries had promised to defend each other if attacked. When one nation declared war, its allies were obligated to join in, turning a local dispute into a massive, multi-country conflict almost overnight."}}, {"@type": "Question", "name": "What made World War I different from previous wars?", "acceptedAnswer": {"@type": "Answer", "text": "It was the first major conflict to fully utilize the power of the Industrial Revolution for killing. The introduction of machine guns, artillery, and chemical weapons meant that defensive positions like trenches became nearly impossible to break, leading to years of stalemate and massive casualties."}}, {"@type": "Question", "name": "How did the war change the world afterward?", "acceptedAnswer": {"@type": "Answer", "text": "The war led to the fall of four major empires and forced a total redraw of international borders. It also left behind a legacy of trauma and instability that fundamentally shifted how global politics were handled in the 20th century."}}]}]}
 </script>
 </head>
 <body>
 <main>
 <nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
-<span class="badge">ELI5 &middot; History &amp; society</span>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Deadliest Domino Effect: How One Spark Ignited World War I</h1>
 <div class="tldr"><strong>TL;DR</strong>Discover how a single spark in 1914 ignited a global chain reaction, reshaping empires and the modern world through the lens of WWI.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 9:40</span></h2>
 <div class="vid vid-full">
 <iframe src="https://www.youtube-nocookie.com/embed/Ojqn3oTOQyw" title="The Deadliest Domino Effect: How One Spark Ignited World War I" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Deadliest Domino Effect: How One Spark Ignited World War I</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Deadliest Domino Effect: How One Spark Ignited World War I</p>
+</div>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> How Invisible Strings and Secret Alliances Triggered World War I (5:10)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="srW9ymEfsXo" data-title="How Invisible Strings and Secret Alliances Triggered World War I" role="button" tabindex="0" aria-label="Load Explainer video: How Invisible Strings and Secret Alliances Triggered World War I" style="background-image:url(https://i.ytimg.com/vi/srW9ymEfsXo/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/srW9ymEfsXo/hqdefault.jpg" alt="How Invisible Strings and Secret Alliances Triggered World War I" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=srW9ymEfsXo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The Secret Domino Effect That Triggered World War I (Explained in 85 Seconds) (1:26)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="_O79j2vO3vc" data-title="The Secret Domino Effect That Triggered World War I (Explained in 85 Seconds)" role="button" tabindex="0" aria-label="Load Short video: The Secret Domino Effect That Triggered World War I (Explained in 85 Seconds)" style="background-image:url(https://i.ytimg.com/vi/_O79j2vO3vc/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/_O79j2vO3vc/hqdefault.jpg" alt="The Secret Domino Effect That Triggered World War I (Explained in 85 Seconds)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=_O79j2vO3vc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
 </div>
 </section>
 
@@ -129,24 +150,16 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
 
 <p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=Ojqn3oTOQyw&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
-<section class="card video-cluster" id="video-cluster">
-<h2>Companion Videos &amp; Cluster</h2>
-<p><strong>Companion ELI5 Story:</strong> <a href="https://eli5.sok.lv/invisible-strings-triggered-world-war-i/">How Invisible Strings and Secret Alliances Triggered World War I</a></p>
-<details class="vid"><summary>Watch companion video: How Invisible Strings and Secret Alliances Triggered World War I</summary><div class="vid vid-full" style="margin-top:.75rem"><iframe src="https://www.youtube-nocookie.com/embed/srW9ymEfsXo" title="How Invisible Strings and Secret Alliances Triggered World War I" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></details>
-<details class="vid"><summary>Quick Short (60s): The Secret Domino Effect That Triggered World War I (Explained in 85 Seconds)</summary><div class="vid vid-short" style="margin-top:.75rem"><iframe src="https://www.youtube-nocookie.com/embed/_O79j2vO3vc" title="The Secret Domino Effect That Triggered World War I (Explained in 85 Seconds)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></details>
-</section>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-11/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-11/">The Architecture of Endurance: Pausing Before the Spark Sparks</a> &mdash; <span class="rel-desc">From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today&#x27;s Tarot reading explores endurance.</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-11/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-11/">Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks</a> &mdash; <span class="rel-desc">A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations.</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-11/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-11/">The Architecture of Endurance: Pausing Before the Spark Sparks</a> &mdash; <span class="rel-desc">From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today&#x27;s Tarot reading explores endurance.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -162,6 +175,7 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
   }
 })();
 </script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

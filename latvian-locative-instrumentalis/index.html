@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -21,11 +21,11 @@
   gtag('config', 'G-TJ0Y7GCCC3');
 </script>
 <title>Space and Tools: How to Avoid Getting Lost in Grammar?</title>
-<meta name="description" content="Every adventure game gives you two things before the open world: a map and a set of equipment.">
+<meta name="description" content="Every adventure game gives you two things before the open world: a map and a set of equipment. The anime guide does the same — Level 3 is where you">
 <link rel="canonical" href="https://eli5.sok.lv/latvian-locative-instrumentalis/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Space and Tools: How to Avoid Getting Lost in Grammar?">
-<meta property="og:description" content="Every adventure game gives you two things before the open world: a map and a set of equipment.">
+<meta property="og:description" content="Every adventure game gives you two things before the open world: a map and a set of equipment. The anime guide does the same — Level 3 is where you">
 <meta property="og:url" content="https://eli5.sok.lv/latvian-locative-instrumentalis/">
 <meta property="og:site_name" content="ELI5">
 <meta property="og:image" content="https://i.ytimg.com/vi/DN0Dy2htE_8/hqdefault.jpg">
@@ -34,116 +34,119 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Space and Tools: How to Avoid Getting Lost in Grammar?", "description": "Every adventure game gives you two things before the open world: a map and a set of equipment.", "image": "https://i.ytimg.com/vi/DN0Dy2htE_8/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-04-16", "mainEntityOfPage": "https://eli5.sok.lv/latvian-locative-instrumentalis/", "about": {"@type": "Thing", "name": "language"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Space and Tools: How to Avoid Getting Lost in Grammar?", "description": "Every adventure game gives you two things before the open world: a map and a set of equipment.", "thumbnailUrl": ["https://i.ytimg.com/vi/DN0Dy2htE_8/hqdefault.jpg"], "uploadDate": "2026-04-16T00:00:00+00:00", "duration": "PT4M30S", "contentUrl": "https://www.youtube.com/watch?v=DN0Dy2htE_8", "embedUrl": "https://www.youtube-nocookie.com/embed/DN0Dy2htE_8", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Locative case do in Latvian?", "acceptedAnswer": {"@type": "Answer", "text": "It answers \"Where?\" and \"In what?\" — it expresses being within a place, like a personal navigator built into the word. The episode calls this \"the magic of being within.\""}}, {"@type": "Question", "name": "Why are the Locative endings long?", "acceptedAnswer": {"@type": "Answer", "text": "All the endings in the Locative are drawn out into long vowels — ā, ē, ī, ū. The macron rules over space here: you hold the sound longer while the word tells you where you are."}}, {"@type": "Question", "name": "How is the Instrumental case used?", "acceptedAnswer": {"@type": "Answer", "text": "Through the preposition \"ar\": it answers \"With what? With whom?\" and equips your sentence with tools, weapons and companions for the quest."}}, {"@type": "Question", "name": "Why is the Instrumental called a \"master of disguise\"?", "acceptedAnswer": {"@type": "Answer", "text": "Its forms look very similar to endings of other, already-familiar cases, and in real speech the case shapes merge. Once you notice the pattern, the disguise stops being a trap and becomes a shortcut."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/latvian-locative-instrumentalis/#article", "headline": "Space and Tools: How to Avoid Getting Lost in Grammar?", "description": "Every adventure game gives you two things before the open world: a map and a set of equipment. The anime guide does the same — Level 3 is where you", "image": "https://i.ytimg.com/vi/DN0Dy2htE_8/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-04-16", "mainEntityOfPage": "https://eli5.sok.lv/latvian-locative-instrumentalis/", "about": {"@type": "Thing", "name": "language"}, "video": [{"@id": "https://eli5.sok.lv/latvian-locative-instrumentalis/#video-DN0Dy2htE_8"}], "citation": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%82%D1%8B%D1%88%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D0%B0%D0%B4%D0%B5%D0%B6%D0%B8"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/latvian-locative-instrumentalis/#video-DN0Dy2htE_8", "name": "Space and Tools: How to Avoid Getting Lost in Grammar?", "description": "Every adventure game gives you two things before the open world: a map and a set of equipment.", "thumbnailUrl": ["https://i.ytimg.com/vi/DN0Dy2htE_8/hqdefault.jpg"], "uploadDate": "2026-04-16T12:34:33-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/DN0Dy2htE_8", "contentUrl": "https://www.youtube.com/watch?v=DN0Dy2htE_8", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT4M30S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/latvian-locative-instrumentalis/#faq", "mainEntity": [{"@type": "Question", "name": "What does the Locative case do in Latvian?", "acceptedAnswer": {"@type": "Answer", "text": "It answers \"Where?\" and \"In what?\" — it expresses being within a place, like a personal navigator built into the word. The episode calls this \"the magic of being within.\""}}, {"@type": "Question", "name": "Why are the Locative endings long?", "acceptedAnswer": {"@type": "Answer", "text": "All the endings in the Locative are drawn out into long vowels — ā, ē, ī, ū. The macron rules over space here: you hold the sound longer while the word tells you where you are."}}, {"@type": "Question", "name": "How is the Instrumental case used?", "acceptedAnswer": {"@type": "Answer", "text": "Through the preposition \"ar\": it answers \"With what? With whom?\" and equips your sentence with tools, weapons and companions for the quest."}}, {"@type": "Question", "name": "Why is the Instrumental called a \"master of disguise\"?", "acceptedAnswer": {"@type": "Answer", "text": "Its forms look very similar to endings of other, already-familiar cases, and in real speech the case shapes merge. Once you notice the pattern, the disguise stops being a trap and becomes a shortcut."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-language">Language</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-language">Language</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; Language</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Space and Tools: How to Avoid Getting Lost in Grammar?</h1>
-<p class="sub">Linguistics, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Every adventure game gives you two things before the open world: a map and a set of equipment. The anime guide does the same — Level 3 is where you</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 4:29</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/DN0Dy2htE_8" title="Space and Tools: How to Avoid Getting Lost in Grammar?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Space and Tools: How to Avoid Getting Lost in Grammar?</p>
+<p class="vid-cap"><strong>Explainer:</strong> Space and Tools: How to Avoid Getting Lost in Grammar?</p>
 </div>
-
 </section>
 
 <article class="card story">
 <p>Every adventure game gives you two things before the open world: a map and a set of equipment. The anime guide does the same — Level 3 is where you finalize your inventory, because Latvian packs both the map and the tools into its grammar. Two practical cases take care of it: the Locative for your inner navigator, and the Instrumentalis for your arsenal.</p>
-<p>The navigator is Lokatīvs, the Locative case. It answers the question "Where?" — or more precisely, "In what? Where within?" When your hero walks into a forest, the forest changes its ending, and suddenly the word itself carries the compass heading. The magic of this case hides in its endings: they are drawn out, stretched into long vowels — ā, ē, ī, ū. The macron you already know from pronunciation takes command of space here, so you literally hold the sound longer while you say where you are. The episode trains it with a transformation table: from forest to market, one row after another, until the navigator answers without hesitation.</p>
-<p>The arsenal is Instrumentalis, the Instrumental case. It answers "How? With what? With whom?" — everything you complete your quest with. Its main rule is a partnership: this case works through the preposition "ar". Say "ar" plus the right form, and your hero is holding the sword, riding with the ally, opening the door with the key.</p>
+<p>The navigator is Lokatīvs, the Locative case. It answers the question &quot;Where?&quot; — or more precisely, &quot;In what? Where within?&quot; When your hero walks into a forest, the forest changes its ending, and suddenly the word itself carries the compass heading. The magic of this case hides in its endings: they are drawn out, stretched into long vowels — ā, ē, ī, ū. The macron you already know from pronunciation takes command of space here, so you literally hold the sound longer while you say where you are. The episode trains it with a transformation table: from forest to market, one row after another, until the navigator answers without hesitation.</p>
+<p>The arsenal is Instrumentalis, the Instrumental case. It answers &quot;How? With what? With whom?&quot; — everything you complete your quest with. Its main rule is a partnership: this case works through the preposition &quot;ar&quot;. Say &quot;ar&quot; plus the right form, and your hero is holding the sword, riding with the ally, opening the door with the key.</p>
 <p>But there is a trick, and the episode names it honestly: the Instrumentalis is a master of disguise. Its shapes look suspiciously similar to other cases you already know — familiar endings reappear on the instrument. The life hack for the player: watch how the case forms merge in real speech, and let the similarity work for you instead of tripping you. You are not learning a new ending from zero; you are recognizing an old one in new armor.</p>
-<p>With both tools equipped — coordinates from the Locative, gear from the Instrumentalis with "ar" — the hero stands fully prepared: 100% ready for adventure, the doors of the open world unlocked. And with that, Season 3 of the guide rolls its credits. The map and the inventory are done; the remaining cases of Latvian will be the next season's journey, and the episode leaves the trailhead open: which of the seven cases will feel the most magical to you?</p>
+<p>With both tools equipped — coordinates from the Locative, gear from the Instrumentalis with &quot;ar&quot; — the hero stands fully prepared: 100% ready for adventure, the doors of the open world unlocked. And with that, Season 3 of the guide rolls its credits. The map and the inventory are done; the remaining cases of Latvian will be the next season&#x27;s journey, and the episode leaves the trailhead open: which of the seven cases will feel the most magical to you?</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>Level 3 of the Latvian anime guide covers the two most practical cases: the Locative (Lokatīvs) as your navigator and the Instrumentalis (Instrumentalis) as your equipment.</li>
-<li>Locative answers "Where? In what?" and its endings are stretched long vowels (ā, ē, ī, ū) — macron power over space; Instrumentalis answers "With what? With whom?" and works through the preposition "ar".</li>
-<li>The Instrumentalis is a "master of disguise" — its forms resemble other familiar cases and merge in speech — and with both cases learned the hero is 100% ready for the open world, closing Season 3.</li>
+<li>Locative answers &quot;Where? In what?&quot; and its endings are stretched long vowels (ā, ē, ī, ū) — macron power over space; Instrumentalis answers &quot;With what? With whom?&quot; and works through the preposition &quot;ar&quot;.</li>
+<li>The Instrumentalis is a &quot;master of disguise&quot; — its forms resemble other familiar cases and merge in speech — and with both cases learned the hero is 100% ready for the open world, closing Season 3.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What does the Locative case do in Latvian?</h3>
-<p>It answers "Where?" and "In what?" — it expresses being within a place, like a personal navigator built into the word. The episode calls this "the magic of being within."</p>
+<p>It answers &quot;Where?&quot; and &quot;In what?&quot; — it expresses being within a place, like a personal navigator built into the word. The episode calls this &quot;the magic of being within.&quot;</p>
 <h3>Why are the Locative endings long?</h3>
 <p>All the endings in the Locative are drawn out into long vowels — ā, ē, ī, ū. The macron rules over space here: you hold the sound longer while the word tells you where you are.</p>
 <h3>How is the Instrumental case used?</h3>
-<p>Through the preposition "ar": it answers "With what? With whom?" and equips your sentence with tools, weapons and companions for the quest.</p>
-<h3>Why is the Instrumental called a "master of disguise"?</h3>
+<p>Through the preposition &quot;ar&quot;: it answers &quot;With what? With whom?&quot; and equips your sentence with tools, weapons and companions for the quest.</p>
+<h3>Why is the Instrumental called a &quot;master of disguise&quot;?</h3>
 <p>Its forms look very similar to endings of other, already-familiar cases, and in real speech the case shapes merge. Once you notice the pattern, the disguise stops being a trap and becomes a shortcut.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%82%D1%8B%D1%88%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D0%B0%D0%B4%D0%B5%D0%B6%D0%B8" rel="noopener noreferrer">Латышские падежи — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=DN0Dy2htE_8" rel="noopener noreferrer">https://www.youtube.com/watch?v=DN0Dy2htE_8</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=DN0Dy2htE_8&amp;list=PLOH8_UQYhZbVHuOBDUHSyyIvCVxBfIhNM" rel="noopener noreferrer">Latvian Language</a> &middot; <a href="https://www.youtube.com/playlist?list=PLOH8_UQYhZbVHuOBDUHSyyIvCVxBfIhNM" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/why/">Book850</a>:</strong> <a href="https://be850.sok.lv/why/">Ch 71: Why (why)</a> &mdash; <span class="rel-desc">Basic English word #71 &#x27;why&#x27;: The why says: every say is on a from, and the why says the from under the from of it. The who came...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-02/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-02/">Seven Pockets and One Task</a> &mdash; <span class="rel-desc">Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-07/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-07/">Sky Chapter · The Long Horizon</a> &mdash; <span class="rel-desc">Moving from yesterday&#x27;s frantic system alerts, today demands a strategic zoom-out to map the contours of long-range survival.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -159,7 +162,6 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

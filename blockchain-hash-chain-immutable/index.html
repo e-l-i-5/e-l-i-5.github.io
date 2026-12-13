@@ -3,165 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
-     everything denied by default — no analytics cookies before an explicit opt-in. -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied',
-    ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500});
-</script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJ0Y7GCCC3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-TJ0Y7GCCC3');
-</script>
-<title>Why Hackers Cannot Rewrite a Blockchain</title>
-<meta name="description" content="Digital money with no central bank faces an obvious attack: grab the ledger and edit it -- erase your payment">
-<link rel="canonical" href="https://eli5.sok.lv/blockchain-hash-chain-immutable/">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Why Hackers Cannot Rewrite a Blockchain">
-<meta property="og:description" content="Digital money with no central bank faces an obvious attack: grab the ledger and edit it -- erase your payment">
-<meta property="og:url" content="https://eli5.sok.lv/blockchain-hash-chain-immutable/">
-<meta property="og:site_name" content="ELI5">
-<meta property="og:image" content="https://i.ytimg.com/vi/UgfZjedd-04/hqdefault.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<title>Cryptocurrency Explained Like You&#x27;re 5: The Magic Transparent Notebook! (Moved)</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://eli5.sok.lv/cryptocurrency-explained/">
+<meta http-equiv="refresh" content="0; url=https://eli5.sok.lv/cryptocurrency-explained/">
+<meta property="og:url" content="https://eli5.sok.lv/cryptocurrency-explained/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#121016">
-<link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
-.vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
-.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
-#ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+:root{--bg:#121016;--card:#1C1824;--fg:#F1F5F9;--mut:#94A3B8;--bdr:#322B42;--acc:#FB7185}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);padding:3rem 1.25rem}
+main{max-width:42rem;margin:0 auto;background:var(--card);border:1px solid var(--bdr);border-radius:14px;padding:1.5rem}
+a{color:var(--acc)}
 </style>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Why Hackers Cannot Rewrite a Blockchain", "description": "Digital money with no central bank faces an obvious attack: grab the ledger and edit it -- erase your payment", "image": "https://i.ytimg.com/vi/UgfZjedd-04/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-08-18", "mainEntityOfPage": "https://eli5.sok.lv/blockchain-hash-chain-immutable/", "about": {"@type": "Thing", "name": "tech"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Why Hackers Cannot Rewrite a Blockchain", "description": "Digital money with no central bank faces an obvious attack: grab the ledger and edit it -- erase your payment", "thumbnailUrl": ["https://i.ytimg.com/vi/UgfZjedd-04/hqdefault.jpg"], "uploadDate": "2026-08-18T00:00:00+00:00", "duration": "PT1M6S", "contentUrl": "https://www.youtube.com/watch?v=UgfZjedd-04", "embedUrl": "https://www.youtube-nocookie.com/embed/UgfZjedd-04", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What exactly is a hash in a blockchain?", "acceptedAnswer": {"@type": "Answer", "text": "A fingerprint produced by a math formula: feed it a block's contents and it outputs a fixed code, and any change to the contents -- even one character -- produces a totally different code, making edits detectable."}}, {"@type": "Question", "name": "Why does changing an old block break the whole chain?", "acceptedAnswer": {"@type": "Answer", "text": "Because each later block stores the previous block's hash; once the old block's hash changes, every following link mismatches, and the network sees a continuous crack from the tamper point to the tip."}}, {"@type": "Question", "name": "Doesn't a hacker just recompute the hashes after editing?", "acceptedAnswer": {"@type": "Answer", "text": "They would have to recompute the seals for every block after the edit and outpace the whole network adding honest blocks -- which is the economics that keeps the immutable history intact."}}]}
-</script>
+<script>location.replace("https://eli5.sok.lv/cryptocurrency-explained/");</script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-tech">Tech</a></nav>
-<h1>Why Hackers Cannot Rewrite a Blockchain</h1>
-
-
-<section class="watch">
-<h2>Watch</h2>
-<div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
-<iframe src="https://www.youtube-nocookie.com/embed/UgfZjedd-04" title="Why Hackers Cannot Rewrite a Blockchain" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Why Hackers Cannot Rewrite a Blockchain</p>
-</div>
-
-</section>
-
-<article class="card story">
-<p>Digital money with no central bank faces an obvious attack: grab the ledger and edit it -- erase your payment, inflate your balance. Blockchains defeat this not with guards but with math, and the trick is easier to see one block at a time. Transactions get grouped into blocks, and each block gets a fingerprint: a hash, the output of a math formula that turns the block's contents into a fixed code. Change even a single character inside the block, and the formula produces a completely different fingerprint -- the change is instantly visible.</p>
-<p>The chain part is what makes this unbreakable. Every new block does not just carry its own hash; it embeds the previous block's hash inside itself. The blocks are linked like a line of sealed envelopes, each one holding a copy of the seal on the envelope before it. That means the current block's fingerprint actually certifies the entire history behind it.</p>
-<p>Now run the hacker's play: go back and alter one old transaction. The edited block's hash changes -- fingerprint broken. But the next block still contains the old hash, so the link no longer matches, and the break cascades: every block after the tampered one now carries a mismatched seal. The entire chain from that point forward is visibly broken, the whole network sees it at once, and the fraud is rejected. To get away with it, the attacker would have to redo the seals of every following block faster than the rest of the world keeps adding new ones -- which is why the ledger's history is called immutable.</p>
-<p>Notice what this achieves without a central bank: no administrator has to catch the fraud, because the math does the alarming. The security is not "nobody can touch the file" -- the file can be touched; it is that any touch announces itself and propagates a visible crack down the chain. Trust moves from a gatekeeper to arithmetic.</p>
-<p>So the answer to "how does a blockchain stop hackers?" is a chain of fingerprints: blocks of transactions, hashes as seals, each block certifying the one before. Editing history does not delete the evidence -- it manufactures proof of the attempt, signed across every block that comes after.</p>
-</article>
-
-<div class="card">
-<h2>The short version</h2>
-<ul class="short">
-<li>Transactions are grouped into blocks, each sealed with a math fingerprint (hash) that changes completely if one character is altered; every block embeds the previous block's hash, so the current fingerprint certifies the whole history.</li>
-<li>Editing an old transaction breaks its block's hash, mismatches the next link, and cascades -- the network sees the crack and rejects the fraud instantly.</li>
-<li>That is why the ledger is immutable without a central bank: tampering manufactures visible proof of itself rather than quietly succeeding.</li>
-</ul>
-</div>
-
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>What exactly is a hash in a blockchain?</h3>
-<p>A fingerprint produced by a math formula: feed it a block's contents and it outputs a fixed code, and any change to the contents -- even one character -- produces a totally different code, making edits detectable.</p>
-<h3>Why does changing an old block break the whole chain?</h3>
-<p>Because each later block stores the previous block's hash; once the old block's hash changes, every following link mismatches, and the network sees a continuous crack from the tamper point to the tip.</p>
-<h3>Doesn't a hacker just recompute the hashes after editing?</h3>
-<p>They would have to recompute the seals for every block after the edit and outpace the whole network adding honest blocks -- which is the economics that keeps the immutable history intact.</p>
-</div>
-
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
-<div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=UgfZjedd-04&amp;list=PLOH8_UQYhZbU-bQHVjknoKSseTvUehyVU" rel="noopener noreferrer">Crypto</a> &middot; <a href="https://www.youtube.com/playlist?list=PLOH8_UQYhZbU-bQHVjknoKSseTvUehyVU" rel="noopener noreferrer">Full series &rarr;</a></div>
-
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://be850.sok.lv/ever/">Book850</a>:</strong> <a href="https://be850.sok.lv/ever/">Ch 73: Ever (ever)</a> &mdash; <span class="rel-desc">Basic English word #73 &#x27;ever&#x27;: The ever says: all the goes of it come under one say. The who came with the say and gave the ones...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
-<aside class="ad-slot ad-aads" aria-label="Sponsored placement">
-<div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
-  <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
-          style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
-</div>
-</aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<p><strong>Moved (301 / Canonical):</strong> <code>/blockchain-hash-chain-immutable/</code> has been consolidated into <a href="https://eli5.sok.lv/cryptocurrency-explained/">Cryptocurrency Explained Like You&#x27;re 5: The Magic Transparent Notebook!</a>.</p>
+<p><a href="https://eli5.sok.lv/">&larr; Browse all ELI5 stories</a></p>
 </main>
-<div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
-<script>
-(function(){
-  var box = document.getElementById('ck');
-  function save(v){ try{ localStorage.setItem('ck', v); }catch(e){ } box.hidden = true; }
-  var s = null; try{ s = localStorage.getItem('ck'); }catch(e){ }
-  if (s === 'ok') { gtag('consent', 'update', {analytics_storage: 'granted'}); }
-  if (box) {
-    box.hidden = !!s;
-    document.getElementById('ck-ok').onclick = function(){ save('ok'); gtag('consent', 'update', {analytics_storage: 'granted'}); };
-    document.getElementById('ck-no').onclick = function(){ save('no'); };
-  }
-})();
-</script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
-<script type="text/javascript">
-var infolinks_pid = 3450404;
-var infolinks_wsid = 0;
-</script>
-<script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>
 </body>
 </html>

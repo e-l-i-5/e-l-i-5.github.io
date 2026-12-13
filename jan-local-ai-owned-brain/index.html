@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,115 +34,113 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Stop Paying For ChatGPT! Own Your AI With Jan (100% Local)", "description": "Jan runs a full AI brain on your own machine: no subscription rent, no data shipped to corporate servers. Own your AI.", "image": "https://i.ytimg.com/vi/NadBkEwaZ8E/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-10-13", "mainEntityOfPage": "https://eli5.sok.lv/jan-local-ai-owned-brain/", "about": {"@type": "Thing", "name": "ai"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Stop Paying For ChatGPT! Own Your AI With Jan (100% Local)", "description": "Jan runs a full AI brain on your own machine: no subscription rent, no data shipped to corporate servers. Own your AI.", "thumbnailUrl": ["https://i.ytimg.com/vi/NadBkEwaZ8E/hqdefault.jpg"], "uploadDate": "2026-10-13T00:00:00+00:00", "duration": "PT6M20S", "contentUrl": "https://www.youtube.com/watch?v=NadBkEwaZ8E", "embedUrl": "https://www.youtube-nocookie.com/embed/NadBkEwaZ8E", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does the video call cloud AI \"rented\"?", "acceptedAnswer": {"@type": "Answer", "text": "Because you pay recurring subscription or API fees for access that someone else controls, and your prompts travel to that company's servers. A local model like Jan runs on your own hardware with zero fees — you own it the way you own an appliance, not the way you lease an apartment."}}, {"@type": "Question", "name": "Do I need to know how to code to use Jan?", "acceptedAnswer": {"@type": "Answer", "text": "No. Jan swaps top open-source models — Llama, Mistral, Qwen, DeepSeek, Gemma — in seconds without coding or a terminal. The video emphasizes it is built for everyone, not just developers, which is why millions already use it."}}, {"@type": "Question", "name": "What happens to my data when the model runs locally?", "acceptedAnswer": {"@type": "Answer", "text": "It stays home. The model runs entirely on your laptop, so your questions never leave the room — there is no cloud server to leak them. Smart local memory extends this: the AI's memory of you lives on your own disk, not in a company's cloud profile."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/jan-local-ai-owned-brain/#article", "headline": "Stop Paying For ChatGPT! Own Your AI With Jan (100% Local)", "description": "Jan runs a full AI brain on your own machine: no subscription rent, no data shipped to corporate servers. Own your AI.", "image": "https://i.ytimg.com/vi/NadBkEwaZ8E/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-10-13", "mainEntityOfPage": "https://eli5.sok.lv/jan-local-ai-owned-brain/", "about": {"@type": "Thing", "name": "ai"}, "video": [{"@id": "https://eli5.sok.lv/jan-local-ai-owned-brain/#video-NadBkEwaZ8E"}]}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/jan-local-ai-owned-brain/#video-NadBkEwaZ8E", "name": "Stop Paying For ChatGPT! Own Your AI With Jan (100% Local)", "description": "Jan runs a full AI brain on your own machine: no subscription rent, no data shipped to corporate servers. Own your AI.", "thumbnailUrl": ["https://i.ytimg.com/vi/NadBkEwaZ8E/hqdefault.jpg"], "uploadDate": "2026-10-13T07:36:36-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/NadBkEwaZ8E", "contentUrl": "https://www.youtube.com/watch?v=NadBkEwaZ8E", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT6M20S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/jan-local-ai-owned-brain/#faq", "mainEntity": [{"@type": "Question", "name": "Why does the video call cloud AI \"rented\"?", "acceptedAnswer": {"@type": "Answer", "text": "Because you pay recurring subscription or API fees for access that someone else controls, and your prompts travel to that company's servers. A local model like Jan runs on your own hardware with zero fees — you own it the way you own an appliance, not the way you lease an apartment."}}, {"@type": "Question", "name": "Do I need to know how to code to use Jan?", "acceptedAnswer": {"@type": "Answer", "text": "No. Jan swaps top open-source models — Llama, Mistral, Qwen, DeepSeek, Gemma — in seconds without coding or a terminal. The video emphasizes it is built for everyone, not just developers, which is why millions already use it."}}, {"@type": "Question", "name": "What happens to my data when the model runs locally?", "acceptedAnswer": {"@type": "Answer", "text": "It stays home. The model runs entirely on your laptop, so your questions never leave the room — there is no cloud server to leak them. Smart local memory extends this: the AI's memory of you lives on your own disk, not in a company's cloud profile."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-ai">AI &amp; tools</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-ai">AI &amp; tools</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; AI &amp; tools</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Stop Paying For ChatGPT! Own Your AI With Jan (100% Local)</h1>
-<p class="sub">AI &amp; tools, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>Jan runs a full AI brain on your own machine: no subscription rent, no data shipped to corporate servers. Own your AI.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 6:19</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/NadBkEwaZ8E" title="Stop Paying For ChatGPT! Own Your AI With Jan (100% Local)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Stop Paying For ChatGPT! Own Your AI With Jan (100% Local)</p>
+<p class="vid-cap"><strong>Explainer:</strong> Stop Paying For ChatGPT! Own Your AI With Jan (100% Local)</p>
 </div>
-
 </section>
 
 <article class="card story">
-<p>Every chat with a cloud AI is a small rental payment. You pay with money — subscription fees and API bills — and you pay with something rarer: your data, shipped off to a giant corporation's servers every time you hit send. The video flips that arrangement with one question: why keep renting an AI brain when you can own one completely, on your own machine? Its answer is Jan, an open-source ChatGPT alternative that runs entirely on your laptop.</p>
+<p>Every chat with a cloud AI is a small rental payment. You pay with money — subscription fees and API bills — and you pay with something rarer: your data, shipped off to a giant corporation&#x27;s servers every time you hit send. The video flips that arrangement with one question: why keep renting an AI brain when you can own one completely, on your own machine? Its answer is Jan, an open-source ChatGPT alternative that runs entirely on your laptop.</p>
 <p>The rented-versus-owned frame is the heart of it. A cloud model is an apartment you lease: the roof belongs to someone else, the price can change, and the landlord logs every visit. A local model is a house you own. Jan works with zero subscription fees and zero API bills, and it keeps working when the internet does not — full offline freedom means your AI is an appliance, like a fridge, not a service you queue for.</p>
 <p>The clever part is how the brains swap. Jan lets you change between top open-source models — Llama, Mistral, Qwen, DeepSeek, Gemma — in seconds, with no coding and no terminal. Think of it as a music player for intelligence: each model is a different track with a different personality, and switching is a click, not a weekend of configuration. People who never opened a command line in their lives can run the same class of model the big companies demo.</p>
-<p>Privacy stops being a setting and becomes physics. When the model runs on your laptop, your questions never leave the room — there is no server to leak, no log to subpoena, no policy update to worry about. The video's section title says it plainly: secrets stay safe. That is the quiet bargain of local AI: a little less raw horsepower, in exchange for total data control and a bill of exactly zero.</p>
-<p>And it is built for everyone, not just developers — the video stresses that millions already use it. The last piece points forward: smart local memory, an AI that remembers your context on your own disk instead of in somebody's cloud profile. Personal AI, literally personal — it knows you because the knowing happens at home.</p>
+<p>Privacy stops being a setting and becomes physics. When the model runs on your laptop, your questions never leave the room — there is no server to leak, no log to subpoena, no policy update to worry about. The video&#x27;s section title says it plainly: secrets stay safe. That is the quiet bargain of local AI: a little less raw horsepower, in exchange for total data control and a bill of exactly zero.</p>
+<p>And it is built for everyone, not just developers — the video stresses that millions already use it. The last piece points forward: smart local memory, an AI that remembers your context on your own disk instead of in somebody&#x27;s cloud profile. Personal AI, literally personal — it knows you because the knowing happens at home.</p>
 <p>The invite at the end of the video is the summary: stop renting, start owning. Your laptop already has the muscles; Jan just gives them a face.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>Cloud AI is rented intelligence: subscription fees, API bills, and your data on someone else's servers. Jan is owned intelligence — open-source, free, and it runs entirely on your laptop, even offline.</li>
+<li>Cloud AI is rented intelligence: subscription fees, API bills, and your data on someone else&#x27;s servers. Jan is owned intelligence — open-source, free, and it runs entirely on your laptop, even offline.</li>
 <li>Swapping brains is a click, not a terminal session: Llama, Mistral, Qwen, DeepSeek and Gemma load in seconds, so anyone can run serious open-source models without coding.</li>
 <li>Privacy becomes physics, not policy: the model lives on your machine, secrets stay safe by default, and smart local memory keeps what your AI knows on your own disk.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>Why does the video call cloud AI "rented"?</h3>
-<p>Because you pay recurring subscription or API fees for access that someone else controls, and your prompts travel to that company's servers. A local model like Jan runs on your own hardware with zero fees — you own it the way you own an appliance, not the way you lease an apartment.</p>
+<details class="card faq" open>
+<summary>FAQ</summary>
+<h3>Why does the video call cloud AI &quot;rented&quot;?</h3>
+<p>Because you pay recurring subscription or API fees for access that someone else controls, and your prompts travel to that company&#x27;s servers. A local model like Jan runs on your own hardware with zero fees — you own it the way you own an appliance, not the way you lease an apartment.</p>
 <h3>Do I need to know how to code to use Jan?</h3>
 <p>No. Jan swaps top open-source models — Llama, Mistral, Qwen, DeepSeek, Gemma — in seconds without coding or a terminal. The video emphasizes it is built for everyone, not just developers, which is why millions already use it.</p>
 <h3>What happens to my data when the model runs locally?</h3>
-<p>It stays home. The model runs entirely on your laptop, so your questions never leave the room — there is no cloud server to leak them. Smart local memory extends this: the AI's memory of you lives on your own disk, not in a company's cloud profile.</p>
-</div>
+<p>It stays home. The model runs entirely on your laptop, so your questions never leave the room — there is no cloud server to leak them. Smart local memory extends this: the AI&#x27;s memory of you lives on your own disk, not in a company&#x27;s cloud profile.</p>
+</details>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=NadBkEwaZ8E&amp;list=PLCn5VYzuwIfw" rel="noopener noreferrer">AI</a> &middot; <a href="https://www.youtube.com/playlist?list=PLCn5VYzuwIfw" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/such/">Book850</a>:</strong> <a href="https://be850.sok.lv/such/">Ch 54: Such (such)</a> &mdash; <span class="rel-desc">Basic English word #54 &#x27;such&#x27;: The keep of all saw takes before the take of them. No one of the takes before them is with me; I...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -158,7 +156,6 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

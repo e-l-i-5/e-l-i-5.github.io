@@ -41,6 +41,7 @@ main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
 h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
 .sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
 .badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
 .tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
 .tldr strong{color:var(--accent-2);margin-right:.35rem}
 .card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
@@ -54,10 +55,23 @@ details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95re
 ul.short{margin:.4rem 0;padding-left:1.2rem}
 ul.short li{margin:.4rem 0}
 .watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
-.vid{margin:0 0 1.25rem}
+.vid{margin:0 0 1.15rem}
 .vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
+.vid-short{text-align:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
+.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
 a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
 a:hover{color:var(--accent-2)}
 .btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
@@ -69,30 +83,37 @@ a:hover{color:var(--accent-2)}
 footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "World War II Explained: When One Neighbor Tried To Take The World", "description": "Explore World War II explained simply like a neighborly dispute that exploded into global total war and reshaped our modern world.", "image": "https://i.ytimg.com/vi/jd22E1JFVKQ/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-15", "mainEntityOfPage": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/", "about": {"@type": "Thing", "name": "history"}, "citation": "https://en.wikipedia.org/wiki/World_War_II"}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "World War II Explained: When One Neighbor Tried To Take The World", "description": "Explore World War II explained simply like a neighborly dispute that exploded into global total war and reshaped our modern world.", "thumbnailUrl": ["https://i.ytimg.com/vi/jd22E1JFVKQ/hqdefault.jpg"], "uploadDate": "2026-11-15 12:20:49-08:00", "duration": "PT4M19S", "contentUrl": "https://www.youtube.com/watch?v=jd22E1JFVKQ", "embedUrl": "https://www.youtube-nocookie.com/embed/jd22E1JFVKQ", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why did World War II start?", "acceptedAnswer": {"@type": "Answer", "text": "The war was fueled by unresolved anger and economic turmoil left over from World War I. Aggressive regimes known as the Axis powers began knocking down borders and invading neighboring countries, with Germany's 1939 invasion of Poland acting as the final spark for global war."}}, {"@type": "Question", "name": "What does \"total war\" mean?", "acceptedAnswer": {"@type": "Answer", "text": "Total war means the conflict was not limited to traditional battlefields or soldiers. Entire societies—including factories, schools, and civilian households—were entirely mobilized to support the war effort through rationing, manufacturing, and survival."}}, {"@type": "Question", "name": "How did the conflict change the world afterward?", "acceptedAnswer": {"@type": "Answer", "text": "The devastation led to trials for war crimes in Germany and Japan, as well as the occupation of defeated territories. Most importantly, nations created the United Nations to foster diplomacy, though it was quickly followed by the geopolitical tensions of the Cold War."}}]}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Entire History Of World War II Explained In Seven Minutes", "description": "Discover how WWII reshaped the modern world, tracing the global clash between the Allies and Axis powers from its roots to 1945.", "thumbnailUrl": ["https://i.ytimg.com/vi/GWcUYbU52Q4/hqdefault.jpg"], "uploadDate": "2026-11-15 12:18:03-08:00", "duration": "PT7M12S", "contentUrl": "https://www.youtube.com/watch?v=GWcUYbU52Q4", "embedUrl": "https://www.youtube-nocookie.com/embed/GWcUYbU52Q4", "publisher": {"@type": "Organization", "name": "KraSer"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/#article", "headline": "World War II Explained: When One Neighbor Tried To Take The World", "description": "Explore World War II explained simply like a neighborly dispute that exploded into global total war and reshaped our modern world.", "image": "https://i.ytimg.com/vi/jd22E1JFVKQ/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-15", "mainEntityOfPage": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/#video-jd22E1JFVKQ"}, {"@id": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/#video-GWcUYbU52Q4"}, {"@id": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/#video-NT2m6u7qbrw"}], "citation": "https://en.wikipedia.org/wiki/World_War_II"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/#video-jd22E1JFVKQ", "name": "World War II Explained: When One Neighbor Tried To Take The World", "description": "Explore World War II explained simply like a neighborly dispute that exploded into global total war and reshaped our modern world.", "thumbnailUrl": ["https://i.ytimg.com/vi/jd22E1JFVKQ/hqdefault.jpg"], "uploadDate": "2026-11-15T12:20:49-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/jd22E1JFVKQ", "contentUrl": "https://www.youtube.com/watch?v=jd22E1JFVKQ", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT4M19S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/#video-GWcUYbU52Q4", "name": "The Entire History Of World War II Explained In Seven Minutes", "description": "Discover how WWII reshaped the modern world, tracing the global clash between the Allies and Axis powers from its roots to 1945.", "thumbnailUrl": ["https://i.ytimg.com/vi/GWcUYbU52Q4/hqdefault.jpg"], "uploadDate": "2026-11-15T12:18:03-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/GWcUYbU52Q4", "contentUrl": "https://www.youtube.com/watch?v=GWcUYbU52Q4", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M12S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/#video-NT2m6u7qbrw", "name": "How Early Computers Cracked Germany's \"Unbreakable\" Enigma Code (Explained Like You're 5)", "description": "How do you send a top-secret battle order when the enemy can hear every single radio signal? During World War II, Germany thought it had an unbreakable answer: the Enigma cipher machine. In this visual Explain Like I'm Five (ELI5) breakdown, discover why armie", "thumbnailUrl": ["https://i.ytimg.com/vi/NT2m6u7qbrw/hqdefault.jpg"], "uploadDate": "2026-11-15T12:13:29-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/NT2m6u7qbrw", "contentUrl": "https://www.youtube.com/watch?v=NT2m6u7qbrw", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M39S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/world-war-ii-5-one-neighbor/#faq", "mainEntity": [{"@type": "Question", "name": "Why did World War II start?", "acceptedAnswer": {"@type": "Answer", "text": "The war was fueled by unresolved anger and economic turmoil left over from World War I. Aggressive regimes known as the Axis powers began knocking down borders and invading neighboring countries, with Germany's 1939 invasion of Poland acting as the final spark for global war."}}, {"@type": "Question", "name": "What does \"total war\" mean?", "acceptedAnswer": {"@type": "Answer", "text": "Total war means the conflict was not limited to traditional battlefields or soldiers. Entire societies—including factories, schools, and civilian households—were entirely mobilized to support the war effort through rationing, manufacturing, and survival."}}, {"@type": "Question", "name": "How did the conflict change the world afterward?", "acceptedAnswer": {"@type": "Answer", "text": "The devastation led to trials for war crimes in Germany and Japan, as well as the occupation of defeated territories. Most importantly, nations created the United Nations to foster diplomacy, though it was quickly followed by the geopolitical tensions of the Cold War."}}]}]}
 </script>
 </head>
 <body>
 <main>
 <nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
-<span class="badge">ELI5 &middot; History &amp; society</span>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>World War II Explained: When One Neighbor Tried To Take The World</h1>
 <div class="tldr"><strong>TL;DR</strong>Explore World War II explained simply like a neighborly dispute that exploded into global total war and reshaped our modern world.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 4:20</span></h2>
 <div class="vid vid-full">
 <iframe src="https://www.youtube-nocookie.com/embed/jd22E1JFVKQ" title="World War II Explained: When One Neighbor Tried To Take The World" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">World War II Explained: When One Neighbor Tried To Take The World</p>
+<p class="vid-cap"><strong>Explainer:</strong> World War II Explained: When One Neighbor Tried To Take The World</p>
+</div>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> The Entire History Of World War II Explained In Seven Minutes (7:13)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="GWcUYbU52Q4" data-title="The Entire History Of World War II Explained In Seven Minutes" role="button" tabindex="0" aria-label="Load Explainer video: The Entire History Of World War II Explained In Seven Minutes" style="background-image:url(https://i.ytimg.com/vi/GWcUYbU52Q4/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/GWcUYbU52Q4/hqdefault.jpg" alt="The Entire History Of World War II Explained In Seven Minutes" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=GWcUYbU52Q4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> How Early Computers Cracked Germany&#x27;s &quot;Unbreakable&quot; Enigma Code (Explained Like You&#x27;re 5) (1:39)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="NT2m6u7qbrw" data-title="How Early Computers Cracked Germany&#x27;s &quot;Unbreakable&quot; Enigma Code (Explained Like You&#x27;re 5)" role="button" tabindex="0" aria-label="Load Short video: How Early Computers Cracked Germany&#x27;s &quot;Unbreakable&quot; Enigma Code (Explained Like You&#x27;re 5)" style="background-image:url(https://i.ytimg.com/vi/NT2m6u7qbrw/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/NT2m6u7qbrw/hqdefault.jpg" alt="How Early Computers Cracked Germany&#x27;s &quot;Unbreakable&quot; Enigma Code (Explained Like You&#x27;re 5)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=NT2m6u7qbrw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
 </div>
 </section>
 
@@ -128,23 +149,16 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
 
 <p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=jd22E1JFVKQ&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
-<section class="card video-cluster" id="video-cluster">
-<h2>Companion Videos &amp; Cluster</h2>
-<p><strong>Companion ELI5 Story:</strong> <a href="https://eli5.sok.lv/entire-history-world-war-ii-7/">The Entire History Of World War II Explained In Seven Minutes</a></p>
-<details class="vid"><summary>Watch companion video: The Entire History Of World War II Explained In Seven Minutes</summary><div class="vid vid-full" style="margin-top:.75rem"><iframe src="https://www.youtube-nocookie.com/embed/GWcUYbU52Q4" title="The Entire History Of World War II Explained In Seven Minutes" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></details>
-</section>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/i/">Book850</a>:</strong> <a href="https://be850.sok.lv/i/">Ch 57: I (i)</a> &mdash; <span class="rel-desc">Basic English word #57 &#x27;i&#x27;: The say of me was in every take before this one. You saw the takes go from you to the keep; you saw...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-08/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-08/">Sky Chapter · The New Moon Circuit</a> &mdash; <span class="rel-desc">As the lens narrows back onto raw, unvarnished impulses, today&#x27;s fresh lunar cycle sparks a volatile short-circuit across our...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-02/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-02/">Seven Pockets and One Task</a> &mdash; <span class="rel-desc">Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-11/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-11/">Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks</a> &mdash; <span class="rel-desc">A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -160,6 +174,7 @@ footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.
   }
 })();
 </script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

@@ -3,167 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
-     everything denied by default — no analytics cookies before an explicit opt-in. -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied',
-    ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500});
-</script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJ0Y7GCCC3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-TJ0Y7GCCC3');
-</script>
-<title>How to Turn Any Number into Words (The Mnemonic Major System)</title>
-<meta name="description" content="Digits have no story, so memory drops them: the Mnemonic Major System turns numbers into words your brain can hold.">
-<link rel="canonical" href="https://eli5.sok.lv/mnemonic-major-system-numbers/">
-<meta property="og:type" content="article">
-<meta property="og:title" content="How to Turn Any Number into Words (The Mnemonic Major System)">
-<meta property="og:description" content="Digits have no story, so memory drops them: the Mnemonic Major System turns numbers into words your brain can hold.">
-<meta property="og:url" content="https://eli5.sok.lv/mnemonic-major-system-numbers/">
-<meta property="og:site_name" content="ELI5">
-<meta property="og:image" content="https://i.ytimg.com/vi/4Iv0-OKZ3Ts/hqdefault.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<title>The Mnemonic Major System: How to Memorize Any Number Using Words (Moved)</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://eli5.sok.lv/mnemonic-major-system/">
+<meta http-equiv="refresh" content="0; url=https://eli5.sok.lv/mnemonic-major-system/">
+<meta property="og:url" content="https://eli5.sok.lv/mnemonic-major-system/">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#121016">
-<link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
-.vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
-.yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
-#ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+:root{--bg:#121016;--card:#1C1824;--fg:#F1F5F9;--mut:#94A3B8;--bdr:#322B42;--acc:#FB7185}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);padding:3rem 1.25rem}
+main{max-width:42rem;margin:0 auto;background:var(--card);border:1px solid var(--bdr);border-radius:14px;padding:1.5rem}
+a{color:var(--acc)}
 </style>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "How to Turn Any Number into Words (The Mnemonic Major System)", "description": "Digits have no story, so memory drops them: the Mnemonic Major System turns numbers into words your brain can hold.", "image": "https://i.ytimg.com/vi/4Iv0-OKZ3Ts/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-08-30", "mainEntityOfPage": "https://eli5.sok.lv/mnemonic-major-system-numbers/", "about": {"@type": "Thing", "name": "memory"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "How to Turn Any Number into Words (The Mnemonic Major System)", "description": "Digits have no story, so memory drops them: the Mnemonic Major System turns numbers into words your brain can hold.", "thumbnailUrl": ["https://i.ytimg.com/vi/4Iv0-OKZ3Ts/hqdefault.jpg"], "uploadDate": "2026-08-30T00:00:00+00:00", "duration": "PT1M8S", "contentUrl": "https://www.youtube.com/watch?v=4Iv0-OKZ3Ts", "embedUrl": "https://www.youtube-nocookie.com/embed/4Iv0-OKZ3Ts", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is it so hard to remember numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Abstract strings of numbers — passcodes, PINs, dates — have no color, shape or story, and human memory is built for images and narratives. A digit by itself means nothing to the brain, so the memory never hooks onto it in the first place."}}, {"@type": "Question", "name": "What is the Mnemonic Major System?", "acceptedAnswer": {"@type": "Answer", "text": "An ancient mnemonic technique that turns any digit into a word. Each number is assigned a consonant sound, vowels are added freely as \"invisible\" glue, and the resulting consonant skeleton is arranged into a vivid, unforgettable word."}}, {"@type": "Question", "name": "How does 3-2-1 become \"MINT\"?", "acceptedAnswer": {"@type": "Answer", "text": "In the Major System, 3 maps to the consonant M, 2 maps to N, and 1 maps to T — giving the skeleton M-N-T. Sliding in invisible vowels turns M-N-T into \"MINT,\" a fresh, concrete image your memory holds far better than the abstract string 3-2-1."}}, {"@type": "Question", "name": "Why are the vowels \"invisible\"?", "acceptedAnswer": {"@type": "Answer", "text": "Because in the Major System only consonants carry numeric value. Vowels do not represent any digit, so you can insert, remove or change them freely while building a word — they shape the image without ever touching the encoded number."}}]}
-</script>
+<script>location.replace("https://eli5.sok.lv/mnemonic-major-system/");</script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-memory">Memory &amp; learning</a></nav>
-<h1>How to Turn Any Number into Words (The Mnemonic Major System)</h1>
-<p class="sub">Memory &amp; learning, explained like you are five.</p>
-
-<section class="watch">
-<h2>Watch</h2>
-<div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
-<iframe src="https://www.youtube-nocookie.com/embed/4Iv0-OKZ3Ts" title="How to Turn Any Number into Words (The Mnemonic Major System)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">How to Turn Any Number into Words (The Mnemonic Major System)</p>
-</div>
-
-</section>
-
-<article class="card story">
-<p>Your brain is naturally terrible at remembering abstract strings of numbers. Passcodes, PINs, phone numbers, dates — they slide off memory like water off glass, and the reason is simple: a digit by itself means nothing. "3-2-1" has no color, no shape, no story. But with the ancient Mnemonic Major System, you can turn any digit into vivid, unforgettable words — and the trick takes about thirty seconds to learn.</p>
-<p>Step one: translate the digits into consonant sounds. The system assigns a consonant to each number, so a string of digits becomes a string of letters. Take 3-2-1: the digit 3 maps to M, the digit 2 maps to N, and the digit 1 maps to T. Your forgettable numeric code has just become the consonant skeleton M-N-T. No meaning yet — but the material for meaning is on the table.</p>
-<p>Step two is the "invisible vowels" secret rule. Consonants alone cannot be spoken, but vowels are free: the system lets you slide in any vowels you like without changing the number, because in the Major System only the consonants carry numeric value. So M-N-T is not locked into one pronunciation — it is an open invitation to arrange letters into something pronounceable.</p>
-<p>Step three: turn the skeleton into a word. Slide the vowels in, shuffle the syllables, and M-N-T becomes "MINT" — a fresh green mint sitting in your pocket. Suddenly the abstract code 3-2-1 has an image: cool, specific, impossible to confuse with anything else. When you need the number back, you run the process in reverse — hear "mint," strip the invisible vowels, get M-N-T, convert each consonant back to its digit, and 3-2-1 returns effortlessly.</p>
-<p>That is the whole machine: numbers become consonants, invisible vowels become words, words become pictures, and pictures stick in a memory that digits never could. The system is ancient because the weakness it fixes is ancient too — human memory was built for stories and objects, not for abstract strings. Give a number a body, and your brain holds onto it for life. Effortless number recall is not a talent; it is a translation trick anyone can run.</p>
-</article>
-
-<div class="card">
-<h2>The short version</h2>
-<ul class="short">
-<li>The brain fails at abstract digit strings because digits carry no meaning — but the Mnemonic Major System converts any number into vivid words.</li>
-<li>Digits map to consonant sounds (3-2-1 becomes M-N-T), and "invisible" vowels slide in freely, because only consonants carry numeric value.</li>
-<li>M-N-T becomes "MINT," a concrete image; to recall the number you strip the vowels and translate the consonants back into digits.</li>
-</ul>
-</div>
-
-<div class="card faq">
-<h2>FAQ</h2>
-<h3>Why is it so hard to remember numbers?</h3>
-<p>Abstract strings of numbers — passcodes, PINs, dates — have no color, shape or story, and human memory is built for images and narratives. A digit by itself means nothing to the brain, so the memory never hooks onto it in the first place.</p>
-<h3>What is the Mnemonic Major System?</h3>
-<p>An ancient mnemonic technique that turns any digit into a word. Each number is assigned a consonant sound, vowels are added freely as "invisible" glue, and the resulting consonant skeleton is arranged into a vivid, unforgettable word.</p>
-<h3>How does 3-2-1 become "MINT"?</h3>
-<p>In the Major System, 3 maps to the consonant M, 2 maps to N, and 1 maps to T — giving the skeleton M-N-T. Sliding in invisible vowels turns M-N-T into "MINT," a fresh, concrete image your memory holds far better than the abstract string 3-2-1.</p>
-<h3>Why are the vowels "invisible"?</h3>
-<p>Because in the Major System only consonants carry numeric value. Vowels do not represent any digit, so you can insert, remove or change them freely while building a word — they shape the image without ever touching the encoded number.</p>
-</div>
-
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
-<div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=4Iv0-OKZ3Ts&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
-
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li><li><strong><a href="https://lv.sok.lv/chapters/chapter-03/">LV Story</a>:</strong> <a href="https://lv.sok.lv/chapters/chapter-03/">Words Traveling Between Towns</a> &mdash; <span class="rel-desc">Learn Latvian possession with &#x27;Man ir...&#x27;, modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station.</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-09/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-09/">Sparse Edit Maps Deliver Fast, Drift-Free Multi-Turn Image Editing</a> &mdash; <span class="rel-desc">A sparse editing approach updates only latent tokens for local changes, cutting diffusion costs and preventing drift.</span></li></ul></aside>
-<aside class="ad-slot ad-aads" aria-label="Sponsored placement">
-<div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
-  <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
-          style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
-</div>
-</aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<p><strong>Moved (301 / Canonical):</strong> <code>/mnemonic-major-system-numbers/</code> has been consolidated into <a href="https://eli5.sok.lv/mnemonic-major-system/">The Mnemonic Major System: How to Memorize Any Number Using Words</a>.</p>
+<p><a href="https://eli5.sok.lv/">&larr; Browse all ELI5 stories</a></p>
 </main>
-<div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
-<script>
-(function(){
-  var box = document.getElementById('ck');
-  function save(v){ try{ localStorage.setItem('ck', v); }catch(e){ } box.hidden = true; }
-  var s = null; try{ s = localStorage.getItem('ck'); }catch(e){ }
-  if (s === 'ok') { gtag('consent', 'update', {analytics_storage: 'granted'}); }
-  if (box) {
-    box.hidden = !!s;
-    document.getElementById('ck-ok').onclick = function(){ save('ok'); gtag('consent', 'update', {analytics_storage: 'granted'}); };
-    document.getElementById('ck-no').onclick = function(){ save('no'); };
-  }
-})();
-</script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
-<script type="text/javascript">
-var infolinks_pid = 3450404;
-var infolinks_wsid = 0;
-</script>
-<script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,116 +34,128 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The 7th Commandment: The Ultimate Team Promise & The \"Wicked Bible\" Typo", "description": "Why \"thou shalt not steal\" is really a team promise - and how one missing \"not\" in the Wicked Bible rewrote history.", "image": "https://i.ytimg.com/vi/BSqVCt3aQqQ/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/seventh-commandment-wicked-bible-typo/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The 7th Commandment: The Ultimate Team Promise & The \"Wicked Bible\" Typo", "description": "Why \"thou shalt not steal\" is really a team promise - and how one missing \"not\" in the Wicked Bible rewrote history.", "thumbnailUrl": ["https://i.ytimg.com/vi/BSqVCt3aQqQ/hqdefault.jpg"], "uploadDate": "2026-09-19T00:00:00+00:00", "duration": "PT7M50S", "contentUrl": "https://www.youtube.com/watch?v=BSqVCt3aQqQ", "embedUrl": "https://www.youtube-nocookie.com/embed/BSqVCt3aQqQ", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Seventh Commandment ask?", "acceptedAnswer": {"@type": "Answer", "text": "\"Thou shalt not commit adultery\" — in the video's framing, do not break the most important promise to your ultimate teammate. It is a team promise: the rule that protects the trust a marriage is built on."}}, {"@type": "Question", "name": "What was the original legal rulebook for adultery?", "acceptedAnswer": {"@type": "Answer", "text": "Ancient Levitical law required two eyewitnesses for a conviction. Penalties were severe — capital punishment, later softened to compelled divorce — while the rule's positive purpose was guarding intimacy and love."}}, {"@type": "Question", "name": "How did Jesus change the standard?", "acceptedAnswer": {"@type": "Answer", "text": "He moved it from physical actions to the secrets of the human heart: lust in the heart already counts as breach. In the scene of the woman caught in adultery, legal judgment turns into personal conscience — let the sinless cast the first stone."}}, {"@type": "Question", "name": "What was the \"Wicked Bible\" of 1631?", "acceptedAnswer": {"@type": "Answer", "text": "A London printing edition with a single missing word in the Seventh Commandment — dropping the \"not,\" which accidentally commanded the entire British empire to commit adultery. The typo became one of history's great printing scandals."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/seventh-commandment-wicked-bible-typo/#article", "headline": "The 7th Commandment: The Ultimate Team Promise & The \"Wicked Bible\" Typo", "description": "Why \"thou shalt not steal\" is really a team promise - and how one missing \"not\" in the Wicked Bible rewrote history.", "image": "https://i.ytimg.com/vi/BSqVCt3aQqQ/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-09-19", "mainEntityOfPage": "https://eli5.sok.lv/seventh-commandment-wicked-bible-typo/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/seventh-commandment-wicked-bible-typo/#video-BSqVCt3aQqQ"}, {"@id": "https://eli5.sok.lv/seventh-commandment-wicked-bible-typo/#video-W7YjQ8x0wsg"}], "citation": "https://en.wikipedia.org/wiki/Thou_shalt_not_commit_adultery"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/seventh-commandment-wicked-bible-typo/#video-BSqVCt3aQqQ", "name": "The 7th Commandment: The Ultimate Team Promise & The \"Wicked Bible\" Typo", "description": "Why \"thou shalt not steal\" is really a team promise - and how one missing \"not\" in the Wicked Bible rewrote history.", "thumbnailUrl": ["https://i.ytimg.com/vi/BSqVCt3aQqQ/hqdefault.jpg"], "uploadDate": "2026-09-19T06:16:01-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/BSqVCt3aQqQ", "contentUrl": "https://www.youtube.com/watch?v=BSqVCt3aQqQ", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M50S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/seventh-commandment-wicked-bible-typo/#video-W7YjQ8x0wsg", "name": "The Rigged Trial in the Bible Nobody Understands (The Missing Defendant)", "description": "Everyone knows this scene: a woman caught in adultery is dragged into the street, accusers gather with stones", "thumbnailUrl": ["https://i.ytimg.com/vi/W7YjQ8x0wsg/hqdefault.jpg"], "uploadDate": "2026-09-18T07:16:34-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/W7YjQ8x0wsg", "contentUrl": "https://www.youtube.com/watch?v=W7YjQ8x0wsg", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M3S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/seventh-commandment-wicked-bible-typo/#faq", "mainEntity": [{"@type": "Question", "name": "What does the Seventh Commandment ask?", "acceptedAnswer": {"@type": "Answer", "text": "\"Thou shalt not commit adultery\" — in the video's framing, do not break the most important promise to your ultimate teammate. It is a team promise: the rule that protects the trust a marriage is built on."}}, {"@type": "Question", "name": "What was the original legal rulebook for adultery?", "acceptedAnswer": {"@type": "Answer", "text": "Ancient Levitical law required two eyewitnesses for a conviction. Penalties were severe — capital punishment, later softened to compelled divorce — while the rule's positive purpose was guarding intimacy and love."}}, {"@type": "Question", "name": "How did Jesus change the standard?", "acceptedAnswer": {"@type": "Answer", "text": "He moved it from physical actions to the secrets of the human heart: lust in the heart already counts as breach. In the scene of the woman caught in adultery, legal judgment turns into personal conscience — let the sinless cast the first stone."}}, {"@type": "Question", "name": "What was the \"Wicked Bible\" of 1631?", "acceptedAnswer": {"@type": "Answer", "text": "A London printing edition with a single missing word in the Seventh Commandment — dropping the \"not,\" which accidentally commanded the entire British empire to commit adultery. The typo became one of history's great printing scandals."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The 7th Commandment: The Ultimate Team Promise &amp; The &quot;Wicked Bible&quot; Typo</h1>
+<div class="tldr"><strong>TL;DR</strong>Why &quot;thou shalt not steal&quot; is really a team promise - and how one missing &quot;not&quot; in the Wicked Bible rewrote history.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:50</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/BSqVCt3aQqQ" title="The 7th Commandment: The Ultimate Team Promise &amp; The &quot;Wicked Bible&quot; Typo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The 7th Commandment: The Ultimate Team Promise &amp; The &quot;Wicked Bible&quot; Typo</p>
+<p class="vid-cap"><strong>Explainer:</strong> The 7th Commandment: The Ultimate Team Promise &amp; The &quot;Wicked Bible&quot; Typo</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> The Rigged Trial in the Bible Nobody Understands (The Missing Defendant) (1:02)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="W7YjQ8x0wsg" data-title="The Rigged Trial in the Bible Nobody Understands (The Missing Defendant)" role="button" tabindex="0" aria-label="Load Short video: The Rigged Trial in the Bible Nobody Understands (The Missing Defendant)" style="background-image:url(https://i.ytimg.com/vi/W7YjQ8x0wsg/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/W7YjQ8x0wsg/hqdefault.jpg" alt="The Rigged Trial in the Bible Nobody Understands (The Missing Defendant)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=W7YjQ8x0wsg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
-<p>"Thou shalt not commit adultery." Strip away the stern church-hall tone and the Seventh Commandment reads like the most human rule in the book: do not break the most important promise you have ever made to your ultimate teammate. Marriage, in this framing, is a two-person team, and adultery is the one betrayal that breaks the team from inside — which is why the rule sits among the ten biggest ones of all. The video walks through how this one short sentence grew a whole legal history, a heart-level reinterpretation, and one of the greatest printing scandals ever.</p>
-<p>The original rulebook came with serious engineering. Ancient Levitical law did not convict on rumor: it required two eyewitnesses, a safeguard any courtroom would respect today. The penalties were severe — adultery could carry capital punishment, later softened toward compelled divorce. But the tradition also insisted on the rule's positive side: this is a boundary that guards intimacy and love, protecting the space where a team's trust is built rather than merely punishing those who smash it.</p>
-<p>Then Jesus shifted the standard — from actions to the secrets of the human heart. Lust in the heart, he taught, already breaks the promise, which moves the commandment from a public behavior code into a private integrity audit. The famous scene of the woman caught in adultery completes the pivot: accusers ready to execute the law are told to let the one without sin cast the first stone, and legal judgment turns into personal conscience. The Apostle Paul added team-defense logic with his teaching on conjugal rights, while later voices — Catholic and Reformation views — framed the rule as protecting the whole community. Martin Luther distilled it to the heart's job description: loving and cherishing from the heart, not just refraining from the act.</p>
-<p>And then comes the typo of the century. In 1631, London printers produced a Bible edition now known as the "Wicked Bible" — because a single missing word reversed the Seventh Commandment, accidentally commanding the entire British empire to commit adultery. One dropped word, and the most famous prohibition in history became an instruction. The scandal remains the eternal warning to proofreaders and a perfect illustration of how much meaning a small rule carries.</p>
+<p>&quot;Thou shalt not commit adultery.&quot; Strip away the stern church-hall tone and the Seventh Commandment reads like the most human rule in the book: do not break the most important promise you have ever made to your ultimate teammate. Marriage, in this framing, is a two-person team, and adultery is the one betrayal that breaks the team from inside — which is why the rule sits among the ten biggest ones of all. The video walks through how this one short sentence grew a whole legal history, a heart-level reinterpretation, and one of the greatest printing scandals ever.</p>
+<p>The original rulebook came with serious engineering. Ancient Levitical law did not convict on rumor: it required two eyewitnesses, a safeguard any courtroom would respect today. The penalties were severe — adultery could carry capital punishment, later softened toward compelled divorce. But the tradition also insisted on the rule&#x27;s positive side: this is a boundary that guards intimacy and love, protecting the space where a team&#x27;s trust is built rather than merely punishing those who smash it.</p>
+<p>Then Jesus shifted the standard — from actions to the secrets of the human heart. Lust in the heart, he taught, already breaks the promise, which moves the commandment from a public behavior code into a private integrity audit. The famous scene of the woman caught in adultery completes the pivot: accusers ready to execute the law are told to let the one without sin cast the first stone, and legal judgment turns into personal conscience. The Apostle Paul added team-defense logic with his teaching on conjugal rights, while later voices — Catholic and Reformation views — framed the rule as protecting the whole community. Martin Luther distilled it to the heart&#x27;s job description: loving and cherishing from the heart, not just refraining from the act.</p>
+<p>And then comes the typo of the century. In 1631, London printers produced a Bible edition now known as the &quot;Wicked Bible&quot; — because a single missing word reversed the Seventh Commandment, accidentally commanding the entire British empire to commit adultery. One dropped word, and the most famous prohibition in history became an instruction. The scandal remains the eternal warning to proofreaders and a perfect illustration of how much meaning a small rule carries.</p>
 <p>That is the Seventh Commandment in one breath: a team promise with two-witness law, a heart-level upgrade, a stone-casting scene that swapped judgment for conscience — and a one-word typo that proved exactly what happens when the rule is not there. Promises hold teams together; this one simply got written down first.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>The Seventh Commandment is the ultimate team promise: don't betray your ultimate teammate — with ancient Levitical law requiring two eyewitnesses, penalties running from capital punishment to compelled divorce, and a positive core of guarding intimacy and love.</li>
-<li>Jesus shifted the standard from physical acts to the heart (lust as breach), the woman caught in adultery turned legal judgment into personal conscience, and Paul, Catholic and Reformation voices — Luther's "loving and cherishing from the heart" — framed the rule as community protection.</li>
-<li>The 1631 "Wicked Bible" typo proves the weight of one word: a single missing "not" accidentally commanded the entire British empire to commit adultery.</li>
+<li>The Seventh Commandment is the ultimate team promise: don&#x27;t betray your ultimate teammate — with ancient Levitical law requiring two eyewitnesses, penalties running from capital punishment to compelled divorce, and a positive core of guarding intimacy and love.</li>
+<li>Jesus shifted the standard from physical acts to the heart (lust as breach), the woman caught in adultery turned legal judgment into personal conscience, and Paul, Catholic and Reformation voices — Luther&#x27;s &quot;loving and cherishing from the heart&quot; — framed the rule as community protection.</li>
+<li>The 1631 &quot;Wicked Bible&quot; typo proves the weight of one word: a single missing &quot;not&quot; accidentally commanded the entire British empire to commit adultery.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What does the Seventh Commandment ask?</h3>
-<p>"Thou shalt not commit adultery" — in the video's framing, do not break the most important promise to your ultimate teammate. It is a team promise: the rule that protects the trust a marriage is built on.</p>
+<p>&quot;Thou shalt not commit adultery&quot; — in the video&#x27;s framing, do not break the most important promise to your ultimate teammate. It is a team promise: the rule that protects the trust a marriage is built on.</p>
 <h3>What was the original legal rulebook for adultery?</h3>
-<p>Ancient Levitical law required two eyewitnesses for a conviction. Penalties were severe — capital punishment, later softened to compelled divorce — while the rule's positive purpose was guarding intimacy and love.</p>
+<p>Ancient Levitical law required two eyewitnesses for a conviction. Penalties were severe — capital punishment, later softened to compelled divorce — while the rule&#x27;s positive purpose was guarding intimacy and love.</p>
 <h3>How did Jesus change the standard?</h3>
 <p>He moved it from physical actions to the secrets of the human heart: lust in the heart already counts as breach. In the scene of the woman caught in adultery, legal judgment turns into personal conscience — let the sinless cast the first stone.</p>
-<h3>What was the "Wicked Bible" of 1631?</h3>
-<p>A London printing edition with a single missing word in the Seventh Commandment — dropping the "not," which accidentally commanded the entire British empire to commit adultery. The typo became one of history's great printing scandals.</p>
+<h3>What was the &quot;Wicked Bible&quot; of 1631?</h3>
+<p>A London printing edition with a single missing word in the Seventh Commandment — dropping the &quot;not,&quot; which accidentally commanded the entire British empire to commit adultery. The typo became one of history&#x27;s great printing scandals.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Thou_shalt_not_commit_adultery" rel="noopener noreferrer">Thou shalt not commit adultery — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=BSqVCt3aQqQ" rel="noopener noreferrer">https://www.youtube.com/watch?v=BSqVCt3aQqQ</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=BSqVCt3aQqQ&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/ever/">Book850</a>:</strong> <a href="https://be850.sok.lv/ever/">Ch 73: Ever (ever)</a> &mdash; <span class="rel-desc">Basic English word #73 &#x27;ever&#x27;: The ever says: all the goes of it come under one say. The who came with the say and gave the ones...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-30/">Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”</a> &mdash; <span class="rel-desc">The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -159,7 +171,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,123 +34,124 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Secret Weapon of Smart Communicators: How ELI5 Changes Everything", "description": "The curse of knowledge seals experts inside their jargon. ELI5 is the escape hatch: explain like the listener is five.", "image": "https://i.ytimg.com/vi/4GdTMCwXQN8/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-10-16", "mainEntityOfPage": "https://eli5.sok.lv/eli5-method/", "about": {"@type": "Thing", "name": "eli5"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Secret Weapon of Smart Communicators: How ELI5 Changes Everything", "description": "The curse of knowledge seals experts inside their jargon. ELI5 is the escape hatch: explain like the listener is five.", "thumbnailUrl": ["https://i.ytimg.com/vi/4GdTMCwXQN8/hqdefault.jpg"], "uploadDate": "2026-10-16T00:00:00+00:00", "duration": "PT8M20S", "contentUrl": "https://www.youtube.com/watch?v=4GdTMCwXQN8", "embedUrl": "https://www.youtube-nocookie.com/embed/4GdTMCwXQN8", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does ELI5 actually stand for?", "acceptedAnswer": {"@type": "Answer", "text": "\"Explain Like I'm Five.\" It started as an internet acronym asking for a jargon-free explanation and evolved into a serious communication framework used far outside the internet &mdash; in engineering, libraries and even nuclear security."}}, {"@type": "Question", "name": "Why do experts struggle to explain simply?", "acceptedAnswer": {"@type": "Answer", "text": "Because of the curse of knowledge: once you understand something deeply, you forget what it felt like not to understand it. Jargon feels natural to the expert and like a locked door to everyone else. ELI5 is a deliberate workaround for that curse."}}, {"@type": "Question", "name": "How did ELI5 move from slang to a real method?", "acceptedAnswer": {"@type": "Answer", "text": "Between 2016 and 2019 it entered print and professional practice: engineering storytelling in 2016, library genealogy in 2017, and global nuclear security risk verification in 2019. Each case proved the same thing &mdash; simplification scales across audiences."}}, {"@type": "Question", "name": "How do I use ELI5 myself?", "acceptedAnswer": {"@type": "Answer", "text": "Explain the idea in plain words, then ask \"can you verify?\" &mdash; let the listener repeat it back in their own experience. For learning, write one \"Today I Learned\" line a day in five-year-old language. If it is hard to write simply, you have found the exact gap in your understanding."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/eli5-method/#article", "headline": "The Secret Weapon of Smart Communicators: How ELI5 Changes Everything", "description": "The curse of knowledge seals experts inside their jargon. ELI5 is the escape hatch: explain like the listener is five.", "image": "https://i.ytimg.com/vi/4GdTMCwXQN8/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-10-16", "mainEntityOfPage": "https://eli5.sok.lv/eli5-method/", "about": {"@type": "Thing", "name": "eli5"}, "video": [{"@id": "https://eli5.sok.lv/eli5-method/#video-4GdTMCwXQN8"}, {"@id": "https://eli5.sok.lv/eli5-method/#video-__dx2Q2DtQc"}]}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/eli5-method/#video-4GdTMCwXQN8", "name": "The Secret Weapon of Smart Communicators: How ELI5 Changes Everything", "description": "The curse of knowledge seals experts inside their jargon. ELI5 is the escape hatch: explain like the listener is five.", "thumbnailUrl": ["https://i.ytimg.com/vi/4GdTMCwXQN8/hqdefault.jpg"], "uploadDate": "2026-10-16T04:41:17-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/4GdTMCwXQN8", "contentUrl": "https://www.youtube.com/watch?v=4GdTMCwXQN8", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT8M20S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/eli5-method/#video-__dx2Q2DtQc", "name": "What ELI5 Actually Means: How to Explain Anything Simply 🚀", "description": "Ever wondered what ELI5 really means and why it changed internet communication forever? ELI5 stands for \"Explain Like I'm Five\" — a powerful framework designed to break down dense jargon, intimidating formulas, and comp", "thumbnailUrl": ["https://i.ytimg.com/vi/__dx2Q2DtQc/hqdefault.jpg"], "uploadDate": "2026-09-30T04:43:33-07:00", "embedUrl": "https://www.youtube-nocookie.com/embed/__dx2Q2DtQc", "contentUrl": "https://www.youtube.com/watch?v=__dx2Q2DtQc", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M6S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/eli5-method/#faq", "mainEntity": [{"@type": "Question", "name": "What does ELI5 actually stand for?", "acceptedAnswer": {"@type": "Answer", "text": "\"Explain Like I'm Five.\" It started as an internet acronym asking for a jargon-free explanation and evolved into a serious communication framework used far outside the internet &mdash; in engineering, libraries and even nuclear security."}}, {"@type": "Question", "name": "Why do experts struggle to explain simply?", "acceptedAnswer": {"@type": "Answer", "text": "Because of the curse of knowledge: once you understand something deeply, you forget what it felt like not to understand it. Jargon feels natural to the expert and like a locked door to everyone else. ELI5 is a deliberate workaround for that curse."}}, {"@type": "Question", "name": "How did ELI5 move from slang to a real method?", "acceptedAnswer": {"@type": "Answer", "text": "Between 2016 and 2019 it entered print and professional practice: engineering storytelling in 2016, library genealogy in 2017, and global nuclear security risk verification in 2019. Each case proved the same thing &mdash; simplification scales across audiences."}}, {"@type": "Question", "name": "How do I use ELI5 myself?", "acceptedAnswer": {"@type": "Answer", "text": "Explain the idea in plain words, then ask \"can you verify?\" &mdash; let the listener repeat it back in their own experience. For learning, write one \"Today I Learned\" line a day in five-year-old language. If it is hard to write simply, you have found the exact gap in your understanding."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-eli5">ELI5 method</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-eli5">ELI5 method</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; ELI5 method</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Secret Weapon of Smart Communicators: How ELI5 Changes Everything</h1>
-<p class="sub">The ELI5 method itself, explained like you are five.</p>
+<div class="tldr"><strong>TL;DR</strong>The curse of knowledge seals experts inside their jargon. ELI5 is the escape hatch: explain like the listener is five.</div>
 
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 8:20</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/4GdTMCwXQN8" title="The Secret Weapon of Smart Communicators: How ELI5 Changes Everything" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Secret Weapon of Smart Communicators: How ELI5 Changes Everything</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Secret Weapon of Smart Communicators: How ELI5 Changes Everything</p>
 </div>
-<details class="short-toggle">
-<summary>In a hurry? Watch the quick version — What ELI5 Actually Means: How to Explain Anything Simply 🚀</summary>
-<div class="vid vid-short">
-<div class="yt-facade" data-vid="__dx2Q2DtQc" data-title="What ELI5 Actually Means: How to Explain Anything Simply 🚀" role="button" tabindex="0" aria-label="Play video: What ELI5 Actually Means: How to Explain Anything Simply 🚀" style="background-image:url(https://i.ytimg.com/vi/__dx2Q2DtQc/hqdefault.jpg)"><span class="yt-play" aria-hidden="true"></span></div>
-<p class="vid-cap">What ELI5 Actually Means: How to Explain Anything Simply 🚀</p>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> What ELI5 Actually Means: How to Explain Anything Simply 🚀 (1:06)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="__dx2Q2DtQc" data-title="What ELI5 Actually Means: How to Explain Anything Simply 🚀" role="button" tabindex="0" aria-label="Load Short video: What ELI5 Actually Means: How to Explain Anything Simply 🚀" style="background-image:url(https://i.ytimg.com/vi/__dx2Q2DtQc/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/__dx2Q2DtQc/hqdefault.jpg" alt="What ELI5 Actually Means: How to Explain Anything Simply 🚀" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=__dx2Q2DtQc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
 </div>
 </details>
+</div>
 </section>
 
 <article class="card story">
-<p>Every expert carries a curse, and it is called the curse of knowledge. Once you deeply understand something, it becomes physically hard to imagine not understanding it. So when an expert explains their field, the jargon pours out — dense, precise, and completely sealed to anyone outside the guild. The audience nods, understands nothing, and walks away. This is the problem ELI5 was invented to break.</p>
-<p>ELI5 stands for "Explain Like I'm Five". It began as an internet acronym — a casual request on forums: drop the jargon and explain it as if I were a small child. Nobody planned a revolution. But the idea was too useful to stay slang, and over the years it evolved into an essential communication framework used by top engineers, researchers, and even global security experts. From a joke online to a professional tool — that journey is the first lesson: simplicity scales.</p>
-<p>The timeline tells the story. Around 2016–2019, ELI5 moved from internet slang into print: style guides and professional writing started treating "explain it like I'm five" as a legitimate method, not a meme. In 2016, engineering teams used it for scalable storytelling — explaining complex systems so that whole companies, not just specialists, could follow. In 2017, librarians applied it to genealogy and family history, helping ordinary people navigate archives built for scholars. And in 2019, ELI5 reached the most serious room imaginable: global nuclear security, where experts used plain-language frameworks to communicate risk verification across languages, agencies and borders. If it works for nuclear risk, it works for your slide deck.</p>
-<p>The core move is a question: "Can you verify?" Can the listener repeat the idea back and check it against their own experience? If not, the explanation has not happened yet — only the words have. ELI5 turns explaining from a speech into a loop: explain, check, adjust.</p>
-<p>And it loops again with learning. ELI5 pairs naturally with TIL — "Today I Learned" — the habit of capturing one clear new thing per day. To write a TIL honestly, you must first ELI5 it to yourself. If you cannot explain it simply, you have not learned it; you have only met it. That is the learning loop: simplify to understand, understand to remember.</p>
-<p>So here is the secret weapon, laid bare. Simplifying is not dumbing down — it is the opposite. It is proof of mastery, the mark of someone who knows a subject so well they can rebuild it from scratch in front of a five-year-old. The experts who struggle to explain are not too smart; they are simply still cursed. ELI5 is the cure.</p>
+<p>Every expert carries a curse, and it is called the curse of knowledge. Once you deeply understand something, it becomes physically hard to imagine not understanding it. So when an expert explains their field, the jargon pours out &amp;mdash; dense, precise, and completely sealed to anyone outside the guild. The audience nods, understands nothing, and walks away. This is the problem ELI5 was invented to break.</p>
+<p>ELI5 stands for &quot;Explain Like I&#x27;m Five&quot;. It began as an internet acronym &amp;mdash; a casual request on forums: drop the jargon and explain it as if I were a small child. Nobody planned a revolution. But the idea was too useful to stay slang, and over the years it evolved into an essential communication framework used by top engineers, researchers, and even global security experts. From a joke online to a professional tool &amp;mdash; that journey is the first lesson: simplicity scales.</p>
+<p>The timeline tells the story. Around 2016&amp;ndash;2019, ELI5 moved from internet slang into print: style guides and professional writing started treating &quot;explain it like I&#x27;m five&quot; as a legitimate method, not a meme. In 2016, engineering teams used it for scalable storytelling &amp;mdash; explaining complex systems so that whole companies, not just specialists, could follow. In 2017, librarians applied it to genealogy and family history, helping ordinary people navigate archives built for scholars. And in 2019, ELI5 reached the most serious room imaginable: global nuclear security, where experts used plain-language frameworks to communicate risk verification across languages, agencies and borders. If it works for nuclear risk, it works for your slide deck.</p>
+<p>The core move is a question: &quot;Can you verify?&quot; Can the listener repeat the idea back and check it against their own experience? If not, the explanation has not happened yet &amp;mdash; only the words have. ELI5 turns explaining from a speech into a loop: explain, check, adjust.</p>
+<p>And it loops again with learning. ELI5 pairs naturally with TIL &amp;mdash; &quot;Today I Learned&quot; &amp;mdash; the habit of capturing one clear new thing per day. To write a TIL honestly, you must first ELI5 it to yourself. If you cannot explain it simply, you have not learned it; you have only met it. That is the learning loop: simplify to understand, understand to remember.</p>
+<p>So here is the secret weapon, laid bare. Simplifying is not dumbing down &amp;mdash; it is the opposite. It is proof of mastery, the mark of someone who knows a subject so well they can rebuild it from scratch in front of a five-year-old. The experts who struggle to explain are not too smart; they are simply still cursed. ELI5 is the cure.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>ELI5 ("Explain Like I'm Five") grew from internet slang into a communication framework used by engineers, researchers and global security experts.</li>
-<li>The curse of knowledge makes experts explain in jargon; the cure is the "can you verify?" loop — explain, check, adjust.</li>
-<li>Pairing ELI5 with TIL ("Today I Learned") turns it into a learning engine: if you cannot explain it simply, you have not learned it yet.</li>
+<li>ELI5 (&quot;Explain Like I&#x27;m Five&quot;) grew from internet slang into a communication framework used by engineers, researchers and global security experts.</li>
+<li>The curse of knowledge makes experts explain in jargon; the cure is the &quot;can you verify?&quot; loop &amp;mdash; explain, check, adjust.</li>
+<li>Pairing ELI5 with TIL (&quot;Today I Learned&quot;) turns it into a learning engine: if you cannot explain it simply, you have not learned it yet.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>What does ELI5 actually stand for?</h3>
-<p>"Explain Like I'm Five." It started as an internet acronym asking for a jargon-free explanation and evolved into a serious communication framework used far outside the internet — in engineering, libraries and even nuclear security.</p>
+<p>&quot;Explain Like I&#x27;m Five.&quot; It started as an internet acronym asking for a jargon-free explanation and evolved into a serious communication framework used far outside the internet &amp;mdash; in engineering, libraries and even nuclear security.</p>
 <h3>Why do experts struggle to explain simply?</h3>
 <p>Because of the curse of knowledge: once you understand something deeply, you forget what it felt like not to understand it. Jargon feels natural to the expert and like a locked door to everyone else. ELI5 is a deliberate workaround for that curse.</p>
 <h3>How did ELI5 move from slang to a real method?</h3>
-<p>Between 2016 and 2019 it entered print and professional practice: engineering storytelling in 2016, library genealogy in 2017, and global nuclear security risk verification in 2019. Each case proved the same thing — simplification scales across audiences.</p>
+<p>Between 2016 and 2019 it entered print and professional practice: engineering storytelling in 2016, library genealogy in 2017, and global nuclear security risk verification in 2019. Each case proved the same thing &amp;mdash; simplification scales across audiences.</p>
 <h3>How do I use ELI5 myself?</h3>
-<p>Explain the idea in plain words, then ask "can you verify?" — let the listener repeat it back in their own experience. For learning, write one "Today I Learned" line a day in five-year-old language. If it is hard to write simply, you have found the exact gap in your understanding.</p>
-</div>
+<p>Explain the idea in plain words, then ask &quot;can you verify?&quot; &amp;mdash; let the listener repeat it back in their own experience. For learning, write one &quot;Today I Learned&quot; line a day in five-year-old language. If it is hard to write simply, you have found the exact gap in your understanding.</p>
+</details>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=4GdTMCwXQN8&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-10/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-10/">Sky Chapter · The Friction of First Intent</a> &mdash; <span class="rel-desc">The New Moon’s initial spark meets the hard edge of reality, turning yesterday&#x27;s optimism into a rigorous test of endurance.</span></li><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-10/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-10/">A Simple World Action Model Strips Out Denoising for Fast Control</a> &mdash; <span class="rel-desc">A simple feature-to-action regression method predicts action chunks directly from frozen visual features using L1 loss.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://neural.sok.lv/episodes/2026-12-09/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-09/">Sparse Edit Maps Deliver Fast, Drift-Free Multi-Turn Image Editing</a> &mdash; <span class="rel-desc">A sparse editing approach updates only latent tokens for local changes, cutting diffusion costs and preventing drift.</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-11-25/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-11-25/">Sky Chapter · Chapter 5 / Day 5 — “The Moon Changes Rooms”</a> &mdash; <span class="rel-desc">The full Moon packs up and moves house — out of Taurus, into Gemini, still 99.8% lit and standing across from the Sagittarius...</span></li><li><strong><a href="https://be850.sok.lv/far/">Book850</a>:</strong> <a href="https://be850.sok.lv/far/">Ch 74: Far (far)</a> &mdash; <span class="rel-desc">Basic English word #74 &#x27;far&#x27;: The far says: a go goes from a from to a to, and the far of it is the much of the go — how much of...</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -166,7 +167,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

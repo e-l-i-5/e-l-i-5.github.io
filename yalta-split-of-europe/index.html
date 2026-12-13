@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,120 +34,126 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Eight Days in Yalta: The Meeting That Split Europe", "description": "In February 1945 three leaders met at Yalta to plan peace — and accidentally drew the line that split Europe for 44 years.", "image": "https://i.ytimg.com/vi/JQrHx87xCtM/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-22", "mainEntityOfPage": "https://eli5.sok.lv/yalta-split-of-europe/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "Eight Days in Yalta: The Meeting That Split Europe", "description": "In February 1945 three leaders met at Yalta to plan peace — and accidentally drew the line that split Europe for 44 years.", "thumbnailUrl": ["https://i.ytimg.com/vi/JQrHx87xCtM/hqdefault.jpg"], "uploadDate": "2026-11-22T00:00:00+00:00", "duration": "PT7M30S", "contentUrl": "https://www.youtube.com/watch?v=JQrHx87xCtM", "embedUrl": "https://www.youtube-nocookie.com/embed/JQrHx87xCtM", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who attended the Yalta Conference and when?", "acceptedAnswer": {"@type": "Answer", "text": "Roosevelt (USA), Churchill (UK) and Stalin (USSR), in February 1945, at a Crimean palace — months before the war in Europe ended in May. It was their last meeting; Roosevelt died two months later."}}, {"@type": "Question", "name": "What did Yalta decide about Germany?", "acceptedAnswer": {"@type": "Answer", "text": "Germany would surrender unconditionally and be split into four occupation zones — American, British, French and Soviet — with Berlin similarly divided. The plan included demilitarization, denazification and war crimes trials. In practice, the zones later hardened into West and East Germany."}}, {"@type": "Question", "name": "Why is Yalta blamed for starting the Cold War?", "acceptedAnswer": {"@type": "Answer", "text": "Because the promises about free elections in Poland and Eastern Europe were never enforced — the Soviet Union installed friendly governments there instead. Whether that was betrayal or simple realism given who held the territory, the result was a divided Europe and four decades of Cold War."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/yalta-split-of-europe/#article", "headline": "Eight Days in Yalta: The Meeting That Split Europe", "description": "In February 1945 three leaders met at Yalta to plan peace — and accidentally drew the line that split Europe for 44 years.", "image": "https://i.ytimg.com/vi/JQrHx87xCtM/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-22", "mainEntityOfPage": "https://eli5.sok.lv/yalta-split-of-europe/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/yalta-split-of-europe/#video-JQrHx87xCtM"}, {"@id": "https://eli5.sok.lv/yalta-split-of-europe/#video-s8NN9K3IPqY"}], "citation": "https://en.wikipedia.org/wiki/Yalta_Conference"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/yalta-split-of-europe/#video-JQrHx87xCtM", "name": "Eight Days in Yalta: The Meeting That Split Europe", "description": "In February 1945 three leaders met at Yalta to plan peace — and accidentally drew the line that split Europe for 44 years.", "thumbnailUrl": ["https://i.ytimg.com/vi/JQrHx87xCtM/hqdefault.jpg"], "uploadDate": "2026-11-22T03:15:58-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/JQrHx87xCtM", "contentUrl": "https://www.youtube.com/watch?v=JQrHx87xCtM", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M30S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/yalta-split-of-europe/#video-s8NN9K3IPqY", "name": "How One Meeting in Yalta Split Europe in Two! (Cold War for Kids)", "description": "Ever wonder how a peace meeting at the end of World War II accidentally helped start the Cold War? Let’s break down the Yalta Conference like you’re five! In 1945, the leaders of the US, the UK, and the Soviet Union met", "thumbnailUrl": ["https://i.ytimg.com/vi/s8NN9K3IPqY/hqdefault.jpg"], "uploadDate": "2026-11-22T03:11:12-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/s8NN9K3IPqY", "contentUrl": "https://www.youtube.com/watch?v=s8NN9K3IPqY", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M23S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/yalta-split-of-europe/#faq", "mainEntity": [{"@type": "Question", "name": "Who attended the Yalta Conference and when?", "acceptedAnswer": {"@type": "Answer", "text": "Roosevelt (USA), Churchill (UK) and Stalin (USSR), in February 1945, at a Crimean palace — months before the war in Europe ended in May. It was their last meeting; Roosevelt died two months later."}}, {"@type": "Question", "name": "What did Yalta decide about Germany?", "acceptedAnswer": {"@type": "Answer", "text": "Germany would surrender unconditionally and be split into four occupation zones — American, British, French and Soviet — with Berlin similarly divided. The plan included demilitarization, denazification and war crimes trials. In practice, the zones later hardened into West and East Germany."}}, {"@type": "Question", "name": "Why is Yalta blamed for starting the Cold War?", "acceptedAnswer": {"@type": "Answer", "text": "Because the promises about free elections in Poland and Eastern Europe were never enforced — the Soviet Union installed friendly governments there instead. Whether that was betrayal or simple realism given who held the territory, the result was a divided Europe and four decades of Cold War."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>Eight Days in Yalta: The Meeting That Split Europe</h1>
+<div class="tldr"><strong>TL;DR</strong>In February 1945 three leaders met at Yalta to plan peace — and accidentally drew the line that split Europe for 44 years.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 7:30</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/JQrHx87xCtM" title="Eight Days in Yalta: The Meeting That Split Europe" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">Eight Days in Yalta: The Meeting That Split Europe</p>
+<p class="vid-cap"><strong>Explainer:</strong> Eight Days in Yalta: The Meeting That Split Europe</p>
 </div>
-<details class="short-toggle">
-<summary>In a hurry? Watch the quick version — How One Meeting in Yalta Split Europe in Two! (Cold War for Kids)</summary>
-<div class="vid vid-short">
-<div class="yt-facade" data-vid="s8NN9K3IPqY" data-title="How One Meeting in Yalta Split Europe in Two! (Cold War for Kids)" role="button" tabindex="0" aria-label="Play video: How One Meeting in Yalta Split Europe in Two! (Cold War for Kids)" style="background-image:url(https://i.ytimg.com/vi/s8NN9K3IPqY/hqdefault.jpg)"><span class="yt-play" aria-hidden="true"></span></div>
-<p class="vid-cap">How One Meeting in Yalta Split Europe in Two! (Cold War for Kids)</p>
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> How One Meeting in Yalta Split Europe in Two! (Cold War for Kids) (1:23)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="s8NN9K3IPqY" data-title="How One Meeting in Yalta Split Europe in Two! (Cold War for Kids)" role="button" tabindex="0" aria-label="Load Short video: How One Meeting in Yalta Split Europe in Two! (Cold War for Kids)" style="background-image:url(https://i.ytimg.com/vi/s8NN9K3IPqY/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/s8NN9K3IPqY/hqdefault.jpg" alt="How One Meeting in Yalta Split Europe in Two! (Cold War for Kids)" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=s8NN9K3IPqY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
 </div>
 </details>
+</div>
 </section>
 
 <article class="card story">
 <p>In February 1945, with World War II almost won, three tired men met in a Crimean seaside palace to plan the post-war world. Franklin Roosevelt of the United States, Winston Churchill of Britain and Joseph Stalin of the Soviet Union came to Yalta hoping to make peace — and, without quite meaning to, sketched the map of a conflict that would outlast any peace they planned.</p>
-<p>The deals they made were mostly sensible and even necessary. Germany would surrender unconditionally, and was split — with its capital Berlin — into four occupation zones (America, Britain, France and the USSR) so no single power would control it again; they planned demilitarization, war-crimes trials and reparations. Stalin promised to enter the war against Japan a few months after Germany's surrender, in exchange for territory in Asia. On paper, a reasonable checklist for finishing the war and rebuilding the world.</p>
-<p>But hidden inside those agreements was a fault line. The hardest question — what kind of governments Poland and Eastern Europe would get after liberation — got a vague answer: Stalin promised "free and unfettered elections" there. Roosevelt and Churchill heard a commitment to democracy; Stalin heard a formality to arrange on his own terms — and with Soviet soldiers standing all over Eastern Europe, the answer turned out to depend on whose tanks were parked in the town square.</p>
-<p>Within a few years the vague words had hardened into a concrete wall — not a literal one yet, but an "Iron Curtain" of border posts, censorship and armed camps. Germany's occupation zones became two rival German states; Eastern Europe became the Soviet sphere; and the split ran through Europe for over four decades. Yalta is remembered both as the end of one war and the starting line of the next one — the Cold War.</p>
-<p>The lesson of Yalta is not that the three leaders were fools. Peace agreements live or die by their smallest, vaguest clauses: "free elections" without a way to enforce them turned out to be worth exactly as much as the army standing nearby. A map can be drawn in eight days; whether the words on it mean what everyone heard is decided in the years that follow.</p>
+<p>The deals they made were mostly sensible and even necessary. Germany would surrender unconditionally, and was split — with its capital Berlin — into four occupation zones (America, Britain, France and the USSR) so no single power would control it again; they planned demilitarization, war-crimes trials and reparations. Stalin promised to enter the war against Japan a few months after Germany&#x27;s surrender, in exchange for territory in Asia. On paper, a reasonable checklist for finishing the war and rebuilding the world.</p>
+<p>But hidden inside those agreements was a fault line. The hardest question — what kind of governments Poland and Eastern Europe would get after liberation — got a vague answer: Stalin promised &quot;free and unfettered elections&quot; there. Roosevelt and Churchill heard a commitment to democracy; Stalin heard a formality to arrange on his own terms — and with Soviet soldiers standing all over Eastern Europe, the answer turned out to depend on whose tanks were parked in the town square.</p>
+<p>Within a few years the vague words had hardened into a concrete wall — not a literal one yet, but an &quot;Iron Curtain&quot; of border posts, censorship and armed camps. Germany&#x27;s occupation zones became two rival German states; Eastern Europe became the Soviet sphere; and the split ran through Europe for over four decades. Yalta is remembered both as the end of one war and the starting line of the next one — the Cold War.</p>
+<p>The lesson of Yalta is not that the three leaders were fools. Peace agreements live or die by their smallest, vaguest clauses: &quot;free elections&quot; without a way to enforce them turned out to be worth exactly as much as the army standing nearby. A map can be drawn in eight days; whether the words on it mean what everyone heard is decided in the years that follow.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
-<li>At Yalta (February 1945), Roosevelt, Churchill and Stalin planned the post-war world: Germany's unconditional surrender, four occupation zones, war crimes trials, and Stalin's promise to fight Japan.</li>
-<li>The fatal vagueness: Stalin pledged "free and unfettered elections" in Eastern Europe — a promise nobody could verify, with Soviet troops already standing there.</li>
+<li>At Yalta (February 1945), Roosevelt, Churchill and Stalin planned the post-war world: Germany&#x27;s unconditional surrender, four occupation zones, war crimes trials, and Stalin&#x27;s promise to fight Japan.</li>
+<li>The fatal vagueness: Stalin pledged &quot;free and unfettered elections&quot; in Eastern Europe — a promise nobody could verify, with Soviet troops already standing there.</li>
 <li>The vague words hardened into the Iron Curtain and a divided Germany, making Yalta both the closing chapter of World War II and the opening chapter of the Cold War.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>Who attended the Yalta Conference and when?</h3>
 <p>Roosevelt (USA), Churchill (UK) and Stalin (USSR), in February 1945, at a Crimean palace — months before the war in Europe ended in May. It was their last meeting; Roosevelt died two months later.</p>
 <h3>What did Yalta decide about Germany?</h3>
 <p>Germany would surrender unconditionally and be split into four occupation zones — American, British, French and Soviet — with Berlin similarly divided. The plan included demilitarization, denazification and war crimes trials. In practice, the zones later hardened into West and East Germany.</p>
 <h3>Why is Yalta blamed for starting the Cold War?</h3>
 <p>Because the promises about free elections in Poland and Eastern Europe were never enforced — the Soviet Union installed friendly governments there instead. Whether that was betrayal or simple realism given who held the territory, the result was a divided Europe and four decades of Cold War.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Yalta_Conference" rel="noopener noreferrer">Yalta Conference — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=JQrHx87xCtM" rel="noopener noreferrer">https://www.youtube.com/watch?v=JQrHx87xCtM</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
 <div class="card playlist-card"><strong>Watch in Playlist:</strong> <a href="https://www.youtube.com/watch?v=JQrHx87xCtM&amp;list=PLdTdpDcGczVA" rel="noopener noreferrer">Explain Like I&#x27;m Five</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdTdpDcGczVA" rel="noopener noreferrer">Full series &rarr;</a></div>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://be850.sok.lv/in/">Book850</a>:</strong> <a href="https://be850.sok.lv/in/">Ch 30: In (in)</a> &mdash; <span class="rel-desc">Basic English word #30 &#x27;in&#x27;: I see it. It sees me. I go after the send; the send comes against me. I am among them; they are...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-13/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-13/">Causal Self Forcing: Why Causal Teachers Beat Bidirectional Video Distillation</a> &mdash; <span class="rel-desc">Causal Self Forcing improves few-step autoregressive video models by utilizing a Diffusion-Forcing teacher on noised history.</span></li><li><strong><a href="https://papersky.sok.lv/journal/2026-12-02/">Paper Sky</a>:</strong> <a href="https://papersky.sok.lv/journal/2026-12-02/">Chapter 8 · The Guardrail Held</a> &mdash; <span class="rel-desc">Paper Sky chapter 8, refreshed at 08:05 UTC: real snapshot, ELI5 five measurements, honest $1,000 paper ledger — WAIT with no...</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://vita.sok.lv/weekly/2026-12-10-vitamin-e/">Vita</a>:</strong> <a href="https://vita.sok.lv/weekly/2026-12-10-vitamin-e/">Vitamin E — Molecular bodyguard of the cell membrane bilayer</a> &mdash; <span class="rel-desc">Vita note 10: Fat-soluble antioxidant families safeguarding lipid structures, backed by NIH ODS, EFSA, and Europe PMC data — no...</span></li><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -163,7 +169,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;

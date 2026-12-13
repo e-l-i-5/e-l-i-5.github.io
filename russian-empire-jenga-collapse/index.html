@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Consent Mode v2 (2026-11-12, kraser: cookie compliance, minimum footprint):
+<!-- Consent Mode v2 (cookie compliance, minimum footprint):
      everything denied by default — no analytics cookies before an explicit opt-in. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,117 +34,136 @@
 <meta name="theme-color" content="#121016">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
-:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}body{background-color:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%)}.ad-slot{margin:1.5rem 0}
-
+:root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem}
-h1{font-size:2rem;line-height:1.2;margin:0 0 .5rem}
-.sub{color:var(--mut);font-size:1.05rem;margin:0 0 2rem}
-.card{background:var(--card);border:1px solid var(--bdr);border-radius:12px;padding:1.25rem 1.4rem;margin:0 0 1.5rem}
-.card h2{font-size:1.3rem;margin:.2rem 0 .8rem}
-.story p{margin:.7rem 0}
-.story .lead{color:var(--mut);font-weight:600;margin:0 0 .9rem}
-.faq h3{font-size:1.05rem;margin:1rem 0 .25rem}
-.faq p{margin:0 0 .4rem}
-ul.short{margin:.3rem 0;padding-left:1.2rem}
-ul.short li{margin:.35rem 0}
-.watch h2{font-size:1.3rem;margin:2.2rem 0 1rem}
-.vid{margin:0 0 1.25rem}
-.vid iframe{display:block;border:0;border-radius:12px;background:var(--bdr)}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg-base);background-image:radial-gradient(760px 280px at 18% -60px,rgba(251,113,133,.12),transparent 72%),radial-gradient(560px 240px at 92% -40px,rgba(167,139,250,.11),transparent 72%);color:var(--text-main)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:clamp(1.7rem,4vw,2.15rem);line-height:1.2;margin:.35rem 0 .75rem}
+.sub{color:var(--text-muted);font-size:1.02rem;margin:0 0 1.6rem}
+.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(251,113,133,.32);border-radius:999px;padding:.18rem .65rem;font-size:.76rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.fmt-badge{vertical-align:middle;margin-right:.3rem}
+.tldr{background:linear-gradient(135deg,rgba(251,113,133,.09),rgba(167,139,250,.08));border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.4rem;font-size:.96rem}
+.tldr strong{color:var(--accent-2);margin-right:.35rem}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.45rem;margin:0 0 1.4rem}
+.card h2{font-size:1.28rem;margin:.2rem 0 .8rem;color:var(--text-main)}
+details.card summary{cursor:pointer;font-size:1.18rem;font-weight:700;list-style:none;color:var(--text-main)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" ▾";color:var(--accent-2);font-size:.95rem}
+.story p{margin:.75rem 0}
+.faq h3{font-size:1.05rem;margin:1rem 0 .25rem;color:var(--accent-2)}
+.faq p{margin:0 0 .45rem}
+ul.short{margin:.4rem 0;padding-left:1.2rem}
+ul.short li{margin:.4rem 0}
+.watch h2{font-size:1.25rem;margin:1.6rem 0 .85rem}
+.vid{margin:0 0 1.15rem}
+.vid iframe{display:block;border:0;border-radius:12px;background:var(--bg-elevated)}
 .vid-full iframe{width:100%;aspect-ratio:16/9}
-.vid-short iframe{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
 .vid-short{text-align:center}
-.vid-cap{color:var(--mut);font-size:.9rem;margin:.45rem 0 0}
-.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer}
-.vid .yt-facade{display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9}
-.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
-.yt-facade:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.82);display:flex;align-items:center;justify-content:center}
+.vid-short iframe,.vid-short .yt-facade{width:min(100%,270px);aspect-ratio:9/16;margin:0 auto}
+.vid-cap{color:var(--text-muted);font-size:.88rem;margin:.45rem 0 0}
+.alt-videos{display:flex;flex-direction:column;gap:.75rem;margin:0 0 1.4rem}
+details.vid-panel{background:var(--bg-surface);border:1px solid var(--border);border-radius:12px;padding:.75rem 1rem}
+details.vid-panel summary{cursor:pointer;font-weight:600;color:var(--text-main);list-style:none}
+details.vid-panel summary::-webkit-details-marker{display:none}
+details.vid-panel summary::after{content:" ▾";color:var(--accent-2)}
+.yt-facade{position:relative;background:#000 center/cover no-repeat;cursor:pointer;display:block;border:0;border-radius:12px;width:100%;aspect-ratio:16/9;overflow:hidden}
+.yt-facade img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.yt-facade:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.yt-play{position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(23,18,30,.85);display:flex;align-items:center;justify-content:center}
 .yt-play:before{content:"";border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
-.short-toggle{margin:14px 0 0}
-.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--acc);cursor:pointer}
-a{color:var(--acc);text-decoration:underline dotted;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:8px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700}
-.crumbs{font-size:.9rem;color:var(--mut);margin:0 0 1.1rem}
-#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--card);border:1px solid var(--bdr);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.trust-badge{background:rgba(56,189,248,.14);color:#38BDF8;border-color:rgba(56,189,248,.35);margin-left:.35rem}.trust-note{background:var(--bg-surface,#1C1824);border:1px solid var(--border,#322B42);border-left:3px solid #38BDF8;border-radius:12px;padding:.85rem 1.1rem;margin:0 0 1.35rem;font-size:.88rem;color:var(--text-muted,#94A3B8)}
+a{color:var(--accent);text-decoration:underline dotted;text-underline-offset:4px}
+a:hover{color:var(--accent-2)}
+.btn{display:inline-block;background:var(--accent);color:#121016;border-radius:999px;padding:.6rem 1.2rem;text-decoration:none;font-weight:700}
+.crumbs{font-size:.9rem;color:var(--text-muted);margin:0 0 1rem}
+.ad-slot{margin:1.5rem 0}
+#ck{position:fixed;left:10px;bottom:10px;z-index:9;background:var(--bg-elevated);border:1px solid var(--border);border-radius:999px;padding:.4rem .8rem;font-size:13px;line-height:1.45;max-width:min(92vw,470px);box-shadow:0 4px 16px rgba(0,0,0,.35)}
 #ck button{border:0;border-radius:999px;padding:.25rem .65rem;font:600 12px/1.3 inherit;background:var(--accent);color:#121016;cursor:pointer;margin-left:.3rem}
-#ck #ck-no{background:transparent;color:var(--acc);border:1px solid var(--bdr)}
-footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
+#ck #ck-no{background:transparent;color:var(--accent);border:1px solid var(--border)}
+footer{color:var(--text-muted);font-size:.85rem;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--border)}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "The Giant Jenga Tower That Crushed an Empire!", "description": "From 1721 to 1917 the Russian Empire was the tallest tower ever built: gold on top, cracked blocks at the bottom.", "image": "https://i.ytimg.com/vi/fWTSdvdwss0/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-08", "mainEntityOfPage": "https://eli5.sok.lv/russian-empire-jenga-collapse/", "about": {"@type": "Thing", "name": "history"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "VideoObject", "name": "The Giant Jenga Tower That Crushed an Empire!", "description": "From 1721 to 1917 the Russian Empire was the tallest tower ever built: gold on top, cracked blocks at the bottom.", "thumbnailUrl": ["https://i.ytimg.com/vi/fWTSdvdwss0/hqdefault.jpg"], "uploadDate": "2026-11-08T00:00:00+00:00", "duration": "PT4M11S", "contentUrl": "https://www.youtube.com/watch?v=fWTSdvdwss0", "embedUrl": "https://www.youtube-nocookie.com/embed/fWTSdvdwss0", "publisher": {"@type": "Organization", "name": "KraSer"}}
-</script>
-
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How big was the Russian Empire at its peak?", "acceptedAnswer": {"@type": "Answer", "text": "At its largest it covered about one-sixth of the planet's land, stretching from Eastern Europe across Siberia to Alaska — the biggest land empire of the modern era."}}, {"@type": "Question", "name": "Who were the serfs?", "acceptedAnswer": {"@type": "Answer", "text": "Farmers bound to the land and to their landlords, with essentially no freedom and few rights — treated almost like property while supporting the entire empire's economy from the bottom."}}, {"@type": "Question", "name": "What did the 1861 reform actually change?", "acceptedAnswer": {"@type": "Answer", "text": "Alexander II emancipated the serfs, but the freed farmers carried heavy debt payments and remained tied to the land in practice — so the base of the tower stayed weak."}}, {"@type": "Question", "name": "Why did the empire collapse in 1917?", "acceptedAnswer": {"@type": "Answer", "text": "World War I created the final shock: food shortages, mutinies and street unrest. Nicholas II abdicated, and centuries of tsarist rule collapsed within days."}}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://eli5.sok.lv/russian-empire-jenga-collapse/#article", "headline": "The Giant Jenga Tower That Crushed an Empire!", "description": "From 1721 to 1917 the Russian Empire was the tallest tower ever built: gold on top, cracked blocks at the bottom.", "image": "https://i.ytimg.com/vi/fWTSdvdwss0/hqdefault.jpg", "author": {"@type": "Organization", "name": "KraSer"}, "publisher": {"@type": "Organization", "name": "ELI5"}, "datePublished": "2026-11-08", "mainEntityOfPage": "https://eli5.sok.lv/russian-empire-jenga-collapse/", "about": {"@type": "Thing", "name": "history"}, "video": [{"@id": "https://eli5.sok.lv/russian-empire-jenga-collapse/#video-fWTSdvdwss0"}, {"@id": "https://eli5.sok.lv/russian-empire-jenga-collapse/#video--NLvtx7ED2U"}, {"@id": "https://eli5.sok.lv/russian-empire-jenga-collapse/#video-9B6wQzyUhXk"}], "citation": "https://en.wikipedia.org/wiki/Russian_Empire"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russian-empire-jenga-collapse/#video-fWTSdvdwss0", "name": "The Giant Jenga Tower That Crushed an Empire!", "description": "From 1721 to 1917 the Russian Empire was the tallest tower ever built: gold on top, cracked blocks at the bottom.", "thumbnailUrl": ["https://i.ytimg.com/vi/fWTSdvdwss0/hqdefault.jpg"], "uploadDate": "2026-11-08T00:02:43-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/fWTSdvdwss0", "contentUrl": "https://www.youtube.com/watch?v=fWTSdvdwss0", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT4M11S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russian-empire-jenga-collapse/#video--NLvtx7ED2U", "name": "How Did the World's 3rd Largest Empire Vanish in Months?", "description": "Imagine a country so unbelievably massive that it touches three continents and covers one-sixth of the entire planet.", "thumbnailUrl": ["https://i.ytimg.com/vi/-NLvtx7ED2U/hqdefault.jpg"], "uploadDate": "2026-11-07T08:14:25-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/-NLvtx7ED2U", "contentUrl": "https://www.youtube.com/watch?v=-NLvtx7ED2U", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT7M13S"}, {"@type": "VideoObject", "@id": "https://eli5.sok.lv/russian-empire-jenga-collapse/#video-9B6wQzyUhXk", "name": "How a Frozen Country Stole the Ocean to Build an Empire!", "description": "Imagine your house has only one front door, but a massive wall of ice freezes it shut for nine months every single year.", "thumbnailUrl": ["https://i.ytimg.com/vi/9B6wQzyUhXk/hqdefault.jpg"], "uploadDate": "2026-11-07T08:08:29-08:00", "embedUrl": "https://www.youtube-nocookie.com/embed/9B6wQzyUhXk", "contentUrl": "https://www.youtube.com/watch?v=9B6wQzyUhXk", "publisher": {"@type": "Organization", "name": "KraSer"}, "duration": "PT1M22S"}, {"@type": "FAQPage", "@id": "https://eli5.sok.lv/russian-empire-jenga-collapse/#faq", "mainEntity": [{"@type": "Question", "name": "How big was the Russian Empire at its peak?", "acceptedAnswer": {"@type": "Answer", "text": "At its largest it covered about one-sixth of the planet's land, stretching from Eastern Europe across Siberia to Alaska — the biggest land empire of the modern era."}}, {"@type": "Question", "name": "Who were the serfs?", "acceptedAnswer": {"@type": "Answer", "text": "Farmers bound to the land and to their landlords, with essentially no freedom and few rights — treated almost like property while supporting the entire empire's economy from the bottom."}}, {"@type": "Question", "name": "What did the 1861 reform actually change?", "acceptedAnswer": {"@type": "Answer", "text": "Alexander II emancipated the serfs, but the freed farmers carried heavy debt payments and remained tied to the land in practice — so the base of the tower stayed weak."}}, {"@type": "Question", "name": "Why did the empire collapse in 1917?", "acceptedAnswer": {"@type": "Answer", "text": "World War I created the final shock: food shortages, mutinies and street unrest. Nicholas II abdicated, and centuries of tsarist rule collapsed within days."}}]}]}
 </script>
 </head>
 <body>
 <main>
-<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a></nav>
+<nav class="crumbs"><a href="https://eli5.sok.lv/">&#8592; All stories</a><span aria-hidden="true"> &middot; </span><a href="https://eli5.sok.lv/#cat-history">History &amp; society</a> &middot; <a href="https://www.sok.lv/">sok.lv</a></nav>
+<span class="badge">ELI5 &middot; History &amp; society</span><span class="badge trust-badge">Evidence &amp; Science</span>
 <h1>The Giant Jenga Tower That Crushed an Empire!</h1>
+<div class="tldr"><strong>TL;DR</strong>From 1721 to 1917 the Russian Empire was the tallest tower ever built: gold on top, cracked blocks at the bottom.</div>
 
-
-<section class="watch">
-<h2>Watch</h2>
+<section class="watch" id="watch-section">
+<h2>Watch <span class="badge fmt-badge">Explainer &middot; 4:10</span></h2>
 <div class="vid vid-full">
-<!-- BL#51 fix (GSC «Video isn't on a watch page», 54 pages 11.11): real lazy iframe
-     for the FULL video, right after H1 = video is the PRIMARY element; click-facade
-     stays only for the secondary short inside <details>. nocookie + no autoplay. -->
 <iframe src="https://www.youtube-nocookie.com/embed/fWTSdvdwss0" title="The Giant Jenga Tower That Crushed an Empire!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-<p class="vid-cap">The Giant Jenga Tower That Crushed an Empire!</p>
+<p class="vid-cap"><strong>Explainer:</strong> The Giant Jenga Tower That Crushed an Empire!</p>
 </div>
-
+<div class="alt-videos" aria-label="Additional video formats">
+<details class="vid-panel" data-format="Explainer">
+<summary><span class="badge fmt-badge">Explainer</span> How Did the World&#x27;s 3rd Largest Empire Vanish in Months? (7:12)</summary>
+<div class="vid vid-full" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="-NLvtx7ED2U" data-title="How Did the World&#x27;s 3rd Largest Empire Vanish in Months?" role="button" tabindex="0" aria-label="Load Explainer video: How Did the World&#x27;s 3rd Largest Empire Vanish in Months?" style="background-image:url(https://i.ytimg.com/vi/-NLvtx7ED2U/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/-NLvtx7ED2U/hqdefault.jpg" alt="How Did the World&#x27;s 3rd Largest Empire Vanish in Months?" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Explainer player &middot; <a href="https://www.youtube.com/watch?v=-NLvtx7ED2U" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+<details class="vid-panel" data-format="Short">
+<summary><span class="badge fmt-badge">Short</span> How a Frozen Country Stole the Ocean to Build an Empire! (1:22)</summary>
+<div class="vid vid-short" style="margin-top:.75rem">
+<div class="yt-facade" data-vid="9B6wQzyUhXk" data-title="How a Frozen Country Stole the Ocean to Build an Empire!" role="button" tabindex="0" aria-label="Load Short video: How a Frozen Country Stole the Ocean to Build an Empire!" style="background-image:url(https://i.ytimg.com/vi/9B6wQzyUhXk/hqdefault.jpg)"><img src="https://i.ytimg.com/vi/9B6wQzyUhXk/hqdefault.jpg" alt="How a Frozen Country Stole the Ocean to Build an Empire!" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></div>
+<p class="vid-cap">Lazy click-to-load Short player &middot; <a href="https://www.youtube.com/watch?v=9B6wQzyUhXk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</div>
+</details>
+</div>
 </section>
 
 <article class="card story">
 <p>Picture the tallest block tower the world has ever seen. At the top, shiny golden blocks. At the very bottom, wooden blocks that are cracked, starving and completely exhausted — holding everything up anyway. Now ask the classic question: what happens when somebody bumps the table? The Russian Empire spent almost two hundred years finding out.</p>
-<p>From 1721 to 1917, the empire was one of the heaviest political towers ever stacked. At its peak it stretched across one-sixth of the entire planet's land — all the way from Eastern Europe to Alaska. A tower that wide does not wobble because of its height. It wobbles because of what its builders chose to make the bottom out of.</p>
-<p>The tower had grown impossibly tall in the first place because of one man's ambition. In 1721, Peter the Great proclaimed the empire after dragging his country to the Baltic — a window blasted toward Europe, a new capital carved out of marshland and a navy built from scratch, piece by piece. Every successor added blocks: Poland partitioned, Finland taken, Central Asia absorbed, Alaska reached across the Pacific. The stack grew faster than anyone asked whether the foundation could hold it — and the foundation, made of serfs, never got a say in the matter.</p>
+<p>From 1721 to 1917, the empire was one of the heaviest political towers ever stacked. At its peak it stretched across one-sixth of the entire planet&#x27;s land — all the way from Eastern Europe to Alaska. A tower that wide does not wobble because of its height. It wobbles because of what its builders chose to make the bottom out of.</p>
+<p>The tower had grown impossibly tall in the first place because of one man&#x27;s ambition. In 1721, Peter the Great proclaimed the empire after dragging his country to the Baltic — a window blasted toward Europe, a new capital carved out of marshland and a navy built from scratch, piece by piece. Every successor added blocks: Poland partitioned, Finland taken, Central Asia absorbed, Alaska reached across the Pacific. The stack grew faster than anyone asked whether the foundation could hold it — and the foundation, made of serfs, never got a say in the matter.</p>
 <p>Look at the top blocks first. The Tsars lived in golden palaces in St. Petersburg and ruled with total, absolute power — every law, every war, every tax answerable to one family. For a while, that concentration worked like glue: decisions were fast, and the tower kept growing taller and wider with every reign.</p>
-<p>Now the bottom blocks. Millions of serfs worked the frozen soil with zero freedom, treated almost like property — sold with the estate, taxed by the landlord, unable to leave. The palace's marble floors were, quite literally, standing on people. Every grain of the empire's wealth climbed up from those cracked blocks at the base.</p>
+<p>Now the bottom blocks. Millions of serfs worked the frozen soil with zero freedom, treated almost like property — sold with the estate, taxed by the landlord, unable to leave. The palace&#x27;s marble floors were, quite literally, standing on people. Every grain of the empire&#x27;s wealth climbed up from those cracked blocks at the base.</p>
 <p>In 1861, Emperor Alexander II noticed the wobble and tried to steady the tower: he freed the serfs. But the reform was half-built — the freed farmers were left trapped in massive debt and still tied to the land in practice. The bottom blocks got a coat of paint, not a repair, and the tower kept its structural flaw.</p>
 <p>Then the table itself moved. In 1914, World War I hit like a violent earthquake: food ran out in the cities, soldiers revolted at the front, and by 1917 Nicholas II stepped down. Centuries of imperial rule — the tallest tower of its age — smashed to pieces in a matter of just a few days. The lesson is the one every block player learns early: towers do not fall because of the bump. They fall because of what the bottom was made of — and who never got asked.</p>
 </article>
 
-<div class="card">
-<h2>The short version</h2>
+<details class="card" open>
+<summary>The short version</summary>
 <ul class="short">
 <li>From 1721 to 1917 the Russian Empire stretched across one-sixth of the planet — golden palace on top, millions of unfree serfs at the base.</li>
 <li>Alexander II freed the serfs in 1861 but left them in debt and tied to the land: the cracked bottom blocks got paint, not repair.</li>
 <li>World War I shook the table in 1914; by 1917 food was gone, soldiers revolted, Nicholas II stepped down and the tower came down.</li>
 </ul>
-</div>
+</details>
 
-<div class="card faq">
-<h2>FAQ</h2>
+<details class="card faq" open>
+<summary>FAQ</summary>
 <h3>How big was the Russian Empire at its peak?</h3>
-<p>At its largest it covered about one-sixth of the planet's land, stretching from Eastern Europe across Siberia to Alaska — the biggest land empire of the modern era.</p>
+<p>At its largest it covered about one-sixth of the planet&#x27;s land, stretching from Eastern Europe across Siberia to Alaska — the biggest land empire of the modern era.</p>
 <h3>Who were the serfs?</h3>
-<p>Farmers bound to the land and to their landlords, with essentially no freedom and few rights — treated almost like property while supporting the entire empire's economy from the bottom.</p>
+<p>Farmers bound to the land and to their landlords, with essentially no freedom and few rights — treated almost like property while supporting the entire empire&#x27;s economy from the bottom.</p>
 <h3>What did the 1861 reform actually change?</h3>
 <p>Alexander II emancipated the serfs, but the freed farmers carried heavy debt payments and remained tied to the land in practice — so the base of the tower stayed weak.</p>
 <h3>Why did the empire collapse in 1917?</h3>
 <p>World War I created the final shock: food shortages, mutinies and street unrest. Nicholas II abdicated, and centuries of tsarist rule collapsed within days.</p>
+</details>
+<div class="card">
+<h2>Sources</h2>
+<p>Primary encyclopedic reference: <a href="https://en.wikipedia.org/wiki/Russian_Empire" rel="noopener noreferrer">Russian Empire — Wikipedia</a></p>
+<p>Source video: <a href="https://www.youtube.com/watch?v=fWTSdvdwss0" rel="noopener noreferrer">https://www.youtube.com/watch?v=fWTSdvdwss0</a></p>
 </div>
 
-<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube →</a></p>
+<p><a class="btn" href="https://www.youtube.com/channel/UC7WKNYA4l_NDQjVQEaKJJ3w">Watch on YouTube &rarr;</a></p>
+<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-01/">Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”</a> &mdash; <span class="rel-desc">The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside...</span></li><li><strong><a href="https://be850.sok.lv/still/">Book850</a>:</strong> <a href="https://be850.sok.lv/still/">Ch 80: Still (still)</a> &mdash; <span class="rel-desc">Basic English word #80 &#x27;still&#x27;: The still says: every go that is on keeps on till the out of it comes. The still is the say of...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-10/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-10/">A Simple World Action Model Strips Out Denoising for Fast Control</a> &mdash; <span class="rel-desc">A simple feature-to-action regression method predicts action chunks directly from frozen visual features using L1 loss.</span></li></ul></aside>
+<aside class="trust-note" role="note" aria-label="Editorial trust zone"><strong>Trust Zone &middot; Evidence &amp; Science:</strong> Plain-English educational explainers anchored on primary encyclopedic references (Wikipedia &amp; scientific literature). Independently published by <strong>KraSer Lab (Jūrmala, Latvia)</strong> &mdash; educational content, not medical, legal, or financial advice.</aside>
 
-
-
-
-<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul class="rel-list"><li><strong><a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter</a>:</strong> <a href="https://skychapter.sok.lv/archive/2026-12-13/">Sky Chapter · The Architecture of Insight</a> &mdash; <span class="rel-desc">The foundation we fortified yesterday now demands a sharper, more analytical eye to ensure the structure holds under the weight...</span></li><li><strong><a href="https://neural.sok.lv/episodes/2026-12-12/">Neural</a>:</strong> <a href="https://neural.sok.lv/episodes/2026-12-12/">Context-Aware Sparse Inference Accelerates Pretrained Visual Editors</a> &mdash; <span class="rel-desc">SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction.</span></li><li><strong><a href="https://arcana.sok.lv/episodes/2026-12-12/">Arcana</a>:</strong> <a href="https://arcana.sok.lv/episodes/2026-12-12/">The Chariot&#x27;s Harness: From Sleepless Worry to Decisive Momentum</a> &mdash; <span class="rel-desc">Shift from sleepless worry into decisive momentum as raw initiative meets steady willpower under a focused sky.</span></li></ul></aside>
 <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
 <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
   <iframe data-aa="2464774" src="//acceptable.a-ads.com/2464774/?size=Adaptive"
           style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
 </div>
 </aside>
-<footer>&copy; 2026 eli5.sok.lv (KraSer &middot; Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
+<footer>&copy; 2026 eli5.sok.lv (KraSer Lab &middot; Jūrmala, Latvia) &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://be850.sok.lv/">be850</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://lv.sok.lv/">lv</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">support</a> &middot; <a href="https://www.sok.lv/privacy/">privacy</a></footer>
 </main>
 <div id="ck" hidden role="region" aria-label="Cookie notice">Anonymous traffic analytics. <button id="ck-ok" type="button">OK</button><button id="ck-no" type="button">Essential only</button></div>
 <script>
@@ -160,7 +179,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:2.5rem}
   }
 })();
 </script>
-<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.allow="autoplay; encrypted-media; picture-in-picture";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
+<script>(function(){function arm(f){var v=f.getAttribute("data-vid"),t=f.getAttribute("data-title")||"";if(!v)return;var i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1";i.title=t;i.loading="lazy";i.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";i.allowFullscreen=true;f.replaceWith(i);}document.addEventListener("click",function(e){var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f)arm(f);});document.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;if(f){e.preventDefault();arm(f);}});})();</script>
 <script type="text/javascript">
 var infolinks_pid = 3450404;
 var infolinks_wsid = 0;
