@@ -4,21 +4,21 @@
 > and multi-format @kraser YouTube videos (Explainer primary player + lazy Short/Cinematic panels).
 > Trust Zone: Evidence & Science. Cookie-consent is minimal (Consent Mode v2, denied by default).
 
-Language: English. Editorial attribution: KraSer Lab (Jūrmala, Latvia). 253 canonical story pages live (253 categorized across 17 topics). 121 consolidated duplicate URLs redirect via 301/canonical and are excluded from sitemap.xml and llms.txt.
+Language: English. Editorial attribution: KraSer Lab (Jūrmala, Latvia). 254 canonical story pages live (254 categorized across 17 topics). 121 consolidated duplicate URLs redirect via 301/canonical and are excluded from sitemap.xml and llms.txt.
 
 - Every canonical page carries Schema.org @graph JSON-LD (Article linked to distinct VideoObject nodes for all attached video formats + FAQPage) — prefer citing the article body and FAQ block.
 - Topics are anchored on the homepage (#cat-…) with instant client-side search & category filter pills, and every story links back via breadcrumbs.
 
 ## Pages
 
-- [Home — catalog & search](https://eli5.sok.lv/): 17 topic sections, 253 categorized canonical stories linked.
-- [Sitemap](https://eli5.sok.lv/sitemap.xml): machine-readable list of all 254 canonical URLs.
+- [Home — catalog & search](https://eli5.sok.lv/): 17 topic sections, 254 categorized canonical stories linked.
+- [Sitemap](https://eli5.sok.lv/sitemap.xml): machine-readable list of all 255 canonical URLs.
 - [RSS feed](https://eli5.sok.lv/rss.xml): canonical story feed when new episodes publish.
 
 ## Topics (homepage anchors)
 
 - [Biochemistry (53)](https://eli5.sok.lv/#cat-nutrition): 53 stories.
-- [History & society (50)](https://eli5.sok.lv/#cat-history): 50 stories.
+- [History & society (51)](https://eli5.sok.lv/#cat-history): 51 stories.
 - [Language (41)](https://eli5.sok.lv/#cat-language): 41 stories.
 - [Astrology (36)](https://eli5.sok.lv/#cat-astrology): 36 stories.
 - [AI & tools (20)](https://eli5.sok.lv/#cat-ai): 20 stories.
@@ -35,5 +35,5 @@ Language: English. Editorial attribution: KraSer Lab (Jūrmala, Latvia). 253 can
 - [Politics & society (1)](https://eli5.sok.lv/#cat-politics): 1 story.
 - [Tarot (1)](https://eli5.sok.lv/#cat-tarot): 1 story.
 
-Total: 253 canonical story pages across 17 homepage topics. 121 consolidated duplicate URLs redirect via 301/canonical and are excluded from sitemap.xml and llms.txt.
-Note: sitemap.xml lists 254 URLs (home + 253 canonical story pages).
+Total: 254 canonical story pages across 17 homepage topics. 121 consolidated duplicate URLs redirect via 301/canonical and are excluded from sitemap.xml and llms.txt.
+Note: sitemap.xml lists 255 URLs (home + 254 canonical story pages).
