@@ -4,15 +4,15 @@
 > and multi-format @kraser YouTube videos (Explainer primary player + lazy Short/Cinematic panels).
 > Trust Zone: Evidence & Science. Cookie-consent is minimal (Consent Mode v2, denied by default).
 
-Language: English. Editorial attribution: KraSer Lab (Jūrmala, Latvia). 272 canonical story pages live (272 categorized across 17 topics). 121 consolidated duplicate URLs redirect via 301/canonical and are excluded from sitemap.xml and llms.txt.
+Language: English. Editorial attribution: KraSer Lab (Jūrmala, Latvia). 273 canonical story pages live (273 categorized across 17 topics). 121 consolidated duplicate URLs redirect via 301/canonical and are excluded from sitemap.xml and llms.txt.
 
 - Every canonical page carries Schema.org @graph JSON-LD (Article linked to distinct VideoObject nodes for all attached video formats + FAQPage) — prefer citing the article body and FAQ block.
 - Topics are anchored on the homepage (#cat-…) with instant client-side search & category filter pills, and every story links back via breadcrumbs.
 
 ## Pages
 
-- [Home — catalog & search](https://eli5.sok.lv/): 17 topic sections, 272 categorized canonical stories linked.
-- [Sitemap](https://eli5.sok.lv/sitemap.xml): machine-readable list of all 273 canonical URLs.
+- [Home — catalog & search](https://eli5.sok.lv/): 17 topic sections, 273 categorized canonical stories linked.
+- [Sitemap](https://eli5.sok.lv/sitemap.xml): machine-readable list of all 274 canonical URLs.
 - [RSS feed](https://eli5.sok.lv/rss.xml): canonical story feed when new episodes publish.
 
 ## Topics (homepage anchors)
@@ -27,13 +27,13 @@ Language: English. Editorial attribution: KraSer Lab (Jūrmala, Latvia). 272 can
 - [Space (9)](https://eli5.sok.lv/#cat-space): 9 stories.
 - [Astronomy (8)](https://eli5.sok.lv/#cat-astronomy): 8 stories.
 - [Tech (5)](https://eli5.sok.lv/#cat-tech): 5 stories.
+- [Science (4)](https://eli5.sok.lv/#cat-science): 4 stories.
 - [Geography (3)](https://eli5.sok.lv/#cat-geography): 3 stories.
-- [Science (3)](https://eli5.sok.lv/#cat-science): 3 stories.
 - [Chemistry (2)](https://eli5.sok.lv/#cat-chemistry): 2 stories.
 - [ELI5 method (2)](https://eli5.sok.lv/#cat-eli5): 2 stories.
 - [Health (2)](https://eli5.sok.lv/#cat-health): 2 stories.
 - [Politics & society (1)](https://eli5.sok.lv/#cat-politics): 1 story.
 - [Tarot (1)](https://eli5.sok.lv/#cat-tarot): 1 story.
 
-Total: 272 canonical story pages across 17 homepage topics. 121 consolidated duplicate URLs redirect via 301/canonical and are excluded from sitemap.xml and llms.txt.
-Note: sitemap.xml lists 273 URLs (home + 272 canonical story pages).
+Total: 273 canonical story pages across 17 homepage topics. 121 consolidated duplicate URLs redirect via 301/canonical and are excluded from sitemap.xml and llms.txt.
+Note: sitemap.xml lists 274 URLs (home + 273 canonical story pages).
