@@ -33,6 +33,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#121016">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 <link rel="preconnect" href="https://i.ytimg.com">
 <style>
 :root{--bg-base:#121016;--bg-surface:#1C1824;--bg-elevated:#252031;--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#322B42;--accent:#FB7185;--accent-2:#A78BFA;--badge-bg:rgba(251,113,133,.15);--bg:var(--bg-base);--fg:var(--text-main);--mut:var(--text-muted);--card:var(--bg-surface);--bdr:var(--border);--acc:var(--accent)}
@@ -190,5 +193,6 @@ var infolinks_pid = 3450404;
 var infolinks_wsid = 0;
 </script>
 <script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>
+<script>if('serviceWorker'in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js',{scope:'/',updateViaCache:'none'}).catch(function(){});});}</script>
 </body>
 </html>
